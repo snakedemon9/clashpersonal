@@ -2486,6 +2486,24 @@ proxy-groups:
       - novas
       - 🌏其他国家
       - Huahe选择
+  - name: 🎵 海外音乐
+    type: select
+    default-selected: 🚀 全局设置
+    proxies:
+      - DIRECT
+      - 🚀 全局设置
+      - 📹 Youtube
+      - 🚀 手动选择
+      - ♻️ 自动选择
+      - 自动选择2⚡️
+      - 自动选择3
+      - Huahe选择
+      - vv
+      - link
+      - novas其他国家
+      - 🇭🇰 香港节点
+      - 🇯🇵日本选择
+      - 🇺🇲 美国节点
   - name: 🎥 Netflix
     type: select
     proxies:
@@ -2587,68 +2605,7 @@ proxy-groups:
       - novas
       - 🌏其他国家
       - Huahe选择
-  - name: 🌍 国外媒体
-    type: select
-    proxies:
-      - 🚀 全局设置
-      - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - Huahe测速
-      - 💫其他节点
-      - 🇭🇰 香港节点
-      - DIRECT
-      - 🇭🇰香港选择
-      - 🇯🇵 日本测速
-      - 🇯🇵日本选择
-      - 🇰🇷韩国测速
-      - 🇰🇷韩国节点
-      - 🇺🇲 美国节点
-      - 🇸🇬 新加坡节点
-      - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
-      - 🔀负载均衡
-      - 🍀huaheban
-      - 🇨🇳回国节点
-      - vv
-      - novas其他国家
-      - novas
-      - 🌏其他国家
-      - Huahe选择
   - name: 🌏 国内媒体
-    type: select
-    proxies:
-      - DIRECT
-      - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - Huahe测速
-      - 💫其他节点
-      - 🇭🇰 香港节点
-      - 🇭🇰香港选择
-      - 🇯🇵 日本测速
-      - 🇯🇵日本选择
-      - 🇰🇷韩国测速
-      - 🇰🇷韩国节点
-      - 🇺🇲 美国节点
-      - 🇸🇬 新加坡节点
-      - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
-      - 🔀负载均衡
-      - 🍀huaheban
-      - 🇨🇳回国节点
-      - vv
-      - novas其他国家
-      - novas
-      - 🌏其他国家
-      - Huahe选择
-  - name: 🌏 出海媒体
     type: select
     proxies:
       - DIRECT
@@ -2721,39 +2678,6 @@ proxy-groups:
       - link
       - DIRECT
       - Huahe测速
-      - 💫其他节点
-      - 🇭🇰 香港节点
-      - 🇭🇰香港选择
-      - 🇯🇵 日本测速
-      - 🇯🇵日本选择
-      - 🇰🇷韩国测速
-      - 🇰🇷韩国节点
-      - 🇺🇲 美国节点
-      - 🇸🇬 新加坡节点
-      - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
-      - 🔀负载均衡
-      - 🍀huaheban
-      - 🇨🇳回国节点
-      - vv
-      - novas其他国家
-      - novas
-      - 🌏其他国家
-      - Huahe选择
-  - name: 🎶 网易音乐
-    type: select
-    proxies:
-      - DIRECT
-      - 🚀 全局设置
-      - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - Huahe测速
-      - 🐟 其他网站
-      - 🎯 国内网络
       - 💫其他节点
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -3189,36 +3113,6 @@ proxy-groups:
     proxies:
       - DIRECT
     type: select
-  - name: 🛑 广告拦截
-    type: select
-    proxies:
-      - REJECT
-      - DIRECT
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - Huahe测速
-      - 💫其他节点
-      - 🇭🇰 香港节点
-      - 🇭🇰香港选择
-      - 🇯🇵 日本测速
-      - 🇯🇵日本选择
-      - 🇰🇷韩国测速
-      - 🇰🇷韩国节点
-      - 🇺🇲 美国节点
-      - 🇸🇬 新加坡节点
-      - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
-      - 🔀负载均衡
-      - 🍀huaheban
-      - 🇨🇳回国节点
-      - vv
-      - novas其他国家
-      - novas
-      - 🌏其他国家
-      - Huahe选择
   - name: 🍎 苹果服务
     type: select
     proxies:
@@ -4418,6 +4312,35 @@ rules:
   - DOMAIN-SUFFIX,tralog.ganji.com,🍃 应用净化
   - DOMAIN-SUFFIX,up.qingdaonews.com,🍃 应用净化
   - DOMAIN-SUFFIX,vaserviece.10jqka.com.cn,🍃 应用净化
+  - DOMAIN,music.youtube.com,🎵 海外音乐
+  - DOMAIN,audio-ak-spotify-com.akamaized.net,🎵 海外音乐
+  - DOMAIN,audio4-ak-spotify-com.akamaized.net,🎵 海外音乐
+  - DOMAIN,spotify-com.akamaized.net,🎵 海外音乐
+  - DOMAIN,spotify.map.fastly.net,🎵 海外音乐
+  - DOMAIN,spotify.map.fastlylb.net,🎵 海外音乐
+  - DOMAIN-SUFFIX,spotify.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,scdn.co,🎵 海外音乐
+  - DOMAIN-SUFFIX,spotifycdn.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,spotifycdn.net,🎵 海外音乐
+  - DOMAIN-SUFFIX,spoti.fi,🎵 海外音乐
+  - DOMAIN,aod-ssl.itunes.apple.com,🎵 海外音乐
+  - DOMAIN,aod.itunes.apple.com,🎵 海外音乐
+  - DOMAIN,audio-ssl.itunes.apple.com,🎵 海外音乐
+  - DOMAIN,audio.itunes.apple.com,🎵 海外音乐
+  - DOMAIN,streamingaudio.itunes.apple.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,music.apple.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,applemusic.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,soundcloud.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,sndcdn.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,media-streaming.soundcloud.cloud,🎵 海外音乐
+  - DOMAIN,tidal-cms.s3.amazonaws.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,tidal.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,tidalhifi.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,deezer.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,dzcdn.net,🎵 海外音乐
+  - DOMAIN-SUFFIX,music.amazon.com,🎵 海外音乐
+  - DOMAIN-SUFFIX,music.amazon.co.uk,🎵 海外音乐
+  - DOMAIN-SUFFIX,music.amazon.co.jp,🎵 海外音乐
   - DOMAIN,alt1-mtalk.google.com,📢 谷歌FCM
   - DOMAIN,alt2-mtalk.google.com,📢 谷歌FCM
   - DOMAIN,alt3-mtalk.google.com,📢 谷歌FCM
@@ -4665,7 +4588,7 @@ rules:
   - DOMAIN-SUFFIX,vv.video.qq.com,🌏 国内媒体
   - DOMAIN-SUFFIX,youku.com,🌏 国内媒体
   - IP-CIDR,106.11.0.0/16,🌏 国内媒体,no-resolve
-  - DOMAIN,cache.video.iqiyi.com,🌏 出海媒体
+  - DOMAIN,cache.video.iqiyi.com,🎯 国内网络
   - DOMAIN-SUFFIX,1password.com,🚀 全局设置
   - DOMAIN-SUFFIX,adguard.org,🚀 全局设置
   - DOMAIN-SUFFIX,bit.no.com,🚀 全局设置
