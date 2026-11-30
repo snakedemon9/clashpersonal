@@ -2006,8 +2006,8 @@ proxy-groups:
   - name: 🚀 全局设置
     type: select
     proxies:
-      - 🚀 手动选择
       - ♻️ 自动选择
+      - 🚀 手动选择
       - 自动选择2⚡️
       - 📍精选测速
       - 自动选择3
@@ -2031,7 +2031,6 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: 🚀 手动选择
     type: select
@@ -2133,7 +2132,6 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: ♻️ 自动选择
     type: url-test
@@ -2299,6 +2297,7 @@ proxy-groups:
   - name: link
     type: select
     proxies:
+      - link 🇯🇵 JPN 日本 05
       - 自动选择3
       - link 🇭🇰 HKG 香港 01
       - link 🇭🇰 HKG 香港 02
@@ -2312,7 +2311,6 @@ proxy-groups:
       - link 🇯🇵 JPN 日本 02
       - link 🇯🇵 JPN 日本 03
       - link 🇯🇵 JPN 日本 04
-      - link 🇯🇵 JPN 日本 05
       - link 🇯🇵 JPN 日本 06
       - link 🇯🇵 JPN 日本 07
       - link 🇯🇵 JPN 日本 08
@@ -2391,18 +2389,17 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: 📢 谷歌FCM
     type: select
     proxies:
+      - link
       - 🚀 全局设置
       - 🚀 手动选择
       - ♻️ 自动选择
       - 自动选择2⚡️
       - 📍精选测速
       - 自动选择3
-      - link
       - Huahe测速
       - 💫其他节点
       - 🇭🇰 香港节点
@@ -2422,18 +2419,17 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: 🤖 ChatGPT
     type: select
     proxies:
+      - link
       - 🚀 全局设置
       - 🚀 手动选择
       - ♻️ 自动选择
       - 自动选择2⚡️
       - 📍精选测速
       - 自动选择3
-      - link
       - Huahe测速
       - 💫其他节点
       - 🇭🇰 香港节点
@@ -2453,11 +2449,11 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: 📹 Youtube
     type: select
     proxies:
+      - Huahe测速
       - 🚀 全局设置
       - 🚀 手动选择
       - ♻️ 自动选择
@@ -2465,7 +2461,6 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
-      - Huahe测速
       - DIRECT
       - 💫其他节点
       - 🇭🇰 香港节点
@@ -2484,12 +2479,12 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: 🎵 海外音乐
     type: select
     default-selected: 🚀 全局设置
     proxies:
+      - 🇺🇲 美国节点
       - DIRECT
       - 🚀 全局设置
       - 📹 Youtube
@@ -2503,10 +2498,10 @@ proxy-groups:
       - novas其他国家
       - 🇭🇰 香港节点
       - 🇯🇵日本选择
-      - 🇺🇲 美国节点
   - name: 🎥 Netflix
     type: select
     proxies:
+      - Huahe选择
       - 🚀 全局设置
       - 🚀 手动选择
       - ♻️ 自动选择
@@ -2535,8 +2530,6 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
-      - Huahe选择
   - name: 🐼disney
     proxies:
       - 🚀 全局设置
@@ -2571,12 +2564,12 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
     type: select
   - name: 🐟 其他网站
     type: select
     proxies:
+      - Huahe选择
       - DIRECT
       - 🚀 全局设置
       - 🚀 手动选择
@@ -2603,8 +2596,6 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
-      - Huahe选择
   - name: 🌏 国内媒体
     type: select
     proxies:
@@ -2633,11 +2624,11 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: Ⓜ️ 微软云盘
     type: select
     proxies:
+      - DIRECT
       - 🚀 全局设置
       - 🚀 手动选择
       - ♻️ 自动选择
@@ -2645,7 +2636,6 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
-      - DIRECT
       - Huahe测速
       - 💫其他节点
       - 🇭🇰 香港节点
@@ -2664,7 +2654,6 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: 🎮 国际游戏
     type: select
@@ -2695,7 +2684,6 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: 🎯 国内网络
     type: select
@@ -2726,7 +2714,6 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: 💫其他节点
     proxies:
@@ -3109,13 +3096,10 @@ proxy-groups:
       - 5.0X 🇨🇳 日志记录 深圳 南亚中转
       - 5.0X 🇨🇳 日志记录 深圳 东亚中转
       - 5.0X 🇨🇳 日志记录 深圳 香港中转
-  - name: 🌏其他国家
-    proxies:
-      - DIRECT
-    type: select
   - name: 🍎 苹果服务
     type: select
     proxies:
+      - DIRECT
       - 🚀 全局设置
       - 🚀 手动选择
       - ♻️ 自动选择
@@ -3123,7 +3107,6 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
-      - DIRECT
       - Huahe测速
       - 💫其他节点
       - 🇭🇰 香港节点
@@ -3142,7 +3125,6 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: 🍃 应用净化
     type: select
@@ -3172,7 +3154,6 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
   - name: battle.net
     proxies:
@@ -3200,7 +3181,6 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
-      - 🌏其他国家
       - Huahe选择
       - DIRECT
     type: select
