@@ -1575,7 +1575,7 @@ proxies:
     reality-opts:
       public-key: AhILoJxA86LB54Ogow_fXguB8vtFxBy_qp4fLUcIDm4
       short-id: 7121954f59d050
-    client-fingerprint: ios
+    client-fingerprint: safari
     network: tcp
   - name: VV 4.5x 日本4 AI Claude 家宽 双ISP
     type: anytls
@@ -1859,7 +1859,7 @@ proxies:
     network: tcp
   - name: 🇭🇰 香港 01
     type: vless
-    server: u3noom.huatls.top
+    server: qiu0gn.huatls.top
     port: 31001
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1875,7 +1875,7 @@ proxies:
       short-id: b5298981c79a7fc5
   - name: 🇺🇸 美国 01
     type: vless
-    server: e466qq.huatls.top
+    server: ayqk80.huatls.top
     port: 31002
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1891,7 +1891,7 @@ proxies:
       short-id: f9a74935edc6d437
   - name: 🇺🇸 美国 02
     type: vless
-    server: u1oyr8.huatls.top
+    server: lboh3v.huatls.top
     port: 32010
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1907,7 +1907,7 @@ proxies:
       short-id: ab8531d480d98d47
   - name: "🇯🇵 日本 01 "
     type: vless
-    server: udj71l.huatls.top
+    server: qaaoor.huatls.top
     port: 31003
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1921,25 +1921,9 @@ proxies:
     reality-opts:
       public-key: NktrVbNJ0mPzhhJCr9U5ogzukQ9S1Pw1N1IRFX05eTU
       short-id: 3890633dbe322fe3
-  - name: 🇯🇵 日本 02
-    type: vless
-    server: h1m8q9.huatls.top
-    port: 32011
-    uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    encryption: none
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    servername: deb.debian.org
-    network: tcp
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 8RYHy5mKOfDYQ57qvW_JfzVUPYIYpeNo551dwI5j3Q0
-      short-id: ab8531d480d98d47
   - name: "🇸🇬 新加坡 01 "
     type: vless
-    server: njbimx.huatls.top
+    server: jhudoe.huatls.top
     port: 31004
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1955,7 +1939,7 @@ proxies:
       short-id: aa079ab318ee814d
   - name: 🇰🇷 韩国 01
     type: vless
-    server: p5k2we.huatls.top
+    server: s2ua2y.huatls.top
     port: 32012
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1971,11 +1955,11 @@ proxies:
       short-id: ab8531d480d98d47
   - name: 🇺🇸 直连 美国 01 0.1x
     type: tuic
-    server: c6cms7.2zi2js.huatls.top
+    server: mdtn60.2zi2js.huatls.top
     port: 57003
     password: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    sni: c6cms7.2zi2js.huatls.top
+    sni: mdtn60.2zi2js.huatls.top
     disable-sni: false
     congestion-controller: bbr
     reduce-rtt: false
@@ -2141,7 +2125,6 @@ proxy-groups:
       - 🇭🇰 香港 01
       - 🇺🇸 美国 01
       - 🇺🇸 美国 02
-      - 🇯🇵 日本 02
       - 🇰🇷 韩国 01
       - VV 1x 日本2
       - VV 1x 日本3v
@@ -2357,7 +2340,6 @@ proxy-groups:
       - 🇺🇸 美国 01
       - 🇺🇸 美国 02
       - "🇯🇵 日本 01 "
-      - 🇯🇵 日本 02
       - "🇸🇬 新加坡 01 "
       - 🇰🇷 韩国 01
   - name: 📲 Telegram
@@ -2858,7 +2840,6 @@ proxy-groups:
       - 🇭🇰 香港 01
       - 🇺🇸 美国 01
       - 🇺🇸 美国 02
-      - 🇯🇵 日本 02
       - 🇰🇷 韩国 01
       - VV 1x 美国2
       - VV 1x 日本2
@@ -3191,7 +3172,6 @@ proxy-groups:
       - 🇺🇸 美国 01
       - 🇺🇸 美国 02
       - "🇯🇵 日本 01 "
-      - 🇯🇵 日本 02
       - "🇸🇬 新加坡 01 "
       - 🇰🇷 韩国 01
       - 🇺🇸 直连 美国 01 0.1x
