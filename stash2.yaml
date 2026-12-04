@@ -1178,7 +1178,7 @@ proxies:
     udp: true
   - name: 🇭🇰 香港 01
     type: vless
-    server: qs4g7v.huatls.top
+    server: cx83hj.huatls.top
     port: 31001
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1194,7 +1194,7 @@ proxies:
       short-id: b5298981c79a7fc5
   - name: 🇺🇸 美国 01
     type: vless
-    server: sgy192.huatls.top
+    server: r15urv.huatls.top
     port: 31002
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1210,7 +1210,7 @@ proxies:
       short-id: f9a74935edc6d437
   - name: 🇺🇸 美国 02
     type: vless
-    server: pmflun.huatls.top
+    server: qy75q6.huatls.top
     port: 32010
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1226,7 +1226,7 @@ proxies:
       short-id: ab8531d480d98d47
   - name: "🇯🇵 日本 01 "
     type: vless
-    server: sf1wv2.huatls.top
+    server: q1idtu.huatls.top
     port: 31003
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1242,7 +1242,7 @@ proxies:
       short-id: 3890633dbe322fe3
   - name: "🇸🇬 新加坡 01 "
     type: vless
-    server: w1zx55.huatls.top
+    server: h4i3yw.huatls.top
     port: 31004
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1258,7 +1258,7 @@ proxies:
       short-id: aa079ab318ee814d
   - name: 🇰🇷 韩国 01
     type: vless
-    server: h9ikkp.huatls.top
+    server: dgst7z.huatls.top
     port: 32012
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1274,11 +1274,11 @@ proxies:
       short-id: ab8531d480d98d47
   - name: 🇺🇸 直连 美国 01 0.1x
     type: tuic
-    server: qmcxrd.2zi2js.huatls.top
+    server: upkov6.2zi2js.huatls.top
     port: 57003
     password: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    sni: qmcxrd.2zi2js.huatls.top
+    sni: upkov6.2zi2js.huatls.top
     disable-sni: false
     congestion-controller: bbr
     reduce-rtt: false
@@ -1704,7 +1704,7 @@ proxies:
     reality-opts:
       public-key: AhILoJxA86LB54Ogow_fXguB8vtFxBy_qp4fLUcIDm4
       short-id: 7121954f59d050
-    client-fingerprint: chrome
+    client-fingerprint: safari
     network: tcp
   - name: VV 4.5x 日本4 AI Claude 家宽 双ISP
     type: anytls
