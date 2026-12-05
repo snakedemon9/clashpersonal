@@ -1987,6 +1987,23 @@ proxies:
     client-fingerprint: chrome
     network: tcp
 proxy-groups:
+  - name: 社交媒体
+    type: select
+    default-selected: 🚀 全局设置
+    proxies:
+      - DIRECT
+      - 🚀 全局设置
+      - 🚀 手动选择
+      - ♻️ 自动选择
+      - 自动选择2⚡️
+      - 自动选择3
+      - Huahe选择
+      - vv
+      - link
+      - novas其他国家
+      - 🇭🇰 香港节点
+      - 🇯🇵日本选择
+      - 🇺🇲 美国节点
   - name: 🚀 全局设置
     type: select
     proxies:
@@ -3192,7 +3209,6 @@ rules:
   - DOMAIN-SUFFIX,dianping.com,DIRECT
   - DOMAIN-SUFFIX,grok.com,🤖 ChatGPT
   - DOMAIN-SUFFIX,battle.net,battle.net
-  - DOMAIN-SUFFIX,facebook.com,♻️ 自动选择
   - DOMAIN-SUFFIX,https://www.bloomberg.com,🍀huaheban
   - DOMAIN-SUFFIX,wsj.com,🍀huaheban
   - DOMAIN,yt3.googleusercontent.com,📹 Youtube
@@ -4272,6 +4288,599 @@ rules:
   - DOMAIN-SUFFIX,tralog.ganji.com,🍃 应用净化
   - DOMAIN-SUFFIX,up.qingdaonews.com,🍃 应用净化
   - DOMAIN-SUFFIX,vaserviece.10jqka.com.cn,🍃 应用净化
+  - DOMAIN,graph.facebook.com,社交媒体
+  - DOMAIN-SUFFIX,aboutfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,accessfacebookfromschool.com,社交媒体
+  - DOMAIN-SUFFIX,accountkit.com,社交媒体
+  - DOMAIN-SUFFIX,acebooik.com,社交媒体
+  - DOMAIN-SUFFIX,acebook.com,社交媒体
+  - DOMAIN-SUFFIX,achat-followers-instagram.com,社交媒体
+  - DOMAIN-SUFFIX,acheter-followers-instagram.com,社交媒体
+  - DOMAIN-SUFFIX,acheterdesfollowersinstagram.com,社交媒体
+  - DOMAIN-SUFFIX,acheterfollowersinstagram.com,社交媒体
+  - DOMAIN-SUFFIX,ads-twitter.com,社交媒体
+  - DOMAIN-SUFFIX,advancediddetection.com,社交媒体
+  - DOMAIN-SUFFIX,analytics.facebook.com,社交媒体
+  - DOMAIN-SUFFIX,askfacebook.net,社交媒体
+  - DOMAIN-SUFFIX,askfacebook.org,社交媒体
+  - DOMAIN-SUFFIX,atdmt2.com,社交媒体
+  - DOMAIN-SUFFIX,atlasdmt.com,社交媒体
+  - DOMAIN-SUFFIX,atlasonepoint.com,社交媒体
+  - DOMAIN-SUFFIX,atscaleconference.com,社交媒体
+  - DOMAIN-SUFFIX,binoculus.com,社交媒体
+  - DOMAIN-SUFFIX,bookstagram.com,社交媒体
+  - DOMAIN-SUFFIX,botorch.org,社交媒体
+  - DOMAIN-SUFFIX,buck.build,社交媒体
+  - DOMAIN-SUFFIX,buckbuild.com,社交媒体
+  - DOMAIN-SUFFIX,buyingfacebooklikes.com,社交媒体
+  - DOMAIN-SUFFIX,buyoculus.com,社交媒体
+  - DOMAIN-SUFFIX,careersatfb.com,社交媒体
+  - DOMAIN-SUFFIX,carstagram.com,社交媒体
+  - DOMAIN-SUFFIX,cdninstagram.com,社交媒体
+  - DOMAIN-SUFFIX,celebgramme.com,社交媒体
+  - DOMAIN-SUFFIX,chickstagram.com,社交媒体
+  - DOMAIN-SUFFIX,china-facebook.com,社交媒体
+  - DOMAIN-SUFFIX,click-url.com,社交媒体
+  - DOMAIN-SUFFIX,cms-twdigitalassets.com,社交媒体
+  - DOMAIN-SUFFIX,como-hackearfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,componentkit.org,社交媒体
+  - DOMAIN-SUFFIX,crowdtangle.com,社交媒体
+  - DOMAIN-SUFFIX,dacebook.com,社交媒体
+  - DOMAIN-SUFFIX,dlfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,dotfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,dotfacebook.net,社交媒体
+  - DOMAIN-SUFFIX,draftjs.org,社交媒体
+  - DOMAIN-SUFFIX,expresswifi.com,社交媒体
+  - DOMAIN-SUFFIX,f8.com,社交媒体
+  - DOMAIN-SUFFIX,faacebok.com,社交媒体
+  - DOMAIN-SUFFIX,faacebook.com,社交媒体
+  - DOMAIN-SUFFIX,faasbook.com,社交媒体
+  - DOMAIN-SUFFIX,facbebook.com,社交媒体
+  - DOMAIN-SUFFIX,facbeok.com,社交媒体
+  - DOMAIN-SUFFIX,facboo.com,社交媒体
+  - DOMAIN-SUFFIX,facbook.com,社交媒体
+  - DOMAIN-SUFFIX,facbool.com,社交媒体
+  - DOMAIN-SUFFIX,facboox.com,社交媒体
+  - DOMAIN-SUFFIX,faccebook.com,社交媒体
+  - DOMAIN-SUFFIX,faccebookk.com,社交媒体
+  - DOMAIN-SUFFIX,facdbook.com,社交媒体
+  - DOMAIN-SUFFIX,facdebook.com,社交媒体
+  - DOMAIN-SUFFIX,face-book.com,社交媒体
+  - DOMAIN-SUFFIX,faceabook.com,社交媒体
+  - DOMAIN-SUFFIX,facebboc.com,社交媒体
+  - DOMAIN-SUFFIX,facebbook.com,社交媒体
+  - DOMAIN-SUFFIX,facebboook.com,社交媒体
+  - DOMAIN-SUFFIX,facebcook.com,社交媒体
+  - DOMAIN-SUFFIX,facebdok.com,社交媒体
+  - DOMAIN-SUFFIX,facebgook.com,社交媒体
+  - DOMAIN-SUFFIX,facebhook.com,社交媒体
+  - DOMAIN-SUFFIX,facebkkk.com,社交媒体
+  - DOMAIN-SUFFIX,facebo-ok.com,社交媒体
+  - DOMAIN-SUFFIX,faceboak.com,社交媒体
+  - DOMAIN-SUFFIX,facebock.com,社交媒体
+  - DOMAIN-SUFFIX,facebocke.com,社交媒体
+  - DOMAIN-SUFFIX,facebof.com,社交媒体
+  - DOMAIN-SUFFIX,faceboik.com,社交媒体
+  - DOMAIN-SUFFIX,facebok.com,社交媒体
+  - DOMAIN-SUFFIX,facebokbook.com,社交媒体
+  - DOMAIN-SUFFIX,facebokc.com,社交媒体
+  - DOMAIN-SUFFIX,facebokk.com,社交媒体
+  - DOMAIN-SUFFIX,facebokok.com,社交媒体
+  - DOMAIN-SUFFIX,faceboks.com,社交媒体
+  - DOMAIN-SUFFIX,facebol.com,社交媒体
+  - DOMAIN-SUFFIX,facebolk.com,社交媒体
+  - DOMAIN-SUFFIX,facebomok.com,社交媒体
+  - DOMAIN-SUFFIX,faceboo.com,社交媒体
+  - DOMAIN-SUFFIX,facebooa.com,社交媒体
+  - DOMAIN-SUFFIX,faceboob.com,社交媒体
+  - DOMAIN-SUFFIX,faceboobok.com,社交媒体
+  - DOMAIN-SUFFIX,facebooc.com,社交媒体
+  - DOMAIN-SUFFIX,faceboock.com,社交媒体
+  - DOMAIN-SUFFIX,facebood.com,社交媒体
+  - DOMAIN-SUFFIX,facebooe.com,社交媒体
+  - DOMAIN-SUFFIX,faceboof.com,社交媒体
+  - DOMAIN-SUFFIX,facebooi.com,社交媒体
+  - DOMAIN-SUFFIX,facebooik.com,社交媒体
+  - DOMAIN-SUFFIX,facebooik.org,社交媒体
+  - DOMAIN-SUFFIX,facebooj.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-corp.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-covid-19.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-ebook.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-forum.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-hardware.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-inc.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-login.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-newsroom.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-newsroom.org,社交媒体
+  - DOMAIN-SUFFIX,facebook-pmdcenter.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-pmdcenter.net,社交媒体
+  - DOMAIN-SUFFIX,facebook-pmdcenter.org,社交媒体
+  - DOMAIN-SUFFIX,facebook-privacy.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-program.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-studio.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-support.org,社交媒体
+  - DOMAIN-SUFFIX,facebook-texas-holdem.com,社交媒体
+  - DOMAIN-SUFFIX,facebook-texas-holdem.net,社交媒体
+  - DOMAIN-SUFFIX,facebook.br,社交媒体
+  - DOMAIN-SUFFIX,facebook.ca,社交媒体
+  - DOMAIN-SUFFIX,facebook.cc,社交媒体
+  - DOMAIN-SUFFIX,facebook.com,社交媒体
+  - DOMAIN-SUFFIX,facebook.design,社交媒体
+  - DOMAIN-SUFFIX,facebook.hu,社交媒体
+  - DOMAIN-SUFFIX,facebook.in,社交媒体
+  - DOMAIN-SUFFIX,facebook.net,社交媒体
+  - DOMAIN-SUFFIX,facebook.nl,社交媒体
+  - DOMAIN-SUFFIX,facebook.org,社交媒体
+  - DOMAIN-SUFFIX,facebook.se,社交媒体
+  - DOMAIN-SUFFIX,facebook.shop,社交媒体
+  - DOMAIN-SUFFIX,facebook.tv,社交媒体
+  - DOMAIN-SUFFIX,facebook.us,社交媒体
+  - DOMAIN-SUFFIX,facebook.wang,社交媒体
+  - DOMAIN-SUFFIX,facebook123.org,社交媒体
+  - DOMAIN-SUFFIX,facebook30.com,社交媒体
+  - DOMAIN-SUFFIX,facebook30.net,社交媒体
+  - DOMAIN-SUFFIX,facebook30.org,社交媒体
+  - DOMAIN-SUFFIX,facebook4business.com,社交媒体
+  - DOMAIN-SUFFIX,facebookads.com,社交媒体
+  - DOMAIN-SUFFIX,facebookadvertisingsecrets.com,社交媒体
+  - DOMAIN-SUFFIX,facebookappcenter.info,社交媒体
+  - DOMAIN-SUFFIX,facebookappcenter.net,社交媒体
+  - DOMAIN-SUFFIX,facebookappcenter.org,社交媒体
+  - DOMAIN-SUFFIX,facebookatschool.com,社交媒体
+  - DOMAIN-SUFFIX,facebookawards.com,社交媒体
+  - DOMAIN-SUFFIX,facebookblueprint.net,社交媒体
+  - DOMAIN-SUFFIX,facebookbrand.com,社交媒体
+  - DOMAIN-SUFFIX,facebookbrand.net,社交媒体
+  - DOMAIN-SUFFIX,facebookcanadianelectionintegrityinitiative.com,社交媒体
+  - DOMAIN-SUFFIX,facebookcareer.com,社交媒体
+  - DOMAIN-SUFFIX,facebookcheats.com,社交媒体
+  - DOMAIN-SUFFIX,facebookck.com,社交媒体
+  - DOMAIN-SUFFIX,facebookclub.com,社交媒体
+  - DOMAIN-SUFFIX,facebookcom.com,社交媒体
+  - DOMAIN-SUFFIX,facebookconnect.com,社交媒体
+  - DOMAIN-SUFFIX,facebookconsultant.org,社交媒体
+  - DOMAIN-SUFFIX,facebookcoronavirus.com,社交媒体
+  - DOMAIN-SUFFIX,facebookcovers.org,社交媒体
+  - DOMAIN-SUFFIX,facebookcredits.info,社交媒体
+  - DOMAIN-SUFFIX,facebookdating.net,社交媒体
+  - DOMAIN-SUFFIX,facebookdevelopergarage.com,社交媒体
+  - DOMAIN-SUFFIX,facebookdusexe.org,社交媒体
+  - DOMAIN-SUFFIX,facebookemail.com,社交媒体
+  - DOMAIN-SUFFIX,facebookenespanol.com,社交媒体
+  - DOMAIN-SUFFIX,facebookexchange.com,社交媒体
+  - DOMAIN-SUFFIX,facebookexchange.net,社交媒体
+  - DOMAIN-SUFFIX,facebookfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,facebookflow.com,社交媒体
+  - DOMAIN-SUFFIX,facebookgames.com,社交媒体
+  - DOMAIN-SUFFIX,facebookgraphsearch.com,社交媒体
+  - DOMAIN-SUFFIX,facebookgraphsearch.info,社交媒体
+  - DOMAIN-SUFFIX,facebookgroups.com,社交媒体
+  - DOMAIN-SUFFIX,facebookhome.cc,社交媒体
+  - DOMAIN-SUFFIX,facebookhome.com,社交媒体
+  - DOMAIN-SUFFIX,facebookhome.info,社交媒体
+  - DOMAIN-SUFFIX,facebookhub.com,社交媒体
+  - DOMAIN-SUFFIX,facebooki.com,社交媒体
+  - DOMAIN-SUFFIX,facebookinc.com,社交媒体
+  - DOMAIN-SUFFIX,facebookland.com,社交媒体
+  - DOMAIN-SUFFIX,facebooklikeexchange.com,社交媒体
+  - DOMAIN-SUFFIX,facebooklive.com,社交媒体
+  - DOMAIN-SUFFIX,facebooklivestaging.net,社交媒体
+  - DOMAIN-SUFFIX,facebooklivestaging.org,社交媒体
+  - DOMAIN-SUFFIX,facebooklogin.com,社交媒体
+  - DOMAIN-SUFFIX,facebooklogin.info,社交媒体
+  - DOMAIN-SUFFIX,facebookloginhelp.net,社交媒体
+  - DOMAIN-SUFFIX,facebooklogs.com,社交媒体
+  - DOMAIN-SUFFIX,facebookmail.com,社交媒体
+  - DOMAIN-SUFFIX,facebookmail.tv,社交媒体
+  - DOMAIN-SUFFIX,facebookmanager.info,社交媒体
+  - DOMAIN-SUFFIX,facebookmarketing.info,社交媒体
+  - DOMAIN-SUFFIX,facebookmarketingpartner.com,社交媒体
+  - DOMAIN-SUFFIX,facebookmarketingpartners.com,社交媒体
+  - DOMAIN-SUFFIX,facebookmobile.com,社交媒体
+  - DOMAIN-SUFFIX,facebookmsn.com,社交媒体
+  - DOMAIN-SUFFIX,facebooknews.com,社交媒体
+  - DOMAIN-SUFFIX,facebooknfl.com,社交媒体
+  - DOMAIN-SUFFIX,facebooknude.com,社交媒体
+  - DOMAIN-SUFFIX,facebookofsex.com,社交媒体
+  - DOMAIN-SUFFIX,facebookook.com,社交媒体
+  - DOMAIN-SUFFIX,facebookpaper.com,社交媒体
+  - DOMAIN-SUFFIX,facebookpay.com,社交媒体
+  - DOMAIN-SUFFIX,facebookphonenumber.net,社交媒体
+  - DOMAIN-SUFFIX,facebookphoto.com,社交媒体
+  - DOMAIN-SUFFIX,facebookphotos.com,社交媒体
+  - DOMAIN-SUFFIX,facebookpmdcenter.com,社交媒体
+  - DOMAIN-SUFFIX,facebookpoke.net,社交媒体
+  - DOMAIN-SUFFIX,facebookpoke.org,社交媒体
+  - DOMAIN-SUFFIX,facebookpoker.info,社交媒体
+  - DOMAIN-SUFFIX,facebookpokerchips.info,社交媒体
+  - DOMAIN-SUFFIX,facebookporn.net,社交媒体
+  - DOMAIN-SUFFIX,facebookporn.org,社交媒体
+  - DOMAIN-SUFFIX,facebookporno.net,社交媒体
+  - DOMAIN-SUFFIX,facebookportal.com,社交媒体
+  - DOMAIN-SUFFIX,facebookquotes4u.com,社交媒体
+  - DOMAIN-SUFFIX,facebooks.com,社交媒体
+  - DOMAIN-SUFFIX,facebooksafety.com,社交媒体
+  - DOMAIN-SUFFIX,facebooksecurity.net,社交媒体
+  - DOMAIN-SUFFIX,facebookshop.com,社交媒体
+  - DOMAIN-SUFFIX,facebooksignup.net,社交媒体
+  - DOMAIN-SUFFIX,facebooksite.net,社交媒体
+  - DOMAIN-SUFFIX,facebookstories.com,社交媒体
+  - DOMAIN-SUFFIX,facebookstudios.net,社交媒体
+  - DOMAIN-SUFFIX,facebookstudios.org,社交媒体
+  - DOMAIN-SUFFIX,facebooksupplier.com,社交媒体
+  - DOMAIN-SUFFIX,facebooksuppliers.com,社交媒体
+  - DOMAIN-SUFFIX,facebookswagemea.com,社交媒体
+  - DOMAIN-SUFFIX,facebookswagstore.com,社交媒体
+  - DOMAIN-SUFFIX,facebooksz.com,社交媒体
+  - DOMAIN-SUFFIX,facebookthreads.net,社交媒体
+  - DOMAIN-SUFFIX,facebooktv.net,社交媒体
+  - DOMAIN-SUFFIX,facebooktv.org,社交媒体
+  - DOMAIN-SUFFIX,facebookvacation.com,社交媒体
+  - DOMAIN-SUFFIX,facebookw.com,社交媒体
+  - DOMAIN-SUFFIX,facebookwork.com,社交媒体
+  - DOMAIN-SUFFIX,facebookworld.com,社交媒体
+  - DOMAIN-SUFFIX,facebool.com,社交媒体
+  - DOMAIN-SUFFIX,facebool.info,社交媒体
+  - DOMAIN-SUFFIX,facebooll.com,社交媒体
+  - DOMAIN-SUFFIX,faceboom.com,社交媒体
+  - DOMAIN-SUFFIX,faceboon.com,社交媒体
+  - DOMAIN-SUFFIX,faceboonk.com,社交媒体
+  - DOMAIN-SUFFIX,faceboooik.com,社交媒体
+  - DOMAIN-SUFFIX,faceboook.com,社交媒体
+  - DOMAIN-SUFFIX,faceboop.com,社交媒体
+  - DOMAIN-SUFFIX,faceboot.com,社交媒体
+  - DOMAIN-SUFFIX,faceboox.com,社交媒体
+  - DOMAIN-SUFFIX,facebopk.com,社交媒体
+  - DOMAIN-SUFFIX,facebpook.com,社交媒体
+  - DOMAIN-SUFFIX,facebuk.com,社交媒体
+  - DOMAIN-SUFFIX,facebuok.com,社交媒体
+  - DOMAIN-SUFFIX,facebvook.com,社交媒体
+  - DOMAIN-SUFFIX,facebyook.com,社交媒体
+  - DOMAIN-SUFFIX,facebzook.com,社交媒体
+  - DOMAIN-SUFFIX,facecbgook.com,社交媒体
+  - DOMAIN-SUFFIX,facecbook.com,社交媒体
+  - DOMAIN-SUFFIX,facecbook.org,社交媒体
+  - DOMAIN-SUFFIX,facecook.com,社交媒体
+  - DOMAIN-SUFFIX,facecook.org,社交媒体
+  - DOMAIN-SUFFIX,facedbook.com,社交媒体
+  - DOMAIN-SUFFIX,faceebok.com,社交媒体
+  - DOMAIN-SUFFIX,faceebook.com,社交媒体
+  - DOMAIN-SUFFIX,faceebot.com,社交媒体
+  - DOMAIN-SUFFIX,facegbok.com,社交媒体
+  - DOMAIN-SUFFIX,facegbook.com,社交媒体
+  - DOMAIN-SUFFIX,faceobk.com,社交媒体
+  - DOMAIN-SUFFIX,faceobok.com,社交媒体
+  - DOMAIN-SUFFIX,faceobook.com,社交媒体
+  - DOMAIN-SUFFIX,faceook.com,社交媒体
+  - DOMAIN-SUFFIX,facerbooik.com,社交媒体
+  - DOMAIN-SUFFIX,facerbook.com,社交媒体
+  - DOMAIN-SUFFIX,facesbooc.com,社交媒体
+  - DOMAIN-SUFFIX,facesounds.com,社交媒体
+  - DOMAIN-SUFFIX,facetook.com,社交媒体
+  - DOMAIN-SUFFIX,facevbook.com,社交媒体
+  - DOMAIN-SUFFIX,facewbook.co,社交媒体
+  - DOMAIN-SUFFIX,facewook.com,社交媒体
+  - DOMAIN-SUFFIX,facfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,facfebook.com,社交媒体
+  - DOMAIN-SUFFIX,faciometrics.com,社交媒体
+  - DOMAIN-SUFFIX,fackebook.com,社交媒体
+  - DOMAIN-SUFFIX,facnbook.com,社交媒体
+  - DOMAIN-SUFFIX,facrbook.com,社交媒体
+  - DOMAIN-SUFFIX,facvebook.com,社交媒体
+  - DOMAIN-SUFFIX,facwebook.com,社交媒体
+  - DOMAIN-SUFFIX,facxebook.com,社交媒体
+  - DOMAIN-SUFFIX,fadebook.com,社交媒体
+  - DOMAIN-SUFFIX,faebok.com,社交媒体
+  - DOMAIN-SUFFIX,faebook.com,社交媒体
+  - DOMAIN-SUFFIX,faebookc.com,社交媒体
+  - DOMAIN-SUFFIX,faeboook.com,社交媒体
+  - DOMAIN-SUFFIX,faecebok.com,社交媒体
+  - DOMAIN-SUFFIX,faesebook.com,社交媒体
+  - DOMAIN-SUFFIX,fafacebook.com,社交媒体
+  - DOMAIN-SUFFIX,faicbooc.com,社交媒体
+  - DOMAIN-SUFFIX,fasebokk.com,社交媒体
+  - DOMAIN-SUFFIX,fasebook.com,社交媒体
+  - DOMAIN-SUFFIX,faseboox.com,社交媒体
+  - DOMAIN-SUFFIX,fasttext.cc,社交媒体
+  - DOMAIN-SUFFIX,favebook.com,社交媒体
+  - DOMAIN-SUFFIX,faycbok.com,社交媒体
+  - DOMAIN-SUFFIX,fb.careers,社交媒体
+  - DOMAIN-SUFFIX,fb.com,社交媒体
+  - DOMAIN-SUFFIX,fb.gg,社交媒体
+  - DOMAIN-SUFFIX,fb.me,社交媒体
+  - DOMAIN-SUFFIX,fb.watch,社交媒体
+  - DOMAIN-SUFFIX,fbacebook.com,社交媒体
+  - DOMAIN-SUFFIX,fbaddins.com,社交媒体
+  - DOMAIN-SUFFIX,fbbmarket.com,社交媒体
+  - DOMAIN-SUFFIX,fbboostyourbusiness.com,社交媒体
+  - DOMAIN-SUFFIX,fbcdn-a.akamaihd.net,社交媒体
+  - DOMAIN-SUFFIX,fbcdn.com,社交媒体
+  - DOMAIN-SUFFIX,fbcdn.net,社交媒体
+  - DOMAIN-SUFFIX,fbf8.com,社交媒体
+  - DOMAIN-SUFFIX,fbfeedback.com,社交媒体
+  - DOMAIN-SUFFIX,fbhome.com,社交媒体
+  - DOMAIN-SUFFIX,fbidb.io,社交媒体
+  - DOMAIN-SUFFIX,fbinc.com,社交媒体
+  - DOMAIN-SUFFIX,fbinfer.com,社交媒体
+  - DOMAIN-SUFFIX,fbinnovation.com,社交媒体
+  - DOMAIN-SUFFIX,fblitho.com,社交媒体
+  - DOMAIN-SUFFIX,fbmarketing.com,社交媒体
+  - DOMAIN-SUFFIX,fbmessenger.com,社交媒体
+  - DOMAIN-SUFFIX,fbredex.com,社交媒体
+  - DOMAIN-SUFFIX,fbreg.com,社交媒体
+  - DOMAIN-SUFFIX,fbrell.com,社交媒体
+  - DOMAIN-SUFFIX,fbrpms.com,社交媒体
+  - DOMAIN-SUFFIX,fbsbx.com,社交媒体
+  - DOMAIN-SUFFIX,fbsbx.net,社交媒体
+  - DOMAIN-SUFFIX,fbsupport-covid.net,社交媒体
+  - DOMAIN-SUFFIX,fbthirdpartypixel.com,社交媒体
+  - DOMAIN-SUFFIX,fbthirdpartypixel.net,社交媒体
+  - DOMAIN-SUFFIX,fbthirdpartypixel.org,社交媒体
+  - DOMAIN-SUFFIX,fburl.com,社交媒体
+  - DOMAIN-SUFFIX,fbwat.ch,社交媒体
+  - DOMAIN-SUFFIX,fbworkmail.com,社交媒体
+  - DOMAIN-SUFFIX,fcacebook.com,社交媒体
+  - DOMAIN-SUFFIX,fcaebook.com,社交媒体
+  - DOMAIN-SUFFIX,fcebook.com,社交媒体
+  - DOMAIN-SUFFIX,fcebookk.com,社交媒体
+  - DOMAIN-SUFFIX,fcfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,fdacebook.info,社交媒体
+  - DOMAIN-SUFFIX,feacboo.com,社交媒体
+  - DOMAIN-SUFFIX,feacbook.com,社交媒体
+  - DOMAIN-SUFFIX,feacbooke.com,社交媒体
+  - DOMAIN-SUFFIX,feacebook.com,社交媒体
+  - DOMAIN-SUFFIX,fecbbok.com,社交媒体
+  - DOMAIN-SUFFIX,fecbooc.com,社交媒体
+  - DOMAIN-SUFFIX,fecbook.com,社交媒体
+  - DOMAIN-SUFFIX,feceboock.com,社交媒体
+  - DOMAIN-SUFFIX,fecebook.net,社交媒体
+  - DOMAIN-SUFFIX,feceboox.com,社交媒体
+  - DOMAIN-SUFFIX,fececbook.com,社交媒体
+  - DOMAIN-SUFFIX,feook.com,社交媒体
+  - DOMAIN-SUFFIX,ferabook.com,社交媒体
+  - DOMAIN-SUFFIX,fescebook.com,社交媒体
+  - DOMAIN-SUFFIX,fesebook.com,社交媒体
+  - DOMAIN-SUFFIX,ffacebook.com,社交媒体
+  - DOMAIN-SUFFIX,fgacebook.com,社交媒体
+  - DOMAIN-SUFFIX,ficeboock.com,社交媒体
+  - DOMAIN-SUFFIX,flow.dev,社交媒体
+  - DOMAIN-SUFFIX,flow.org,社交媒体
+  - DOMAIN-SUFFIX,flowtype.org,社交媒体
+  - DOMAIN-SUFFIX,fmcebook.com,社交媒体
+  - DOMAIN-SUFFIX,fnacebook.com,社交媒体
+  - DOMAIN-SUFFIX,fosebook.com,社交媒体
+  - DOMAIN-SUFFIX,fpacebook.com,社交媒体
+  - DOMAIN-SUFFIX,fqcebook.com,社交媒体
+  - DOMAIN-SUFFIX,fracebook.com,社交媒体
+  - DOMAIN-SUFFIX,freeb.com,社交媒体
+  - DOMAIN-SUFFIX,freebasics.com,社交媒体
+  - DOMAIN-SUFFIX,freebasics.net,社交媒体
+  - DOMAIN-SUFFIX,freebs.com,社交媒体
+  - DOMAIN-SUFFIX,freefacebook.com,社交媒体
+  - DOMAIN-SUFFIX,freefacebook.net,社交媒体
+  - DOMAIN-SUFFIX,freefacebookads.net,社交媒体
+  - DOMAIN-SUFFIX,freefblikes.com,社交媒体
+  - DOMAIN-SUFFIX,freindfeed.com,社交媒体
+  - DOMAIN-SUFFIX,frescolib.org,社交媒体
+  - DOMAIN-SUFFIX,friendbook.info,社交媒体
+  - DOMAIN-SUFFIX,friendfed.com,社交媒体
+  - DOMAIN-SUFFIX,friendfeed-api.com,社交媒体
+  - DOMAIN-SUFFIX,friendfeed-media.com,社交媒体
+  - DOMAIN-SUFFIX,friendfeed.com,社交媒体
+  - DOMAIN-SUFFIX,friendfeedmedia.com,社交媒体
+  - DOMAIN-SUFFIX,fsacebok.com,社交媒体
+  - DOMAIN-SUFFIX,fscebook.com,社交媒体
+  - DOMAIN-SUFFIX,fundraisingwithfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,funnyfacebook.org,社交媒体
+  - DOMAIN-SUFFIX,futureofbusinesssurvey.org,社交媒体
+  - DOMAIN-SUFFIX,gacebook.com,社交媒体
+  - DOMAIN-SUFFIX,gameroom.com,社交媒体
+  - DOMAIN-SUFFIX,gcld-line.com,社交媒体
+  - DOMAIN-SUFFIX,gfacecbook.com,社交媒体
+  - DOMAIN-SUFFIX,groups.com,社交媒体
+  - DOMAIN-SUFFIX,hackerfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,hackfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,hackfacebookid.com,社交媒体
+  - DOMAIN-SUFFIX,hacklang.org,社交媒体
+  - DOMAIN-SUFFIX,hhvm.com,社交媒体
+  - DOMAIN-SUFFIX,hifacebook.info,社交媒体
+  - DOMAIN-SUFFIX,howtohackfacebook-account.com,社交媒体
+  - DOMAIN-SUFFIX,hsfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,httpfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,httpsfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,httpwwwfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,i.org,社交媒体
+  - DOMAIN-SUFFIX,ig.me,社交媒体
+  - DOMAIN-SUFFIX,igcdn.com,社交媒体
+  - DOMAIN-SUFFIX,igsonar.com,社交媒体
+  - DOMAIN-SUFFIX,igtv.com,社交媒体
+  - DOMAIN-SUFFIX,imstagram.com,社交媒体
+  - DOMAIN-SUFFIX,imtagram.com,社交媒体
+  - DOMAIN-SUFFIX,instaadder.com,社交媒体
+  - DOMAIN-SUFFIX,instachecker.com,社交媒体
+  - DOMAIN-SUFFIX,instafallow.com,社交媒体
+  - DOMAIN-SUFFIX,instafollower.com,社交媒体
+  - DOMAIN-SUFFIX,instagainer.com,社交媒体
+  - DOMAIN-SUFFIX,instagda.com,社交媒体
+  - DOMAIN-SUFFIX,instagify.com,社交媒体
+  - DOMAIN-SUFFIX,instagmania.com,社交媒体
+  - DOMAIN-SUFFIX,instagor.com,社交媒体
+  - DOMAIN-SUFFIX,instagr.am,社交媒体
+  - DOMAIN-SUFFIX,instagram-brand.com,社交媒体
+  - DOMAIN-SUFFIX,instagram-engineering.com,社交媒体
+  - DOMAIN-SUFFIX,instagram-help.com,社交媒体
+  - DOMAIN-SUFFIX,instagram-press.com,社交媒体
+  - DOMAIN-SUFFIX,instagram-press.net,社交媒体
+  - DOMAIN-SUFFIX,instagram.com,社交媒体
+  - DOMAIN-SUFFIX,instagramci.com,社交媒体
+  - DOMAIN-SUFFIX,instagramcn.com,社交媒体
+  - DOMAIN-SUFFIX,instagramdi.com,社交媒体
+  - DOMAIN-SUFFIX,instagramhashtags.net,社交媒体
+  - DOMAIN-SUFFIX,instagramhilecim.com,社交媒体
+  - DOMAIN-SUFFIX,instagramhilesi.org,社交媒体
+  - DOMAIN-SUFFIX,instagramium.com,社交媒体
+  - DOMAIN-SUFFIX,instagramizlenme.com,社交媒体
+  - DOMAIN-SUFFIX,instagramkusu.com,社交媒体
+  - DOMAIN-SUFFIX,instagramlogin.com,社交媒体
+  - DOMAIN-SUFFIX,instagramm.com,社交媒体
+  - DOMAIN-SUFFIX,instagramn.com,社交媒体
+  - DOMAIN-SUFFIX,instagrampartners.com,社交媒体
+  - DOMAIN-SUFFIX,instagramphoto.com,社交媒体
+  - DOMAIN-SUFFIX,instagramq.com,社交媒体
+  - DOMAIN-SUFFIX,instagramsepeti.com,社交媒体
+  - DOMAIN-SUFFIX,instagramtakipcisatinal.net,社交媒体
+  - DOMAIN-SUFFIX,instagramtakiphilesi.com,社交媒体
+  - DOMAIN-SUFFIX,instagramtips.com,社交媒体
+  - DOMAIN-SUFFIX,instagramtr.com,社交媒体
+  - DOMAIN-SUFFIX,instagran.com,社交媒体
+  - DOMAIN-SUFFIX,instagranm.com,社交媒体
+  - DOMAIN-SUFFIX,instagrem.com,社交媒体
+  - DOMAIN-SUFFIX,instagrm.com,社交媒体
+  - DOMAIN-SUFFIX,instagtram.com,社交媒体
+  - DOMAIN-SUFFIX,instagy.com,社交媒体
+  - DOMAIN-SUFFIX,instamgram.com,社交媒体
+  - DOMAIN-SUFFIX,instangram.com,社交媒体
+  - DOMAIN-SUFFIX,instanttelegram.com,社交媒体
+  - DOMAIN-SUFFIX,instaplayer.net,社交媒体
+  - DOMAIN-SUFFIX,instastyle.tv,社交媒体
+  - DOMAIN-SUFFIX,instgram.com,社交媒体
+  - DOMAIN-SUFFIX,intagram.com,社交媒体
+  - DOMAIN-SUFFIX,intagrm.com,社交媒体
+  - DOMAIN-SUFFIX,internet.org,社交媒体
+  - DOMAIN-SUFFIX,intgram.com,社交媒体
+  - DOMAIN-SUFFIX,ip6.static.sl-reverse.com,社交媒体
+  - DOMAIN-SUFFIX,kingstagram.com,社交媒体
+  - DOMAIN-SUFFIX,klik.me,社交媒体
+  - DOMAIN-SUFFIX,lin.ee,社交媒体
+  - DOMAIN-SUFFIX,line-apps-beta.com,社交媒体
+  - DOMAIN-SUFFIX,line-apps-rc.com,社交媒体
+  - DOMAIN-SUFFIX,line-apps.com,社交媒体
+  - DOMAIN-SUFFIX,line-beta.me,社交媒体
+  - DOMAIN-SUFFIX,line-cdn.net,社交媒体
+  - DOMAIN-SUFFIX,line-scdn.net,社交媒体
+  - DOMAIN-SUFFIX,line.biz,社交媒体
+  - DOMAIN-SUFFIX,line.me,社交媒体
+  - DOMAIN-SUFFIX,line.naver.jp,社交媒体
+  - DOMAIN-SUFFIX,linecorp.com,社交媒体
+  - DOMAIN-SUFFIX,linefriends.com,社交媒体
+  - DOMAIN-SUFFIX,linefriends.com.tw,社交媒体
+  - DOMAIN-SUFFIX,linegame.jp,社交媒体
+  - DOMAIN-SUFFIX,linemobile.com,社交媒体
+  - DOMAIN-SUFFIX,linemyshop.com,社交媒体
+  - DOMAIN-SUFFIX,lineshoppingseller.com,社交媒体
+  - DOMAIN-SUFFIX,linetv.tw,社交媒体
+  - DOMAIN-SUFFIX,liverail.com,社交媒体
+  - DOMAIN-SUFFIX,liverail.tv,社交媒体
+  - DOMAIN-SUFFIX,lnstagram-help.com,社交媒体
+  - DOMAIN-SUFFIX,login-account.net,社交媒体
+  - DOMAIN-SUFFIX,m.me,社交媒体
+  - DOMAIN-SUFFIX,makeitopen.com,社交媒体
+  - DOMAIN-SUFFIX,markzuckerberg.com,社交媒体
+  - DOMAIN-SUFFIX,mcrouter.net,社交媒体
+  - DOMAIN-SUFFIX,mcrouter.org,社交媒体
+  - DOMAIN-SUFFIX,messenger.com,社交媒体
+  - DOMAIN-SUFFIX,messengerdevelopers.com,社交媒体
+  - DOMAIN-SUFFIX,meta.com,社交媒体
+  - DOMAIN-SUFFIX,midentsolutions.com,社交媒体
+  - DOMAIN-SUFFIX,mobilefacebook.com,社交媒体
+  - DOMAIN-SUFFIX,moneywithfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,myfbfans.com,社交媒体
+  - DOMAIN-SUFFIX,nbabot.net,社交媒体
+  - DOMAIN-SUFFIX,newsfeed.com,社交媒体
+  - DOMAIN-SUFFIX,nextstop.com,社交媒体
+  - DOMAIN-SUFFIX,ocul.us,社交媒体
+  - DOMAIN-SUFFIX,oculus-china.com,社交媒体
+  - DOMAIN-SUFFIX,oculus.com,社交媒体
+  - DOMAIN-SUFFIX,oculus2014.com,社交媒体
+  - DOMAIN-SUFFIX,oculus3d.com,社交媒体
+  - DOMAIN-SUFFIX,oculusblog.com,社交媒体
+  - DOMAIN-SUFFIX,oculusbrand.com,社交媒体
+  - DOMAIN-SUFFIX,oculuscasino.net,社交媒体
+  - DOMAIN-SUFFIX,oculuscdn.com,社交媒体
+  - DOMAIN-SUFFIX,oculusconnect.com,社交媒体
+  - DOMAIN-SUFFIX,oculusdiving.com,社交媒体
+  - DOMAIN-SUFFIX,oculusforbusiness.com,社交媒体
+  - DOMAIN-SUFFIX,oculusrift.com,社交媒体
+  - DOMAIN-SUFFIX,oculusvr.com,社交媒体
+  - DOMAIN-SUFFIX,ogp.me,社交媒体
+  - DOMAIN-SUFFIX,oninstagram.com,社交媒体
+  - DOMAIN-SUFFIX,online-deals.net,社交媒体
+  - DOMAIN-SUFFIX,online-instagram.com,社交媒体
+  - DOMAIN-SUFFIX,onlineinstagram.com,社交媒体
+  - DOMAIN-SUFFIX,opencreate.org,社交媒体
+  - DOMAIN-SUFFIX,opengraphprotocol.com,社交媒体
+  - DOMAIN-SUFFIX,opengraphprotocol.org,社交媒体
+  - DOMAIN-SUFFIX,parse.com,社交媒体
+  - DOMAIN-SUFFIX,periscope.tv,社交媒体
+  - DOMAIN-SUFFIX,pixel.facebook.com,社交媒体
+  - DOMAIN-SUFFIX,powersunitedvr.com,社交媒体
+  - DOMAIN-SUFFIX,pscp.tv,社交媒体
+  - DOMAIN-SUFFIX,pyrobot.org,社交媒体
+  - DOMAIN-SUFFIX,reachtheworldonfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,react.com,社交媒体
+  - DOMAIN-SUFFIX,reactjs.com,社交媒体
+  - DOMAIN-SUFFIX,reactjs.org,社交媒体
+  - DOMAIN-SUFFIX,recoiljs.org,社交媒体
+  - DOMAIN-SUFFIX,redkix.com,社交媒体
+  - DOMAIN-SUFFIX,rocksdb.com,社交媒体
+  - DOMAIN-SUFFIX,rocksdb.net,社交媒体
+  - DOMAIN-SUFFIX,rocksdb.org,社交媒体
+  - DOMAIN-SUFFIX,shopfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,sportsfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,sportstream.com,社交媒体
+  - DOMAIN-SUFFIX,supportfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,t.co,社交媒体
+  - DOMAIN-SUFFIX,tellapart.com,社交媒体
+  - DOMAIN-SUFFIX,terragraph.com,社交媒体
+  - DOMAIN-SUFFIX,tfbnw.net,社交媒体
+  - DOMAIN-SUFFIX,thefacebook.com,社交媒体
+  - DOMAIN-SUFFIX,thefacebook.net,社交媒体
+  - DOMAIN-SUFFIX,thefind.com,社交媒体
+  - DOMAIN-SUFFIX,theinstagramhack.com,社交媒体
+  - DOMAIN-SUFFIX,toplayerserver.com,社交媒体
+  - DOMAIN-SUFFIX,tweetdeck.com,社交媒体
+  - DOMAIN-SUFFIX,twimg.co,社交媒体
+  - DOMAIN-SUFFIX,twimg.com,社交媒体
+  - DOMAIN-SUFFIX,twimg.org,社交媒体
+  - DOMAIN-SUFFIX,twitpic.com,社交媒体
+  - DOMAIN-SUFFIX,twitter.biz,社交媒体
+  - DOMAIN-SUFFIX,twitter.com,社交媒体
+  - DOMAIN-SUFFIX,twitter.jp,社交媒体
+  - DOMAIN-SUFFIX,twitter.map.fastly.net,社交媒体
+  - DOMAIN-SUFFIX,twittercommunity.com,社交媒体
+  - DOMAIN-SUFFIX,twitterflightschool.com,社交媒体
+  - DOMAIN-SUFFIX,twitterinc.com,社交媒体
+  - DOMAIN-SUFFIX,twitteroauth.com,社交媒体
+  - DOMAIN-SUFFIX,twitterstat.us,社交媒体
+  - DOMAIN-SUFFIX,twtrdns.net,社交媒体
+  - DOMAIN-SUFFIX,twttr.com,社交媒体
+  - DOMAIN-SUFFIX,twttr.net,社交媒体
+  - DOMAIN-SUFFIX,twvid.com,社交媒体
+  - DOMAIN-SUFFIX,viewpointsfromfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,vine.co,社交媒体
+  - DOMAIN-SUFFIX,wa.me,社交媒体
+  - DOMAIN-SUFFIX,web-instagram.net,社交媒体
+  - DOMAIN-SUFFIX,whatsapp.biz,社交媒体
+  - DOMAIN-SUFFIX,whatsapp.cc,社交媒体
+  - DOMAIN-SUFFIX,whatsapp.com,社交媒体
+  - DOMAIN-SUFFIX,whatsapp.info,社交媒体
+  - DOMAIN-SUFFIX,whatsapp.net,社交媒体
+  - DOMAIN-SUFFIX,whatsapp.org,社交媒体
+  - DOMAIN-SUFFIX,whatsapp.tv,社交媒体
+  - DOMAIN-SUFFIX,whatsappbrand.com,社交媒体
+  - DOMAIN-SUFFIX,whyfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,workplace.com,社交媒体
+  - DOMAIN-SUFFIX,workplaceusecases.com,社交媒体
+  - DOMAIN-SUFFIX,worldhack.com,社交媒体
+  - DOMAIN-SUFFIX,www-facebook.com,社交媒体
+  - DOMAIN-SUFFIX,wwwfacebok.com,社交媒体
+  - DOMAIN-SUFFIX,wwwfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,wwwinstagram.com,社交媒体
+  - DOMAIN-SUFFIX,wwwmfacebook.com,社交媒体
+  - DOMAIN-SUFFIX,x.com,社交媒体
+  - DOMAIN-SUFFIX,yogalayout.com,社交媒体
+  - DOMAIN-SUFFIX,zuckerberg.com,社交媒体
+  - DOMAIN-SUFFIX,zuckerberg.net,社交媒体
   - DOMAIN,music.youtube.com,🎵 海外音乐
   - DOMAIN,audio-ak-spotify-com.akamaized.net,🎵 海外音乐
   - DOMAIN,audio4-ak-spotify-com.akamaized.net,🎵 海外音乐
@@ -4749,7 +5358,6 @@ rules:
   - DOMAIN-SUFFIX,abs.edu,🚀 全局设置
   - DOMAIN-SUFFIX,acast.com,🚀 全局设置
   - DOMAIN-SUFFIX,accim.org,🚀 全局设置
-  - DOMAIN-SUFFIX,accountkit.com,🚀 全局设置
   - DOMAIN-SUFFIX,aceros-de-hispania.com,🚀 全局设置
   - DOMAIN-SUFFIX,acevpn.com,🚀 全局设置
   - DOMAIN-SUFFIX,acg18.me,🚀 全局设置
@@ -5387,7 +5995,6 @@ rules:
   - DOMAIN-SUFFIX,cdjp.org,🚀 全局设置
   - DOMAIN-SUFFIX,cdn-telegram.org,🚀 全局设置
   - DOMAIN-SUFFIX,cdnews.com.tw,🚀 全局设置
-  - DOMAIN-SUFFIX,cdninstagram.com,🚀 全局设置
   - DOMAIN-SUFFIX,cdp1989.org,🚀 全局设置
   - DOMAIN-SUFFIX,cdp1998.org,🚀 全局设置
   - DOMAIN-SUFFIX,cdp2006.org,🚀 全局设置
@@ -6117,18 +6724,8 @@ rules:
   - DOMAIN-SUFFIX,ezpeer.com,🚀 全局设置
   - DOMAIN-SUFFIX,ezua.com,🚀 全局设置
   - DOMAIN-SUFFIX,f2pool.com,🚀 全局设置
-  - DOMAIN-SUFFIX,f8.com,🚀 全局设置
   - DOMAIN-SUFFIX,fa.gov.tw,🚀 全局设置
-  - DOMAIN-SUFFIX,facebook.br,🚀 全局设置
   - DOMAIN-SUFFIX,facebook.de,🚀 全局设置
-  - DOMAIN-SUFFIX,facebook.design,🚀 全局设置
-  - DOMAIN-SUFFIX,facebook.hu,🚀 全局设置
-  - DOMAIN-SUFFIX,facebook.in,🚀 全局设置
-  - DOMAIN-SUFFIX,facebook.net,🚀 全局设置
-  - DOMAIN-SUFFIX,facebook.nl,🚀 全局设置
-  - DOMAIN-SUFFIX,facebook.se,🚀 全局设置
-  - DOMAIN-SUFFIX,facebookmail.com,🚀 全局设置
-  - DOMAIN-SUFFIX,facebookquotes4u.com,🚀 全局设置
   - DOMAIN-SUFFIX,faceless.me,🚀 全局设置
   - DOMAIN-SUFFIX,facesofnyfw.com,🚀 全局设置
   - DOMAIN-SUFFIX,facesoftibetanselfimmolators.info,🚀 全局设置
@@ -6199,13 +6796,6 @@ rules:
   - DOMAIN-SUFFIX,fawanghuihui.org,🚀 全局设置
   - DOMAIN-SUFFIX,faydao.com,🚀 全局设置
   - DOMAIN-SUFFIX,faz.net,🚀 全局设置
-  - DOMAIN-SUFFIX,fb.com,🚀 全局设置
-  - DOMAIN-SUFFIX,fb.me,🚀 全局设置
-  - DOMAIN-SUFFIX,fb.watch,🚀 全局设置
-  - DOMAIN-SUFFIX,fbaddins.com,🚀 全局设置
-  - DOMAIN-SUFFIX,fbcdn.net,🚀 全局设置
-  - DOMAIN-SUFFIX,fbsbx.com,🚀 全局设置
-  - DOMAIN-SUFFIX,fbworkmail.com,🚀 全局设置
   - DOMAIN-SUFFIX,fc2.com,🚀 全局设置
   - DOMAIN-SUFFIX,fc2blog.net,🚀 全局设置
   - DOMAIN-SUFFIX,fc2china.com,🚀 全局设置
@@ -6370,8 +6960,6 @@ rules:
   - DOMAIN-SUFFIX,freeyellow.com,🚀 全局设置
   - DOMAIN-SUFFIX,freeyoutubeproxy.net,🚀 全局设置
   - DOMAIN-SUFFIX,frienddy.com,🚀 全局设置
-  - DOMAIN-SUFFIX,friendfeed-media.com,🚀 全局设置
-  - DOMAIN-SUFFIX,friendfeed.com,🚀 全局设置
   - DOMAIN-SUFFIX,friendfinder.com,🚀 全局设置
   - DOMAIN-SUFFIX,friends-of-tibet.org,🚀 全局设置
   - DOMAIN-SUFFIX,friendsoftibet.org,🚀 全局设置
@@ -7286,11 +7874,9 @@ rules:
   - DOMAIN-SUFFIX,insecam.org,🚀 全局设置
   - DOMAIN-SUFFIX,inside.com.tw,🚀 全局设置
   - DOMAIN-SUFFIX,insidevoa.com,🚀 全局设置
-  - DOMAIN-SUFFIX,instagram.com,🚀 全局设置
   - DOMAIN-SUFFIX,instanthq.com,🚀 全局设置
   - DOMAIN-SUFFIX,institut-tibetain.org,🚀 全局设置
   - DOMAIN-SUFFIX,interactivebrokers.com,🚀 全局设置
-  - DOMAIN-SUFFIX,internet.org,🚀 全局设置
   - DOMAIN-SUFFIX,internetdefenseleague.org,🚀 全局设置
   - DOMAIN-SUFFIX,internetfreedom.org,🚀 全局设置
   - DOMAIN-SUFFIX,internetpopculture.com,🚀 全局设置
@@ -7655,9 +8241,6 @@ rules:
   - DOMAIN-SUFFIX,lihkg.com,🚀 全局设置
   - DOMAIN-SUFFIX,like.com,🚀 全局设置
   - DOMAIN-SUFFIX,limiao.net,🚀 全局设置
-  - DOMAIN-SUFFIX,line-apps.com,🚀 全局设置
-  - DOMAIN-SUFFIX,line-scdn.net,🚀 全局设置
-  - DOMAIN-SUFFIX,line.me,🚀 全局设置
   - DOMAIN-SUFFIX,linglingfa.com,🚀 全局设置
   - DOMAIN-SUFFIX,lingvodics.com,🚀 全局设置
   - DOMAIN-SUFFIX,link-o-rama.com,🚀 全局设置
@@ -7743,7 +8326,6 @@ rules:
   - DOMAIN-SUFFIX,lzmtnews.org,🚀 全局设置
   - DOMAIN-SUFFIX,m-sport.co.uk,🚀 全局设置
   - DOMAIN-SUFFIX,m-team.cc,🚀 全局设置
-  - DOMAIN-SUFFIX,m.me,🚀 全局设置
   - DOMAIN-SUFFIX,macgamestore.com,🚀 全局设置
   - DOMAIN-SUFFIX,macrovpn.com,🚀 全局设置
   - DOMAIN-SUFFIX,macts.com.tw,🚀 全局设置
@@ -7847,8 +8429,6 @@ rules:
   - DOMAIN-SUFFIX,merit-times.com.tw,🚀 全局设置
   - DOMAIN-SUFFIX,meshrep.com,🚀 全局设置
   - DOMAIN-SUFFIX,mesotw.com,🚀 全局设置
-  - DOMAIN-SUFFIX,messenger.com,🚀 全局设置
-  - DOMAIN-SUFFIX,meta.com,🚀 全局设置
   - DOMAIN-SUFFIX,metacafe.com,🚀 全局设置
   - DOMAIN-SUFFIX,metafilter.com,🚀 全局设置
   - DOMAIN-SUFFIX,metart.com,🚀 全局设置
@@ -8298,8 +8878,6 @@ rules:
   - DOMAIN-SUFFIX,ocreampies.com,🚀 全局设置
   - DOMAIN-SUFFIX,ocry.com,🚀 全局设置
   - DOMAIN-SUFFIX,october-review.org,🚀 全局设置
-  - DOMAIN-SUFFIX,oculus.com,🚀 全局设置
-  - DOMAIN-SUFFIX,oculuscdn.com,🚀 全局设置
   - DOMAIN-SUFFIX,odysee.com,🚀 全局设置
   - DOMAIN-SUFFIX,oex.com,🚀 全局设置
   - DOMAIN-SUFFIX,offbeatchina.com,🚀 全局设置
@@ -8439,7 +9017,6 @@ rules:
   - DOMAIN-SUFFIX,paradisepoker.com,🚀 全局设置
   - DOMAIN-SUFFIX,parkansky.com,🚀 全局设置
   - DOMAIN-SUFFIX,parler.com,🚀 全局设置
-  - DOMAIN-SUFFIX,parse.com,🚀 全局设置
   - DOMAIN-SUFFIX,parsevideo.com,🚀 全局设置
   - DOMAIN-SUFFIX,partycasino.com,🚀 全局设置
   - DOMAIN-SUFFIX,partypoker.com,🚀 全局设置
@@ -8488,7 +9065,6 @@ rules:
   - DOMAIN-SUFFIX,percy.in,🚀 全局设置
   - DOMAIN-SUFFIX,perfect-privacy.com,🚀 全局设置
   - DOMAIN-SUFFIX,perfectgirls.net,🚀 全局设置
-  - DOMAIN-SUFFIX,periscope.tv,🚀 全局设置
   - DOMAIN-SUFFIX,persecutionblog.com,🚀 全局设置
   - DOMAIN-SUFFIX,persiankitty.com,🚀 全局设置
   - DOMAIN-SUFFIX,phapluan.org,🚀 全局设置
@@ -8650,7 +9226,6 @@ rules:
   - DOMAIN-SUFFIX,proyectoclubes.com,🚀 全局设置
   - DOMAIN-SUFFIX,prozz.net,🚀 全局设置
   - DOMAIN-SUFFIX,psblog.name,🚀 全局设置
-  - DOMAIN-SUFFIX,pscp.tv,🚀 全局设置
   - DOMAIN-SUFFIX,pshvpn.com,🚀 全局设置
   - DOMAIN-SUFFIX,psiphon.ca,🚀 全局设置
   - DOMAIN-SUFFIX,psiphon3.com,🚀 全局设置
@@ -8837,7 +9412,6 @@ rules:
   - DOMAIN-SUFFIX,robustnessiskey.com,🚀 全局设置
   - DOMAIN-SUFFIX,rocket-inc.net,🚀 全局设置
   - DOMAIN-SUFFIX,rocketbbs.com,🚀 全局设置
-  - DOMAIN-SUFFIX,rocksdb.org,🚀 全局设置
   - DOMAIN-SUFFIX,rojo.com,🚀 全局设置
   - DOMAIN-SUFFIX,rolfoundation.org,🚀 全局设置
   - DOMAIN-SUFFIX,rolia.net,🚀 全局设置
@@ -9314,7 +9888,6 @@ rules:
   - DOMAIN-SUFFIX,szbbs.net,🚀 全局设置
   - DOMAIN-SUFFIX,szetowah.org.hk,🚀 全局设置
   - DOMAIN-SUFFIX,t-g.com,🚀 全局设置
-  - DOMAIN-SUFFIX,t.co,🚀 全局设置
   - DOMAIN-SUFFIX,t35.com,🚀 全局设置
   - DOMAIN-SUFFIX,t66y.com,🚀 全局设置
   - DOMAIN-SUFFIX,t91y.com,🚀 全局设置
@@ -9440,7 +10013,6 @@ rules:
   - DOMAIN-SUFFIX,thediplomat.com,🚀 全局设置
   - DOMAIN-SUFFIX,thedw.us,🚀 全局设置
   - DOMAIN-SUFFIX,theepochtimes.com,🚀 全局设置
-  - DOMAIN-SUFFIX,thefacebook.com,🚀 全局设置
   - DOMAIN-SUFFIX,thefrontier.hk,🚀 全局设置
   - DOMAIN-SUFFIX,thegay.com,🚀 全局设置
   - DOMAIN-SUFFIX,thegioitinhoc.vn,🚀 全局设置
@@ -9742,7 +10314,6 @@ rules:
   - DOMAIN-SUFFIX,tweetboard.com,🚀 全局设置
   - DOMAIN-SUFFIX,tweetboner.biz,🚀 全局设置
   - DOMAIN-SUFFIX,tweetcs.com,🚀 全局设置
-  - DOMAIN-SUFFIX,tweetdeck.com,🚀 全局设置
   - DOMAIN-SUFFIX,tweetedtimes.com,🚀 全局设置
   - DOMAIN-SUFFIX,tweetmylast.fm,🚀 全局设置
   - DOMAIN-SUFFIX,tweetphoto.com,🚀 全局设置
@@ -9770,7 +10341,6 @@ rules:
   - DOMAIN-SUFFIX,twilio.com,🚀 全局设置
   - DOMAIN-SUFFIX,twilog.org,🚀 全局设置
   - DOMAIN-SUFFIX,twimbow.com,🚀 全局设置
-  - DOMAIN-SUFFIX,twimg.com,🚀 全局设置
   - DOMAIN-SUFFIX,twindexx.com,🚀 全局设置
   - DOMAIN-SUFFIX,twip.me,🚀 全局设置
   - DOMAIN-SUFFIX,twipple.jp,🚀 全局设置
@@ -9792,11 +10362,8 @@ rules:
   - DOMAIN-SUFFIX,twitmania.com,🚀 全局设置
   - DOMAIN-SUFFIX,twitoaster.com,🚀 全局设置
   - DOMAIN-SUFFIX,twitonmsn.com,🚀 全局设置
-  - DOMAIN-SUFFIX,twitpic.com,🚀 全局设置
   - DOMAIN-SUFFIX,twitstat.com,🚀 全局设置
   - DOMAIN-SUFFIX,twittbot.net,🚀 全局设置
-  - DOMAIN-SUFFIX,twitter.com,🚀 全局设置
-  - DOMAIN-SUFFIX,twitter.jp,🚀 全局设置
   - DOMAIN-SUFFIX,twitter4j.org,🚀 全局设置
   - DOMAIN-SUFFIX,twittercounter.com,🚀 全局设置
   - DOMAIN-SUFFIX,twitterfeed.com,🚀 全局设置
@@ -9818,7 +10385,6 @@ rules:
   - DOMAIN-SUFFIX,twt.tl,🚀 全局设置
   - DOMAIN-SUFFIX,twtkr.com,🚀 全局设置
   - DOMAIN-SUFFIX,twtrland.com,🚀 全局设置
-  - DOMAIN-SUFFIX,twttr.com,🚀 全局设置
   - DOMAIN-SUFFIX,twurl.nl,🚀 全局设置
   - DOMAIN-SUFFIX,twyac.org,🚀 全局设置
   - DOMAIN-SUFFIX,txxx.com,🚀 全局设置
@@ -9980,7 +10546,6 @@ rules:
   - DOMAIN-SUFFIX,vimeo.com,🚀 全局设置
   - DOMAIN-SUFFIX,vimperator.org,🚀 全局设置
   - DOMAIN-SUFFIX,vincnd.com,🚀 全局设置
-  - DOMAIN-SUFFIX,vine.co,🚀 全局设置
   - DOMAIN-SUFFIX,vinniev.com,🚀 全局设置
   - DOMAIN-SUFFIX,vip-enterprise.com,🚀 全局设置
   - DOMAIN-SUFFIX,virginia.edu,🚀 全局设置
@@ -10165,8 +10730,6 @@ rules:
   - DOMAIN-SUFFIX,wha.la,🚀 全局设置
   - DOMAIN-SUFFIX,whatblocked.com,🚀 全局设置
   - DOMAIN-SUFFIX,whatbrowser.org,🚀 全局设置
-  - DOMAIN-SUFFIX,whatsapp.com,🚀 全局设置
-  - DOMAIN-SUFFIX,whatsapp.net,🚀 全局设置
   - DOMAIN-SUFFIX,whatsonweibo.com,🚀 全局设置
   - DOMAIN-SUFFIX,wheatseeds.org,🚀 全局设置
   - DOMAIN-SUFFIX,wheelockslatin.com,🚀 全局设置
@@ -10282,7 +10845,6 @@ rules:
   - DOMAIN-SUFFIX,x-berry.com,🚀 全局设置
   - DOMAIN-SUFFIX,x-wall.org,🚀 全局设置
   - DOMAIN-SUFFIX,x.co,🚀 全局设置
-  - DOMAIN-SUFFIX,x.com,🚀 全局设置
   - DOMAIN-SUFFIX,x.company,🚀 全局设置
   - DOMAIN-SUFFIX,x1949x.com,🚀 全局设置
   - DOMAIN-SUFFIX,x24hr.com,🚀 全局设置
@@ -10580,18 +11142,13 @@ rules:
   - DOMAIN-SUFFIX,spring.net,🚀 全局设置
   - DOMAIN-SUFFIX,discord.co,🚀 全局设置
   - DOMAIN-SUFFIX,discord.media,🚀 全局设置
-  - DOMAIN-SUFFIX,fbcdn.com,🚀 全局设置
   - IP-CIDR,31.13.24.0/21,🚀 全局设置,no-resolve
-  - IP-CIDR,31.13.64.0/18,🚀 全局设置,no-resolve
   - IP-CIDR,45.64.40.0/22,🚀 全局设置,no-resolve
   - IP-CIDR,66.220.144.0/20,🚀 全局设置,no-resolve
   - IP-CIDR,69.63.176.0/20,🚀 全局设置,no-resolve
   - IP-CIDR,69.171.224.0/19,🚀 全局设置,no-resolve
   - IP-CIDR,74.119.76.0/22,🚀 全局设置,no-resolve
   - IP-CIDR,103.4.96.0/22,🚀 全局设置,no-resolve
-  - IP-CIDR,129.134.0.0/17,🚀 全局设置,no-resolve
-  - IP-CIDR,157.240.0.0/17,🚀 全局设置,no-resolve
-  - IP-CIDR,173.252.64.0/18,🚀 全局设置,no-resolve
   - IP-CIDR,179.60.192.0/22,🚀 全局设置,no-resolve
   - IP-CIDR,185.60.216.0/22,🚀 全局设置,no-resolve
   - IP-CIDR,204.15.20.0/22,🚀 全局设置,no-resolve
@@ -10618,7 +11175,6 @@ rules:
   - IP-CIDR,220.181.174.162/32,🚀 全局设置,no-resolve
   - IP-CIDR,220.181.174.226/32,🚀 全局设置,no-resolve
   - IP-CIDR,220.181.174.34/32,🚀 全局设置,no-resolve
-  - DOMAIN-SUFFIX,instagr.am,🚀 全局设置
   - DOMAIN-SUFFIX,kakao.co.kr,🚀 全局设置
   - DOMAIN-SUFFIX,kakaocdn.net,🚀 全局设置
   - IP-CIDR,1.201.0.0/24,🚀 全局设置,no-resolve
@@ -10627,18 +11183,11 @@ rules:
   - IP-CIDR,103.246.56.0/22,🚀 全局设置,no-resolve
   - IP-CIDR,110.76.140.0/22,🚀 全局设置,no-resolve
   - IP-CIDR,113.61.104.0/22,🚀 全局设置,no-resolve
-  - DOMAIN-SUFFIX,lin.ee,🚀 全局设置
-  - DOMAIN-SUFFIX,line-cdn.net,🚀 全局设置
-  - DOMAIN-SUFFIX,line.naver.jp,🚀 全局设置
   - DOMAIN-SUFFIX,nhncorp.jp,🚀 全局设置
   - IP-CIDR,103.2.28.0/24,🚀 全局设置,no-resolve
   - IP-CIDR,103.2.30.0/23,🚀 全局设置,no-resolve
   - IP-CIDR,119.235.224.0/24,🚀 全局设置,no-resolve
   - IP-CIDR,119.235.232.0/24,🚀 全局设置,no-resolve
-  - IP-CIDR,119.235.235.0/24,🚀 全局设置,no-resolve
-  - IP-CIDR,119.235.236.0/23,🚀 全局设置,no-resolve
-  - IP-CIDR,147.92.128.0/17,🚀 全局设置,no-resolve
-  - IP-CIDR,203.104.128.0/19,🚀 全局设置,no-resolve
   - DOMAIN,cloud.oracle.com,🚀 全局设置
   - DOMAIN-SUFFIX,oraclecloud.com,🚀 全局设置
   - DOMAIN-SUFFIX,8teenxxx.com,🚀 全局设置
@@ -10659,8 +11208,6 @@ rules:
   - DOMAIN-SUFFIX,tap.io,🚀 全局设置
   - DOMAIN-SUFFIX,taptap.tw,🚀 全局设置
   - DOMAIN-KEYWORD,ttvnw,🚀 全局设置
-  - DOMAIN-SUFFIX,twimg.co,🚀 全局设置
-  - DOMAIN-SUFFIX,twimg.org,🚀 全局设置
   - IP-CIDR,91.108.0.0/16,🚀 全局设置,no-resolve
   - IP-CIDR,109.239.140.0/24,🚀 全局设置,no-resolve
   - IP-CIDR,149.154.160.0/20,🚀 全局设置,no-resolve
@@ -18383,6 +18930,32 @@ rules:
   - IP-CIDR,101.198.192.0/19,🎯 国内网络,no-resolve
   - IP-CIDR,101.199.196.0/22,🎯 国内网络,no-resolve
   - RULE-SET,cn-domains,🎯 国内网络
+  - IP-CIDR,103.2.28.0/22,社交媒体,no-resolve
+  - IP-CIDR,119.235.224.0/21,社交媒体,no-resolve
+  - IP-CIDR,119.235.232.0/23,社交媒体,no-resolve
+  - IP-CIDR,119.235.235.0/24,社交媒体,no-resolve
+  - IP-CIDR,119.235.236.0/23,社交媒体,no-resolve
+  - IP-CIDR,125.209.208.0/20,社交媒体,no-resolve
+  - IP-CIDR,125.209.252.103/32,社交媒体,no-resolve
+  - IP-CIDR,125.209.252.208/32,社交媒体,no-resolve
+  - IP-CIDR,125.6.146.0/24,社交媒体,no-resolve
+  - IP-CIDR,125.6.149.0/24,社交媒体,no-resolve
+  - IP-CIDR,125.6.190.0/24,社交媒体,no-resolve
+  - IP-CIDR,129.134.0.0/17,社交媒体,no-resolve
+  - IP-CIDR,147.92.128.0/17,社交媒体,no-resolve
+  - IP-CIDR,157.240.0.0/17,社交媒体,no-resolve
+  - IP-CIDR,173.252.64.0/18,社交媒体,no-resolve
+  - IP-CIDR,192.133.76.0/22,社交媒体,no-resolve
+  - IP-CIDR,199.59.148.0/22,社交媒体,no-resolve
+  - IP-CIDR,199.96.56.0/21,社交媒体,no-resolve
+  - IP-CIDR,202.160.128.0/22,社交媒体,no-resolve
+  - IP-CIDR,203.104.103.0/24,社交媒体,no-resolve
+  - IP-CIDR,203.104.128.0/19,社交媒体,no-resolve
+  - IP-CIDR,203.174.66.64/26,社交媒体,no-resolve
+  - IP-CIDR,203.174.77.0/24,社交媒体,no-resolve
+  - IP-CIDR,209.237.192.0/19,社交媒体,no-resolve
+  - IP-CIDR,31.13.64.0/18,社交媒体,no-resolve
+  - IP-CIDR,69.195.160.0/19,社交媒体,no-resolve
   - GEOIP,CN,🎯 国内网络
   - MATCH,🐟 其他网站
 redir-port: 23457
