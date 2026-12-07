@@ -1986,6 +1986,167 @@ proxies:
       short-id: 41fe56
     client-fingerprint: chrome
     network: tcp
+  - name: Niva 防失联
+    type: trojan
+    server: 34.146.7.99
+    port: 16449
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    skip-cert-verify: false
+    sni: 116.204.169.174
+    client-fingerprint: chrome
+    network: tcp
+  - name: Niva 🇯🇵日本·经济¹ 0.3x
+    type: anytls
+    server: 34.104.233.37
+    port: 1443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: jpg2.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇯🇵日本·优化
+    server: 45.137.180.23
+    port: 40006
+    sni: 45.137.180.23
+    up: 0
+    down: 0
+    skip-cert-verify: false
+    ports: 40000-40015
+    hop-interval: 30
+    type: hysteria2
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    obfs: salamander
+    obfs-password: MLog68OYCOg4ZNDxywFF09cHOyJdLml7
+  - name: Niva 🇯🇵日本·ISP·Sony·⭐ 2x
+    type: anytls
+    server: 34.84.104.47
+    port: 8443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 34.85.43.149
+    client-fingerprint: chrome
+  - name: Niva 🇰🇷韩国·优化 2x
+    type: anytls
+    server: 35.200.90.194
+    port: 2053
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 116.204.169.174
+    client-fingerprint: chrome
+  - name: Niva 🇸🇬狮城·经济¹ 0.3x
+    type: vless
+    server: 35.247.161.179
+    port: 1443
+    uuid: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    alterId: 0
+    cipher: auto
+    udp: true
+    encryption: none
+    tls: true
+    flow: xtls-rprx-vision
+    skip-cert-verify: false
+    servername: www.apple.com
+    reality-opts:
+      public-key: mb5fJaC2WnZbu-EaapyDUb0ufTJKQOPXb8AfNEWMhGs
+      short-id: 74f7ccad2a64a6fd
+    client-fingerprint: chrome
+    network: tcp
+  - name: Niva 🇸🇬狮城·ISP·PCCW·⭐
+    type: anytls
+    server: 136.85.55.57
+    port: 8043
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n8818.us-entry.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇻🇳越南·ISP·SPT·VNPT·⭐
+    type: anytls
+    server: 35.247.187.218
+    port: 8081
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 136.110.62.51
+    client-fingerprint: chrome
+  - name: Niva 🇮🇩印尼·ISP·Abhinawa·⭐
+    type: anytls
+    server: 34.143.155.35
+    port: 8443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 34.143.155.35
+    client-fingerprint: chrome
+  - name: Niva 🇬🇧英国·ISP·Glide·⭐
+    type: anytls
+    server: 156.225.88.183
+    port: 8443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n4015.us-entry.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇫🇷法国·ISP·Orange·⭐
+    type: anytls
+    server: 104.166.77.74
+    port: 8443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n4346.us-entry.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇺🇸美国·经济 0.3x
+    type: anytls
+    server: 103.119.13.43
+    port: 2087
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 103.119.13.43
+    client-fingerprint: chrome
+  - name: Niva 🇺🇸美国·ISP·AT&T·⭐
+    type: anytls
+    server: 103.119.13.43
+    port: 1443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n2674.us-entry.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇺🇸美国·ISP·Comcast·⭐
+    type: anytls
+    server: 156.225.88.182
+    port: 8443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n3663.us-entry.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇺🇸美国·ISP·COX·⭐
+    type: anytls
+    server: 156.225.88.182
+    port: 8443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n3328.us-entry.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇺🇸美国·ISP·Frontier·⭐
+    type: anytls
+    server: 104.166.77.73
+    port: 8443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n3728.us-entry.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇺🇸美国·ISP·RCN·⭐
+    type: anytls
+    server: 104.166.77.73
+    port: 1443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n2982.us-entry.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇨🇦加拿大·ISP·TELUS·⭐
+    type: anytls
+    server: 104.166.77.166
+    port: 8443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n3960.us-entry.nivagate.com
+    client-fingerprint: chrome
 proxy-groups:
   - name: 社交媒体
     type: select
@@ -2033,6 +2194,7 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva选择
   - name: 🚀 手动选择
     type: select
     proxies:
@@ -3193,6 +3355,52 @@ proxy-groups:
       - 🇰🇷 韩国 01
       - 🇺🇸 直连 美国 01 0.1x
       - 🇺🇸 直连 美国 02 0.1x
+  - name: niva测速
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    proxies:
+      - Niva 防失联
+      - Niva 🇯🇵日本·经济¹ 0.3x
+      - Niva 🇯🇵日本·优化
+      - Niva 🇯🇵日本·ISP·Sony·⭐ 2x
+      - Niva 🇰🇷韩国·优化 2x
+      - Niva 🇸🇬狮城·经济¹ 0.3x
+      - Niva 🇸🇬狮城·ISP·PCCW·⭐
+      - Niva 🇻🇳越南·ISP·SPT·VNPT·⭐
+      - Niva 🇮🇩印尼·ISP·Abhinawa·⭐
+      - Niva 🇬🇧英国·ISP·Glide·⭐
+      - Niva 🇫🇷法国·ISP·Orange·⭐
+      - Niva 🇺🇸美国·经济 0.3x
+      - Niva 🇺🇸美国·ISP·AT&T·⭐
+      - Niva 🇺🇸美国·ISP·Comcast·⭐
+      - Niva 🇺🇸美国·ISP·COX·⭐
+      - Niva 🇺🇸美国·ISP·Frontier·⭐
+      - Niva 🇺🇸美国·ISP·RCN·⭐
+      - Niva 🇨🇦加拿大·ISP·TELUS·⭐
+  - name: niva选择
+    type: select
+    proxies:
+      - niva测速
+      - Niva 防失联
+      - Niva 🇯🇵日本·经济¹ 0.3x
+      - Niva 🇯🇵日本·优化
+      - Niva 🇯🇵日本·ISP·Sony·⭐ 2x
+      - Niva 🇰🇷韩国·优化 2x
+      - Niva 🇸🇬狮城·经济¹ 0.3x
+      - Niva 🇸🇬狮城·ISP·PCCW·⭐
+      - Niva 🇻🇳越南·ISP·SPT·VNPT·⭐
+      - Niva 🇮🇩印尼·ISP·Abhinawa·⭐
+      - Niva 🇬🇧英国·ISP·Glide·⭐
+      - Niva 🇫🇷法国·ISP·Orange·⭐
+      - Niva 🇺🇸美国·经济 0.3x
+      - Niva 🇺🇸美国·ISP·AT&T·⭐
+      - Niva 🇺🇸美国·ISP·Comcast·⭐
+      - Niva 🇺🇸美国·ISP·COX·⭐
+      - Niva 🇺🇸美国·ISP·Frontier·⭐
+      - Niva 🇺🇸美国·ISP·RCN·⭐
+      - Niva 🇨🇦加拿大·ISP·TELUS·⭐
 rules:
   - AND,((IP-CIDR,8.8.8.8/32,no-resolve),(DST-PORT,853),(NETWORK,tcp)),🚀 全局设置
   - DOMAIN-KEYWORD,blizzard,battle.net
