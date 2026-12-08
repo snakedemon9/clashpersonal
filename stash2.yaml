@@ -2165,6 +2165,8 @@ proxy-groups:
       - 🇭🇰 香港节点
       - 🇯🇵日本选择
       - 🇺🇲 美国节点
+      - niva测速
+      - niva选择
   - name: 🚀 全局设置
     type: select
     proxies:
@@ -2195,6 +2197,7 @@ proxy-groups:
       - novas
       - Huahe选择
       - niva选择
+      - niva测速
   - name: 🚀 手动选择
     type: select
     proxies:
@@ -2296,6 +2299,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -2551,6 +2556,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
   - name: 📢 谷歌FCM
     type: select
     proxies:
@@ -2581,6 +2588,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
   - name: 🤖 ChatGPT
     type: select
     proxies:
@@ -2611,6 +2620,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
   - name: 📹 Youtube
     type: select
     proxies:
@@ -2641,6 +2652,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
   - name: 🎵 海外音乐
     type: select
     default-selected: 🚀 全局设置
@@ -2659,6 +2672,8 @@ proxy-groups:
       - novas其他国家
       - 🇭🇰 香港节点
       - 🇯🇵日本选择
+      - niva测速
+      - niva选择
   - name: 🎥 Netflix
     type: select
     proxies:
@@ -2691,6 +2706,8 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
+      - niva测速
+      - niva选择
   - name: 🐼disney
     proxies:
       - 🚀 全局设置
@@ -2726,6 +2743,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
     type: select
   - name: 🐟 其他网站
     type: select
@@ -2757,6 +2776,8 @@ proxy-groups:
       - vv
       - novas其他国家
       - novas
+      - niva测速
+      - niva选择
   - name: 🌏 国内媒体
     type: select
     proxies:
@@ -2786,6 +2807,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
   - name: Ⓜ️ 微软云盘
     type: select
     proxies:
@@ -2816,6 +2839,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
   - name: 🎮 国际游戏
     type: select
     proxies:
@@ -2846,6 +2871,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
   - name: 🎯 国内网络
     type: select
     proxies:
@@ -2876,6 +2903,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
   - name: 💫其他节点
     proxies:
       - VV 1x 日本3v
@@ -3286,6 +3315,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
   - name: 🍃 应用净化
     type: select
     proxies:
@@ -3315,6 +3346,8 @@ proxy-groups:
       - novas其他国家
       - novas
       - Huahe选择
+      - niva测速
+      - niva选择
   - name: battle.net
     proxies:
       - 🚀 手动选择
@@ -3343,6 +3376,8 @@ proxy-groups:
       - novas
       - Huahe选择
       - DIRECT
+      - niva测速
+      - niva选择
     type: select
   - name: Huahe选择
     type: select
