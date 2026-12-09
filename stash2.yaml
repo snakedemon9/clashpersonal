@@ -3437,11 +3437,11 @@ proxy-groups:
       - Niva 🇺🇸美国·ISP·RCN·⭐
       - Niva 🇨🇦加拿大·ISP·TELUS·⭐
 rules:
-  - DOMAIN,gemini.google.com,🤖 ChatGPT
-  - DOMAIN,geminiweb-pa.googleapis.com,🤖 ChatGPT
-  - DOMAIN,clientservices.googleapis.com,🤖 ChatGPT
-  - DOMAIN,clients4.google.com,🤖 ChatGPT
-  - DOMAIN,geminiweb-pa.clients6.google.com,🤖 ChatGPT
+  - DOMAIN,gemini.google.com,📢 谷歌FCM
+  - DOMAIN,geminiweb-pa.googleapis.com,📢 谷歌FCM
+  - DOMAIN,clientservices.googleapis.com,📢 谷歌FCM
+  - DOMAIN,clients4.google.com,📢 谷歌FCM
+  - DOMAIN,geminiweb-pa.clients6.google.com,📢 谷歌FCM
   - AND,((IP-CIDR,8.8.8.8/32,no-resolve),(DST-PORT,853),(NETWORK,tcp)),🚀 全局设置
   - DOMAIN-KEYWORD,blizzard,battle.net
   - DOMAIN-SUFFIX,dss.map.fastly.net,🐼disney
