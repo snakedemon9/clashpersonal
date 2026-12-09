@@ -3461,7 +3461,6 @@ rules:
   - DOMAIN-SUFFIX,wsj.com,🍀huaheban
   - DOMAIN,yt3.googleusercontent.com,📹 Youtube
   - DOMAIN-SUFFIX,ggpht.com,📹 Youtube
-  - DOMAIN-SUFFIX,www.googleapis.com,🚀 全局设置
   - DOMAIN-SUFFIX,chinadigitaltimes.net,🍀huaheban
   - DOMAIN-SUFFIX,voachinese.com,🍀huaheban
   - DOMAIN-SUFFIX,rfa.org,🍀huaheban
@@ -5431,6 +5430,280 @@ rules:
   - DOMAIN-SUFFIX,buzzsprout.com,🚀 全局设置
   - DOMAIN-SUFFIX,eu,🚀 全局设置
   - DOMAIN-SUFFIX,hk,🚀 全局设置
+  - DOMAIN-SUFFIX,www.googleapis.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,1e100.net,📢 谷歌FCM
+  - DOMAIN-SUFFIX,about.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,agoogleaday.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,ai.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,android.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,blog.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,chromeenterprise.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,chromeexperiments.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,com.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,crisisresponse.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,design.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,dns.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,domains.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,environment.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,g.co,📢 谷歌FCM
+  - DOMAIN-SUFFIX,ggpht.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,gmail.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,gmodules.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ac,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ad,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ae,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.af,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ai,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.al,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.am,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.as,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.at,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.az,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ba,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.be,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.bf,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.bg,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.bi,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.bj,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.bs,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.bt,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.by,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ca,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.cat,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.cd,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.cf,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.cg,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ch,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ci,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.cl,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.cm,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.cn,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.ao,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.bw,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.ck,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.cr,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.id,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.il,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.in,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.jp,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.ke,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.kr,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.ls,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.ma,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.mz,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.nz,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.th,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.tz,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.ug,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.uk,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.uz,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.ve,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.vi,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.za,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.zm,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.co.zw,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.af,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.ag,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.ai,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.ar,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.au,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.bd,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.bh,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.bn,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.bo,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.br,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.bz,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.co,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.cu,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.cy,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.do,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.ec,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.eg,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.et,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.fj,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.gh,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.gi,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.gt,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.hk,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.jm,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.kh,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.kw,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.lb,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.ly,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.mm,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.mt,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.mx,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.my,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.na,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.nf,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.ng,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.ni,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.np,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.om,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.pa,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.pe,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.pg,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.ph,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.pk,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.pr,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.py,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.qa,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.sa,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.sb,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.sg,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.sl,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.sv,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.tj,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.tr,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.tw,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.ua,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.uy,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.vc,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.com.vn,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.cv,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.cz,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.de,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.dev,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.dj,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.dk,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.dm,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.dz,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ee,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.es,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.eu,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.fi,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.fm,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.fr,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ga,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ge,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.gg,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.gl,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.gm,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.gp,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.gr,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.gy,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.hk,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.hn,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.hr,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ht,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.hu,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ie,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.im,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.iq,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.is,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.it,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.it.ao,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.je,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.jo,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.kg,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ki,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.kz,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.la,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.li,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.lk,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.lt,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.lu,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.lv,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.md,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.me,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.mg,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.mk,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ml,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.mn,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ms,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.mu,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.mv,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.mw,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.mx,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ne,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.nl,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.no,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.nr,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.nu,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.org,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.pl,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.pn,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ps,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.pt,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ro,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.rs,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ru,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.rw,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.sc,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.se,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.sh,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.si,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.sk,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.sm,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.sn,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.so,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.sr,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.st,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.td,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.tg,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.tk,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.tl,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.tm,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.tn,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.to,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.tt,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.us,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.vg,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.vn,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.vu,📢 谷歌FCM
+  - DOMAIN-SUFFIX,google.ws,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleapis.cn,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleapis.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleapps.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlearth.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleartproject.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleblog.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlebot.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlechinawebmaster.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlecode.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googledomains.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googledrive.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleearth.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlefiber.net,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlegroups.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlehosted.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleideas.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleinsidesearch.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlelabs.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlemail.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlemashups.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlepagecreator.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleplay.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleplus.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlesile.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlesource.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleusercontent.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googleweblight.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,googlezip.net,📢 谷歌FCM
+  - DOMAIN-SUFFIX,grow.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,gstatic.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,gvt0.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,gvt1.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,gvt3.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,helloandroid.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,igoogle.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,lers.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,nic.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,opensource.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,passwords.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,pki.goog,📢 谷歌FCM
+  - DOMAIN-SUFFIX,pride.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,registry.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,research.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,safety.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,stories.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,sustainability.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,thinkwithgoogle.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,translate.goog,📢 谷歌FCM
+  - DOMAIN-SUFFIX,tv.google,📢 谷歌FCM
+  - DOMAIN-SUFFIX,withgoogle.com,📢 谷歌FCM
+  - DOMAIN-SUFFIX,gstatic.cn,📢 谷歌FCM
   - DOMAIN-SUFFIX,jp,🚀 全局设置
   - DOMAIN-SUFFIX,kr,🚀 全局设置
   - DOMAIN-SUFFIX,sg,🚀 全局设置
@@ -5438,7 +5711,7 @@ rules:
   - DOMAIN-SUFFIX,uk,🚀 全局设置
   - DOMAIN-SUFFIX,us,🚀 全局设置
   - DOMAIN-SUFFIX,ca,🚀 全局设置
-  - DOMAIN-KEYWORD,1e100,🚀 全局设置
+  - DOMAIN-KEYWORD,1e100,📢 谷歌FCM
   - DOMAIN-KEYWORD,abema,🚀 全局设置
   - DOMAIN-KEYWORD,appledaily,🚀 全局设置
   - DOMAIN-KEYWORD,avtb,🚀 全局设置
@@ -5448,8 +5721,8 @@ rules:
   - DOMAIN-KEYWORD,facebook,🚀 全局设置
   - DOMAIN-KEYWORD,fbcdn,🚀 全局设置
   - DOMAIN-KEYWORD,github,🚀 全局设置
-  - DOMAIN-KEYWORD,gmail,🚀 全局设置
-  - DOMAIN-KEYWORD,google,🚀 全局设置
+  - DOMAIN-KEYWORD,gmail,📢 谷歌FCM
+  - DOMAIN-KEYWORD,google,📢 谷歌FCM
   - DOMAIN-KEYWORD,instagram,🚀 全局设置
   - DOMAIN-KEYWORD,porn,🚀 全局设置
   - DOMAIN-KEYWORD,sci-hub,🚀 全局设置
@@ -5494,7 +5767,6 @@ rules:
   - DOMAIN-SUFFIX,1998cdp.org,🚀 全局设置
   - DOMAIN-SUFFIX,1bao.org,🚀 全局设置
   - DOMAIN-SUFFIX,1dumb.com,🚀 全局设置
-  - DOMAIN-SUFFIX,1e100.net,🚀 全局设置
   - DOMAIN-SUFFIX,1eew.com,🚀 全局设置
   - DOMAIN-SUFFIX,1mobile.com,🚀 全局设置
   - DOMAIN-SUFFIX,1mobile.tw,🚀 全局设置
@@ -5600,7 +5872,6 @@ rules:
   - DOMAIN-SUFFIX,abebooks.com,🚀 全局设置
   - DOMAIN-SUFFIX,ablwang.com,🚀 全局设置
   - DOMAIN-SUFFIX,aboluowang.com,🚀 全局设置
-  - DOMAIN-SUFFIX,about.google,🚀 全局设置
   - DOMAIN-SUFFIX,about.me,🚀 全局设置
   - DOMAIN-SUFFIX,aboutgfw.com,🚀 全局设置
   - DOMAIN-SUFFIX,abs.edu,🚀 全局设置
@@ -5640,11 +5911,9 @@ rules:
   - DOMAIN-SUFFIX,afr.com,🚀 全局设置
   - DOMAIN-SUFFIX,afreecatv.com,🚀 全局设置
   - DOMAIN-SUFFIX,agnesb.fr,🚀 全局设置
-  - DOMAIN-SUFFIX,agoogleaday.com,🚀 全局设置
   - DOMAIN-SUFFIX,agro.hk,🚀 全局设置
   - DOMAIN-SUFFIX,ai-kan.net,🚀 全局设置
   - DOMAIN-SUFFIX,ai-wen.net,🚀 全局设置
-  - DOMAIN-SUFFIX,ai.google,🚀 全局设置
   - DOMAIN-SUFFIX,aiph.net,🚀 全局设置
   - DOMAIN-SUFFIX,airasia.com,🚀 全局设置
   - DOMAIN-SUFFIX,airconsole.com,🚀 全局设置
@@ -5725,7 +5994,6 @@ rules:
   - DOMAIN-SUFFIX,ancsconf.org,🚀 全局设置
   - DOMAIN-SUFFIX,andfaraway.net,🚀 全局设置
   - DOMAIN-SUFFIX,android-x86.org,🚀 全局设置
-  - DOMAIN-SUFFIX,android.com,🚀 全局设置
   - DOMAIN-SUFFIX,androidify.com,🚀 全局设置
   - DOMAIN-SUFFIX,androidplus.co,🚀 全局设置
   - DOMAIN-SUFFIX,androidtv.com,🚀 全局设置
@@ -6026,7 +6294,6 @@ rules:
   - DOMAIN-SUFFIX,blockedbyhk.com,🚀 全局设置
   - DOMAIN-SUFFIX,blockless.com,🚀 全局设置
   - DOMAIN-SUFFIX,blog.de,🚀 全局设置
-  - DOMAIN-SUFFIX,blog.google,🚀 全局设置
   - DOMAIN-SUFFIX,blog.jp,🚀 全局设置
   - DOMAIN-SUFFIX,blogblog.com,🚀 全局设置
   - DOMAIN-SUFFIX,blogcatalog.com,🚀 全局设置
@@ -6368,8 +6635,6 @@ rules:
   - DOMAIN-SUFFIX,chrlawyers.hk,🚀 全局设置
   - DOMAIN-SUFFIX,chrome.com,🚀 全局设置
   - DOMAIN-SUFFIX,chromecast.com,🚀 全局设置
-  - DOMAIN-SUFFIX,chromeenterprise.google,🚀 全局设置
-  - DOMAIN-SUFFIX,chromeexperiments.com,🚀 全局设置
   - DOMAIN-SUFFIX,chromercise.com,🚀 全局设置
   - DOMAIN-SUFFIX,chromestatus.com,🚀 全局设置
   - DOMAIN-SUFFIX,chromium.org,🚀 全局设置
@@ -6464,7 +6729,6 @@ rules:
   - DOMAIN-SUFFIX,coinut.com,🚀 全局设置
   - DOMAIN-SUFFIX,collateralmurder.com,🚀 全局设置
   - DOMAIN-SUFFIX,collateralmurder.org,🚀 全局设置
-  - DOMAIN-SUFFIX,com.google,🚀 全局设置
   - DOMAIN-SUFFIX,com.uk,🚀 全局设置
   - DOMAIN-SUFFIX,comedycentral.com,🚀 全局设置
   - DOMAIN-SUFFIX,comefromchina.com,🚀 全局设置
@@ -6509,7 +6773,6 @@ rules:
   - DOMAIN-SUFFIX,creaders.net,🚀 全局设置
   - DOMAIN-SUFFIX,creadersnet.com,🚀 全局设置
   - DOMAIN-SUFFIX,creativelab5.com,🚀 全局设置
-  - DOMAIN-SUFFIX,crisisresponse.google,🚀 全局设置
   - DOMAIN-SUFFIX,cristyli.com,🚀 全局设置
   - DOMAIN-SUFFIX,crocotube.com,🚀 全局设置
   - DOMAIN-SUFFIX,crossfire.co.kr,🚀 全局设置
@@ -6645,7 +6908,6 @@ rules:
   - DOMAIN-SUFFIX,depositphotos.com,🚀 全局设置
   - DOMAIN-SUFFIX,derekhsu.homeip.net,🚀 全局设置
   - DOMAIN-SUFFIX,desc.se,🚀 全局设置
-  - DOMAIN-SUFFIX,design.google,🚀 全局设置
   - DOMAIN-SUFFIX,desipro.de,🚀 全局设置
   - DOMAIN-SUFFIX,dessci.com,🚀 全局设置
   - DOMAIN-SUFFIX,destroy-china.jp,🚀 全局设置
@@ -6699,7 +6961,6 @@ rules:
   - DOMAIN-SUFFIX,dmm.com,🚀 全局设置
   - DOMAIN-SUFFIX,dns-dns.com,🚀 全局设置
   - DOMAIN-SUFFIX,dns-stuff.com,🚀 全局设置
-  - DOMAIN-SUFFIX,dns.google,🚀 全局设置
   - DOMAIN-SUFFIX,dns04.com,🚀 全局设置
   - DOMAIN-SUFFIX,dns05.com,🚀 全局设置
   - DOMAIN-SUFFIX,dns1.us,🚀 全局设置
@@ -6720,7 +6981,6 @@ rules:
   - DOMAIN-SUFFIX,dolf.org.hk,🚀 全局设置
   - DOMAIN-SUFFIX,dollf.com,🚀 全局设置
   - DOMAIN-SUFFIX,domain.club.tw,🚀 全局设置
-  - DOMAIN-SUFFIX,domains.google,🚀 全局设置
   - DOMAIN-SUFFIX,domaintoday.com.au,🚀 全局设置
   - DOMAIN-SUFFIX,donga.com,🚀 全局设置
   - DOMAIN-SUFFIX,dongtaiwang.com,🚀 全局设置
@@ -6883,7 +7143,6 @@ rules:
   - DOMAIN-SUFFIX,englishpen.org,🚀 全局设置
   - DOMAIN-SUFFIX,enlighten.org.tw,🚀 全局设置
   - DOMAIN-SUFFIX,entermap.com,🚀 全局设置
-  - DOMAIN-SUFFIX,environment.google,🚀 全局设置
   - DOMAIN-SUFFIX,epa.gov.tw,🚀 全局设置
   - DOMAIN-SUFFIX,epac.to,🚀 全局设置
   - DOMAIN-SUFFIX,episcopalchurch.org,🚀 全局设置
@@ -7256,7 +7515,6 @@ rules:
   - DOMAIN-SUFFIX,fzlm.com,🚀 全局设置
   - DOMAIN-SUFFIX,g-area.org,🚀 全局设置
   - DOMAIN-SUFFIX,g-queen.com,🚀 全局设置
-  - DOMAIN-SUFFIX,g.co,🚀 全局设置
   - DOMAIN-SUFFIX,g0v.social,🚀 全局设置
   - DOMAIN-SUFFIX,g6hentai.com,🚀 全局设置
   - DOMAIN-SUFFIX,gab.com,🚀 全局设置
@@ -7347,7 +7605,6 @@ rules:
   - DOMAIN-SUFFIX,gfw.org.ua,🚀 全局设置
   - DOMAIN-SUFFIX,gfw.press,🚀 全局设置
   - DOMAIN-SUFFIX,gfw.report,🚀 全局设置
-  - DOMAIN-SUFFIX,ggpht.com,🚀 全局设置
   - DOMAIN-SUFFIX,ggssl.com,🚀 全局设置
   - DOMAIN-SUFFIX,ghidra-sre.org,🚀 全局设置
   - DOMAIN-SUFFIX,ghostpath.com,🚀 全局设置
@@ -7383,13 +7640,11 @@ rules:
   - DOMAIN-SUFFIX,glorystar.me,🚀 全局设置
   - DOMAIN-SUFFIX,gluckman.com,🚀 全局设置
   - DOMAIN-SUFFIX,glype.com,🚀 全局设置
-  - DOMAIN-SUFFIX,gmail.com,🚀 全局设置
   - DOMAIN-SUFFIX,gmgard.com,🚀 全局设置
   - DOMAIN-SUFFIX,gmhz.org,🚀 全局设置
   - DOMAIN-SUFFIX,gmiddle.com,🚀 全局设置
   - DOMAIN-SUFFIX,gmiddle.net,🚀 全局设置
   - DOMAIN-SUFFIX,gmll.org,🚀 全局设置
-  - DOMAIN-SUFFIX,gmodules.com,🚀 全局设置
   - DOMAIN-SUFFIX,gmx.net,🚀 全局设置
   - DOMAIN-SUFFIX,gnci.org.hk,🚀 全局设置
   - DOMAIN-SUFFIX,gnews.org,🚀 全局设置
@@ -7434,238 +7689,6 @@ rules:
   - DOMAIN-SUFFIX,goodtv.com.tw,🚀 全局设置
   - DOMAIN-SUFFIX,goodtv.tv,🚀 全局设置
   - DOMAIN-SUFFIX,goofind.com,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ac,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ad,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ae,🚀 全局设置
-  - DOMAIN-SUFFIX,google.af,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ai,🚀 全局设置
-  - DOMAIN-SUFFIX,google.al,🚀 全局设置
-  - DOMAIN-SUFFIX,google.am,🚀 全局设置
-  - DOMAIN-SUFFIX,google.as,🚀 全局设置
-  - DOMAIN-SUFFIX,google.at,🚀 全局设置
-  - DOMAIN-SUFFIX,google.az,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ba,🚀 全局设置
-  - DOMAIN-SUFFIX,google.be,🚀 全局设置
-  - DOMAIN-SUFFIX,google.bf,🚀 全局设置
-  - DOMAIN-SUFFIX,google.bg,🚀 全局设置
-  - DOMAIN-SUFFIX,google.bi,🚀 全局设置
-  - DOMAIN-SUFFIX,google.bj,🚀 全局设置
-  - DOMAIN-SUFFIX,google.bs,🚀 全局设置
-  - DOMAIN-SUFFIX,google.bt,🚀 全局设置
-  - DOMAIN-SUFFIX,google.by,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ca,🚀 全局设置
-  - DOMAIN-SUFFIX,google.cat,🚀 全局设置
-  - DOMAIN-SUFFIX,google.cd,🚀 全局设置
-  - DOMAIN-SUFFIX,google.cf,🚀 全局设置
-  - DOMAIN-SUFFIX,google.cg,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ch,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ci,🚀 全局设置
-  - DOMAIN-SUFFIX,google.cl,🚀 全局设置
-  - DOMAIN-SUFFIX,google.cm,🚀 全局设置
-  - DOMAIN-SUFFIX,google.cn,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.ao,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.bw,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.ck,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.cr,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.id,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.il,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.in,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.jp,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.ke,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.kr,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.ls,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.ma,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.mz,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.nz,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.th,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.tz,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.ug,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.uk,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.uz,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.ve,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.vi,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.za,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.zm,🚀 全局设置
-  - DOMAIN-SUFFIX,google.co.zw,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.af,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.ag,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.ai,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.ar,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.au,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.bd,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.bh,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.bn,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.bo,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.br,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.bz,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.co,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.cu,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.cy,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.do,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.ec,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.eg,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.et,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.fj,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.gh,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.gi,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.gt,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.hk,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.jm,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.kh,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.kw,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.lb,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.ly,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.mm,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.mt,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.mx,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.my,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.na,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.nf,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.ng,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.ni,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.np,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.om,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.pa,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.pe,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.pg,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.ph,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.pk,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.pr,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.py,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.qa,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.sa,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.sb,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.sg,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.sl,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.sv,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.tj,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.tr,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.tw,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.ua,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.uy,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.vc,🚀 全局设置
-  - DOMAIN-SUFFIX,google.com.vn,🚀 全局设置
-  - DOMAIN-SUFFIX,google.cv,🚀 全局设置
-  - DOMAIN-SUFFIX,google.cz,🚀 全局设置
-  - DOMAIN-SUFFIX,google.de,🚀 全局设置
-  - DOMAIN-SUFFIX,google.dev,🚀 全局设置
-  - DOMAIN-SUFFIX,google.dj,🚀 全局设置
-  - DOMAIN-SUFFIX,google.dk,🚀 全局设置
-  - DOMAIN-SUFFIX,google.dm,🚀 全局设置
-  - DOMAIN-SUFFIX,google.dz,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ee,🚀 全局设置
-  - DOMAIN-SUFFIX,google.es,🚀 全局设置
-  - DOMAIN-SUFFIX,google.eu,🚀 全局设置
-  - DOMAIN-SUFFIX,google.fi,🚀 全局设置
-  - DOMAIN-SUFFIX,google.fm,🚀 全局设置
-  - DOMAIN-SUFFIX,google.fr,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ga,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ge,🚀 全局设置
-  - DOMAIN-SUFFIX,google.gg,🚀 全局设置
-  - DOMAIN-SUFFIX,google.gl,🚀 全局设置
-  - DOMAIN-SUFFIX,google.gm,🚀 全局设置
-  - DOMAIN-SUFFIX,google.gp,🚀 全局设置
-  - DOMAIN-SUFFIX,google.gr,🚀 全局设置
-  - DOMAIN-SUFFIX,google.gy,🚀 全局设置
-  - DOMAIN-SUFFIX,google.hk,🚀 全局设置
-  - DOMAIN-SUFFIX,google.hn,🚀 全局设置
-  - DOMAIN-SUFFIX,google.hr,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ht,🚀 全局设置
-  - DOMAIN-SUFFIX,google.hu,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ie,🚀 全局设置
-  - DOMAIN-SUFFIX,google.im,🚀 全局设置
-  - DOMAIN-SUFFIX,google.iq,🚀 全局设置
-  - DOMAIN-SUFFIX,google.is,🚀 全局设置
-  - DOMAIN-SUFFIX,google.it,🚀 全局设置
-  - DOMAIN-SUFFIX,google.it.ao,🚀 全局设置
-  - DOMAIN-SUFFIX,google.je,🚀 全局设置
-  - DOMAIN-SUFFIX,google.jo,🚀 全局设置
-  - DOMAIN-SUFFIX,google.kg,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ki,🚀 全局设置
-  - DOMAIN-SUFFIX,google.kz,🚀 全局设置
-  - DOMAIN-SUFFIX,google.la,🚀 全局设置
-  - DOMAIN-SUFFIX,google.li,🚀 全局设置
-  - DOMAIN-SUFFIX,google.lk,🚀 全局设置
-  - DOMAIN-SUFFIX,google.lt,🚀 全局设置
-  - DOMAIN-SUFFIX,google.lu,🚀 全局设置
-  - DOMAIN-SUFFIX,google.lv,🚀 全局设置
-  - DOMAIN-SUFFIX,google.md,🚀 全局设置
-  - DOMAIN-SUFFIX,google.me,🚀 全局设置
-  - DOMAIN-SUFFIX,google.mg,🚀 全局设置
-  - DOMAIN-SUFFIX,google.mk,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ml,🚀 全局设置
-  - DOMAIN-SUFFIX,google.mn,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ms,🚀 全局设置
-  - DOMAIN-SUFFIX,google.mu,🚀 全局设置
-  - DOMAIN-SUFFIX,google.mv,🚀 全局设置
-  - DOMAIN-SUFFIX,google.mw,🚀 全局设置
-  - DOMAIN-SUFFIX,google.mx,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ne,🚀 全局设置
-  - DOMAIN-SUFFIX,google.nl,🚀 全局设置
-  - DOMAIN-SUFFIX,google.no,🚀 全局设置
-  - DOMAIN-SUFFIX,google.nr,🚀 全局设置
-  - DOMAIN-SUFFIX,google.nu,🚀 全局设置
-  - DOMAIN-SUFFIX,google.org,🚀 全局设置
-  - DOMAIN-SUFFIX,google.pl,🚀 全局设置
-  - DOMAIN-SUFFIX,google.pn,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ps,🚀 全局设置
-  - DOMAIN-SUFFIX,google.pt,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ro,🚀 全局设置
-  - DOMAIN-SUFFIX,google.rs,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ru,🚀 全局设置
-  - DOMAIN-SUFFIX,google.rw,🚀 全局设置
-  - DOMAIN-SUFFIX,google.sc,🚀 全局设置
-  - DOMAIN-SUFFIX,google.se,🚀 全局设置
-  - DOMAIN-SUFFIX,google.sh,🚀 全局设置
-  - DOMAIN-SUFFIX,google.si,🚀 全局设置
-  - DOMAIN-SUFFIX,google.sk,🚀 全局设置
-  - DOMAIN-SUFFIX,google.sm,🚀 全局设置
-  - DOMAIN-SUFFIX,google.sn,🚀 全局设置
-  - DOMAIN-SUFFIX,google.so,🚀 全局设置
-  - DOMAIN-SUFFIX,google.sr,🚀 全局设置
-  - DOMAIN-SUFFIX,google.st,🚀 全局设置
-  - DOMAIN-SUFFIX,google.td,🚀 全局设置
-  - DOMAIN-SUFFIX,google.tg,🚀 全局设置
-  - DOMAIN-SUFFIX,google.tk,🚀 全局设置
-  - DOMAIN-SUFFIX,google.tl,🚀 全局设置
-  - DOMAIN-SUFFIX,google.tm,🚀 全局设置
-  - DOMAIN-SUFFIX,google.tn,🚀 全局设置
-  - DOMAIN-SUFFIX,google.to,🚀 全局设置
-  - DOMAIN-SUFFIX,google.tt,🚀 全局设置
-  - DOMAIN-SUFFIX,google.us,🚀 全局设置
-  - DOMAIN-SUFFIX,google.vg,🚀 全局设置
-  - DOMAIN-SUFFIX,google.vn,🚀 全局设置
-  - DOMAIN-SUFFIX,google.vu,🚀 全局设置
-  - DOMAIN-SUFFIX,google.ws,🚀 全局设置
-  - DOMAIN-SUFFIX,googleapis.cn,🚀 全局设置
-  - DOMAIN-SUFFIX,googleapis.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googleapps.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlearth.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googleartproject.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googleblog.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlebot.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlechinawebmaster.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlecode.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googledomains.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googledrive.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googleearth.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlefiber.net,🚀 全局设置
-  - DOMAIN-SUFFIX,googlegroups.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlehosted.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googleideas.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googleinsidesearch.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlelabs.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlemail.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlemashups.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlepagecreator.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googleplay.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googleplus.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlesile.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlesource.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googleusercontent.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googleweblight.com,🚀 全局设置
-  - DOMAIN-SUFFIX,googlezip.net,🚀 全局设置
   - DOMAIN-SUFFIX,gopetition.com,🚀 全局设置
   - DOMAIN-SUFFIX,goproxing.net,🚀 全局设置
   - DOMAIN-SUFFIX,goreforum.com,🚀 全局设置
@@ -7706,10 +7729,8 @@ rules:
   - DOMAIN-SUFFIX,greenvpn.org,🚀 全局设置
   - DOMAIN-SUFFIX,grindr.com,🚀 全局设置
   - DOMAIN-SUFFIX,grotty-monday.com,🚀 全局设置
-  - DOMAIN-SUFFIX,grow.google,🚀 全局设置
   - DOMAIN-SUFFIX,gs-discuss.com,🚀 全局设置
   - DOMAIN-SUFFIX,gsearch.media,🚀 全局设置
-  - DOMAIN-SUFFIX,gstatic.com,🚀 全局设置
   - DOMAIN-SUFFIX,gtricks.com,🚀 全局设置
   - DOMAIN-SUFFIX,gts-vpn.com,🚀 全局设置
   - DOMAIN-SUFFIX,gtv.org,🚀 全局设置
@@ -7732,9 +7753,6 @@ rules:
   - DOMAIN-SUFFIX,gutteruncensored.com,🚀 全局设置
   - DOMAIN-SUFFIX,gvlib.com,🚀 全局设置
   - DOMAIN-SUFFIX,gvm.com.tw,🚀 全局设置
-  - DOMAIN-SUFFIX,gvt0.com,🚀 全局设置
-  - DOMAIN-SUFFIX,gvt1.com,🚀 全局设置
-  - DOMAIN-SUFFIX,gvt3.com,🚀 全局设置
   - DOMAIN-SUFFIX,gwins.org,🚀 全局设置
   - DOMAIN-SUFFIX,gwtproject.org,🚀 全局设置
   - DOMAIN-SUFFIX,gyalwarinpoche.com,🚀 全局设置
@@ -7786,7 +7804,6 @@ rules:
   - DOMAIN-SUFFIX,heeact.edu.tw,🚀 全局设置
   - DOMAIN-SUFFIX,hegre-art.com,🚀 全局设置
   - DOMAIN-SUFFIX,helixstudios.net,🚀 全局设置
-  - DOMAIN-SUFFIX,helloandroid.com,🚀 全局设置
   - DOMAIN-SUFFIX,helloqueer.com,🚀 全局设置
   - DOMAIN-SUFFIX,helloss.pw,🚀 全局设置
   - DOMAIN-SUFFIX,hellotxt.com,🚀 全局设置
@@ -8063,7 +8080,6 @@ rules:
   - DOMAIN-SUFFIX,igfw.tech,🚀 全局设置
   - DOMAIN-SUFFIX,igmg.de,🚀 全局设置
   - DOMAIN-SUFFIX,ignitedetroit.net,🚀 全局设置
-  - DOMAIN-SUFFIX,igoogle.com,🚀 全局设置
   - DOMAIN-SUFFIX,igotmail.com.tw,🚀 全局设置
   - DOMAIN-SUFFIX,igvita.com,🚀 全局设置
   - DOMAIN-SUFFIX,ihakka.net,🚀 全局设置
@@ -8457,7 +8473,6 @@ rules:
   - DOMAIN-SUFFIX,lenwhite.com,🚀 全局设置
   - DOMAIN-SUFFIX,leorockwell.com,🚀 全局设置
   - DOMAIN-SUFFIX,lerosua.org,🚀 全局设置
-  - DOMAIN-SUFFIX,lers.google,🚀 全局设置
   - DOMAIN-SUFFIX,lesoir.be,🚀 全局设置
   - DOMAIN-SUFFIX,lester850.info,🚀 全局设置
   - DOMAIN-SUFFIX,letou.com,🚀 全局设置
@@ -9000,7 +9015,6 @@ rules:
   - DOMAIN-SUFFIX,nhentai.net,🚀 全局设置
   - DOMAIN-SUFFIX,nhi.gov.tw,🚀 全局设置
   - DOMAIN-SUFFIX,nhk-ondemand.jp,🚀 全局设置
-  - DOMAIN-SUFFIX,nic.google,🚀 全局设置
   - DOMAIN-SUFFIX,nic.gov,🚀 全局设置
   - DOMAIN-SUFFIX,nicovideo.jp,🚀 全局设置
   - DOMAIN-SUFFIX,nighost.org,🚀 全局设置
@@ -9185,7 +9199,6 @@ rules:
   - DOMAIN-SUFFIX,openid.net,🚀 全局设置
   - DOMAIN-SUFFIX,openleaks.org,🚀 全局设置
   - DOMAIN-SUFFIX,opensea.io,🚀 全局设置
-  - DOMAIN-SUFFIX,opensource.google,🚀 全局设置
   - DOMAIN-SUFFIX,openstreetmap.org,🚀 全局设置
   - DOMAIN-SUFFIX,opentech.fund,🚀 全局设置
   - DOMAIN-SUFFIX,openvpn.net,🚀 全局设置
@@ -9270,7 +9283,6 @@ rules:
   - DOMAIN-SUFFIX,partypoker.com,🚀 全局设置
   - DOMAIN-SUFFIX,passion.com,🚀 全局设置
   - DOMAIN-SUFFIX,passiontimes.hk,🚀 全局设置
-  - DOMAIN-SUFFIX,passwords.google,🚀 全局设置
   - DOMAIN-SUFFIX,paste.ee,🚀 全局设置
   - DOMAIN-SUFFIX,pastebin.com,🚀 全局设置
   - DOMAIN-SUFFIX,pastie.org,🚀 全局设置
@@ -9360,7 +9372,6 @@ rules:
   - DOMAIN-SUFFIX,pixnet.in,🚀 全局设置
   - DOMAIN-SUFFIX,pixnet.net,🚀 全局设置
   - DOMAIN-SUFFIX,pk.com,🚀 全局设置
-  - DOMAIN-SUFFIX,pki.goog,🚀 全局设置
   - DOMAIN-SUFFIX,placemix.com,🚀 全局设置
   - DOMAIN-SUFFIX,playboy.com,🚀 全局设置
   - DOMAIN-SUFFIX,playboyplus.com,🚀 全局设置
@@ -9441,7 +9452,6 @@ rules:
   - DOMAIN-SUFFIX,presentationzen.com,🚀 全局设置
   - DOMAIN-SUFFIX,presidentlee.tw,🚀 全局设置
   - DOMAIN-SUFFIX,prestige-av.com,🚀 全局设置
-  - DOMAIN-SUFFIX,pride.google,🚀 全局设置
   - DOMAIN-SUFFIX,printfriendly.com,🚀 全局设置
   - DOMAIN-SUFFIX,prism-break.org,🚀 全局设置
   - DOMAIN-SUFFIX,prisoneralert.com,🚀 全局设置
@@ -9615,7 +9625,6 @@ rules:
   - DOMAIN-SUFFIX,redtube.com,🚀 全局设置
   - DOMAIN-SUFFIX,referer.us,🚀 全局设置
   - DOMAIN-SUFFIX,reflectivecode.com,🚀 全局设置
-  - DOMAIN-SUFFIX,registry.google,🚀 全局设置
   - DOMAIN-SUFFIX,relaxbbs.com,🚀 全局设置
   - DOMAIN-SUFFIX,relay.com.tw,🚀 全局设置
   - DOMAIN-SUFFIX,releaseinternational.org,🚀 全局设置
@@ -9624,7 +9633,6 @@ rules:
   - DOMAIN-SUFFIX,renminbao.com,🚀 全局设置
   - DOMAIN-SUFFIX,renyurenquan.org,🚀 全局设置
   - DOMAIN-SUFFIX,rerouted.org,🚀 全局设置
-  - DOMAIN-SUFFIX,research.google,🚀 全局设置
   - DOMAIN-SUFFIX,resilio.com,🚀 全局设置
   - DOMAIN-SUFFIX,resistchina.org,🚀 全局设置
   - DOMAIN-SUFFIX,retweeteffect.com,🚀 全局设置
@@ -9711,7 +9719,6 @@ rules:
   - DOMAIN-SUFFIX,safechat.com,🚀 全局设置
   - DOMAIN-SUFFIX,safeguarddefenders.com,🚀 全局设置
   - DOMAIN-SUFFIX,safervpn.com,🚀 全局设置
-  - DOMAIN-SUFFIX,safety.google,🚀 全局设置
   - DOMAIN-SUFFIX,saintyculture.com,🚀 全局设置
   - DOMAIN-SUFFIX,saiq.me,🚀 全局设置
   - DOMAIN-SUFFIX,sakuralive.com,🚀 全局设置
@@ -10066,7 +10073,6 @@ rules:
   - DOMAIN-SUFFIX,stoporganharvesting.org,🚀 全局设置
   - DOMAIN-SUFFIX,stoptibetcrisis.net,🚀 全局设置
   - DOMAIN-SUFFIX,storagenewsletter.com,🚀 全局设置
-  - DOMAIN-SUFFIX,stories.google,🚀 全局设置
   - DOMAIN-SUFFIX,storify.com,🚀 全局设置
   - DOMAIN-SUFFIX,storj.io,🚀 全局设置
   - DOMAIN-SUFFIX,storm.mg,🚀 全局设置
@@ -10118,7 +10124,6 @@ rules:
   - DOMAIN-SUFFIX,surfshark.com,🚀 全局设置
   - DOMAIN-SUFFIX,suroot.com,🚀 全局设置
   - DOMAIN-SUFFIX,surrenderat20.net,🚀 全局设置
-  - DOMAIN-SUFFIX,sustainability.google,🚀 全局设置
   - DOMAIN-SUFFIX,svsfx.com,🚀 全局设置
   - DOMAIN-SUFFIX,swagbucks.com,🚀 全局设置
   - DOMAIN-SUFFIX,swissinfo.ch,🚀 全局设置
@@ -10292,7 +10297,6 @@ rules:
   - DOMAIN-SUFFIX,theync.com,🚀 全局设置
   - DOMAIN-SUFFIX,thinkgeek.com,🚀 全局设置
   - DOMAIN-SUFFIX,thinkingtaiwan.com,🚀 全局设置
-  - DOMAIN-SUFFIX,thinkwithgoogle.com,🚀 全局设置
   - DOMAIN-SUFFIX,thisav.com,🚀 全局设置
   - DOMAIN-SUFFIX,thlib.org,🚀 全局设置
   - DOMAIN-SUFFIX,thomasbernhard.org,🚀 全局设置
@@ -10471,7 +10475,6 @@ rules:
   - DOMAIN-SUFFIX,tpi.org.tw,🚀 全局设置
   - DOMAIN-SUFFIX,tracfone.com,🚀 全局设置
   - DOMAIN-SUFFIX,tradingview.com,🚀 全局设置
-  - DOMAIN-SUFFIX,translate.goog,🚀 全局设置
   - DOMAIN-SUFFIX,transparency.org,🚀 全局设置
   - DOMAIN-SUFFIX,treemall.com.tw,🚀 全局设置
   - DOMAIN-SUFFIX,trendsmap.com,🚀 全局设置
@@ -10534,7 +10537,6 @@ rules:
   - DOMAIN-SUFFIX,tuvpn.com,🚀 全局设置
   - DOMAIN-SUFFIX,tuzaijidi.com,🚀 全局设置
   - DOMAIN-SUFFIX,tv.com,🚀 全局设置
-  - DOMAIN-SUFFIX,tv.google,🚀 全局设置
   - DOMAIN-SUFFIX,tvants.com,🚀 全局设置
   - DOMAIN-SUFFIX,tvb.com,🚀 全局设置
   - DOMAIN-SUFFIX,tvboxnow.com,🚀 全局设置
@@ -11028,7 +11030,6 @@ rules:
   - DOMAIN-SUFFIX,wisdompubs.org,🚀 全局设置
   - DOMAIN-SUFFIX,wisevid.com,🚀 全局设置
   - DOMAIN-SUFFIX,wistia.com,🚀 全局设置
-  - DOMAIN-SUFFIX,withgoogle.com,🚀 全局设置
   - DOMAIN-SUFFIX,witnessleeteaching.com,🚀 全局设置
   - DOMAIN-SUFFIX,witopia.net,🚀 全局设置
   - DOMAIN-SUFFIX,wizcrafts.net,🚀 全局设置
@@ -11402,7 +11403,6 @@ rules:
   - IP-CIDR,204.15.20.0/22,🚀 全局设置,no-resolve
   - DOMAIN-SUFFIX,githubapp.com,🚀 全局设置
   - DOMAIN-SUFFIX,app-measurement.net,🚀 全局设置
-  - DOMAIN-SUFFIX,gstatic.cn,🚀 全局设置
   - IP-CIDR,74.125.0.0/16,🚀 全局设置,no-resolve
   - IP-CIDR,173.194.0.0/16,🚀 全局设置,no-resolve
   - IP-CIDR,120.232.181.162/32,🚀 全局设置,no-resolve
