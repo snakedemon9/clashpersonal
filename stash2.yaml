@@ -2590,11 +2590,6 @@ proxy-groups:
       - Huahe选择
       - niva测速
       - niva选择
-  - name: Gemini
-    type: select
-    proxies:
-      - VV 4x 美国6 A1 AI Claude 家宽
-      - 🇺🇲 美国节点
   - name: 🤖 ChatGPT
     type: select
     proxies:
@@ -3442,9 +3437,9 @@ proxy-groups:
       - Niva 🇺🇸美国·ISP·RCN·⭐
       - Niva 🇨🇦加拿大·ISP·TELUS·⭐
 rules:
-  - DOMAIN,gemini.google.com,Gemini
-  - DOMAIN,geminiweb-pa.googleapis.com,Gemini
-  - DOMAIN,clientservices.googleapis.com,Gemini
+  - DOMAIN,gemini.google.com,🤖 ChatGPT
+  - DOMAIN,geminiweb-pa.googleapis.com,🤖 ChatGPT
+  - DOMAIN,clientservices.googleapis.com,🤖 ChatGPT
   - AND,((IP-CIDR,8.8.8.8/32,no-resolve),(DST-PORT,853),(NETWORK,tcp)),🚀 全局设置
   - DOMAIN-KEYWORD,blizzard,battle.net
   - DOMAIN-SUFFIX,dss.map.fastly.net,🐼disney
