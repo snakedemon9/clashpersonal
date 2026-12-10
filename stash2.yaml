@@ -3829,7 +3829,6 @@ rules:
   - DOMAIN,idmsa.apple.com,🍎 苹果服务
   - DOMAIN,gsa.apple.com,🍎 苹果服务
   # Meta Muse
-  - DOMAIN,star.c10r.facebook.com,Muse
   - DOMAIN-SUFFIX,muse.ai,Muse
   - DOMAIN-SUFFIX,metaaivm.com,Muse
   - DOMAIN-SUFFIX,meta.ai,Muse
