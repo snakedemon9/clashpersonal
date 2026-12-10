@@ -2148,25 +2148,6 @@ proxies:
     sni: n3960.us-entry.nivagate.com
     client-fingerprint: chrome
 proxy-groups:
-  - name: 社交媒体
-    type: select
-    default-selected: 🚀 全局设置
-    proxies:
-      - DIRECT
-      - 🚀 全局设置
-      - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 自动选择3
-      - Huahe选择
-      - vv
-      - link
-      - novas其他国家
-      - 🇭🇰 香港节点
-      - 🇯🇵日本选择
-      - 🇺🇲 美国节点
-      - niva测速
-      - niva选择
   - name: 🚀 全局设置
     type: select
     proxies:
@@ -2301,6 +2282,181 @@ proxy-groups:
       - Huahe选择
       - niva测速
       - niva选择
+      - "link 🇭🇰 HKG 香港 01"
+      - "link 🇭🇰 HKG 香港 02"
+      - "link 🇭🇰 HKG 香港 03"
+      - "link 🇭🇰 HKG 香港 04"
+      - "link 🇭🇰 HKG 香港 05"
+      - "link 🇭🇰 HKG 香港 06"
+      - "link 🇭🇰 HKG 香港 07"
+      - "link 🇭🇰 HKG 香港 08"
+      - "link 🇯🇵 JPN 日本 01"
+      - "link 🇯🇵 JPN 日本 02"
+      - "link 🇯🇵 JPN 日本 03"
+      - "link 🇯🇵 JPN 日本 04"
+      - "link 🇯🇵 JPN 日本 05"
+      - "link 🇯🇵 JPN 日本 06"
+      - "link 🇯🇵 JPN 日本 07"
+      - "link 🇯🇵 JPN 日本 08"
+      - "link 🇸🇬 SGP 狮城 01"
+      - "link 🇸🇬 SGP 狮城 02"
+      - "link 🇸🇬 SGP 狮城 03"
+      - "link 🇸🇬 SGP 狮城 04"
+      - "link 🇸🇬 SGP 狮城 05"
+      - "link 🇸🇬 SGP 狮城 06"
+      - "link 🇸🇬 SGP 狮城 07"
+      - "link 🇸🇬 SGP 狮城 08"
+      - "link 🇨🇳 TWN 台湾 01"
+      - "link 🇨🇳 TWN 台湾 02"
+      - "link 🇺🇸 USA 美国 01"
+      - "link 🇺🇸 USA 美国 02"
+      - "link 🇺🇸 USA 美国 03"
+      - "link 🇺🇸 USA 美国 04"
+      - "link 🇺🇸 USA 美国 05"
+      - "link 🇺🇸 USA 美国 06"
+      - "link 🇺🇸 USA 美国 07"
+      - "link 🇺🇸 USA 美国 08"
+      - "link 🇬🇧 GBR 英国 01"
+      - "link 🇬🇧 GBR 英国 02"
+      - "link 🇩🇪 DEU 德国 01"
+      - "link 🇩🇪 DEU 德国 02"
+      - "link 🇳🇱 NLD 荷兰 01"
+      - "link 🇳🇱 NLD 荷兰 02"
+      - "link 🇦🇷 ARG 阿根廷 01"
+      - "link 🇧🇷 BRA 巴西 01"
+      - "link 🇰🇷 KOR 韩国 01"
+      - "link 🇰🇷 KOR 韩国 02"
+      - "link 🇦🇺 AUS 澳洲 01"
+      - "link 🇮🇳 IND 印度 01"
+      - "link 🇨🇦 CAN 加拿大 01"
+      - "link 🇷🇺 RUS 俄罗斯 01"
+      - "link 🇹🇷 TUR 土耳其 01"
+      - "0.8X 🇨🇦 Canada 3"
+      - "3.0X 🇦🇬 Antigua and Barbuda"
+      - "0.5X 🇨🇷 Costa Rica San Jose"
+      - "1.2X 🇲🇽 Mexico Mexico City"
+      - "0.8X 🇨🇴 Colombia Bogotá"
+      - "1.0X 🇵🇦 Panama Panama City"
+      - "3.0X 🇪🇨 Ecuador Quito"
+      - "3.0X 🇵🇪 Peru Lima"
+      - "3X 🇧🇷 Brazil Sao Paulo"
+      - "1.0X 🇦🇷 Argentina Rosario"
+      - "1.0X 🇦🇶 Antarctica"
+      - "2.0X 🇫🇮 Finland Helsinki"
+      - "0.2X 🇨🇭 Switzerland Geneva"
+      - "3.0X 🇸🇲 San Marino"
+      - "0.5X 🇸🇪 Sweden Stockholm 2"
+      - "0.2X 🇬🇧 United Kingdom London"
+      - "1.0X 🇮🇪 Ireland Dublin"
+      - "1.0X 🇩🇰 Denmark Copenhagen"
+      - "1.0X 🇩🇪 Germany"
+      - "0.8X 🇳🇱 Netherlands"
+      - "0.5X 🇮🇹 Italy 2"
+      - "2.0X 🇪🇸 Spain Madrid"
+      - "3.0X 🇬🇮 Gibraltar"
+      - "0.5X 🇱🇺 Luxembourg"
+      - "0.6X 🇵🇹 Portugal Lisbon"
+      - "0.6X 🇬🇷 Greece Athens"
+      - "0.8X 🇦🇹 Austria Vienna"
+      - "0.6X 🇷🇴 Romania Kiajina"
+      - "3.0X 🇫🇴 Faroe Islands"
+      - "0.6X 🇭🇷 Croatia Zagreb"
+      - "0.6X 🇲🇰 North Macedonia Skopje"
+      - "0.6X 🇸🇮 Slovenia Ljubljana"
+      - "0.6X 🇷🇸 Serbia Belgrade"
+      - "0.6X 🇨🇿 Czechia Prague"
+      - "0.6X 🇭🇺 Hungary Budapest"
+      - "0.5X 🇱🇹 Lithuania Vilnius"
+      - "0.5X 🇮🇱 Israel Roche Ain"
+      - "0.7X 🇹🇷 Turkey"
+      - "1.0X 🇲🇩 Moldova Chisinau"
+      - "0.2X 🇪🇪 Estonia Tallinn"
+      - "0.2X 🇰🇬 Kyrgyzstan Bishkek"
+      - "3.0X 🇺🇿 Uzbekistan Tashkent"
+      - "0.2X 🇷🇺 Russia Moscow"
+      - "3.0X 🇿🇼 Zimbabwe"
+      - "0.5X 🇺🇦 Ukraine Odessa"
+      - "5.0X 🇬🇶 Equatorial Guinea"
+      - "1.0X 🇸🇦 Saudi Arabia Jeddah"
+      - "0.7X 🇶🇦 Qatar Doha"
+      - "3.0X 🇲🇱 Mali"
+      - "1.0X 🇧🇭 Bahrain Manama"
+      - "1.0X 🇿🇦 South Africa Johannesburg"
+      - "1.0X 🇳🇬 Nigeria 2"
+      - "3.0X 🇹🇳 Tunisia"
+      - "1.0X 🇪🇬 Egypt Cairo"
+      - "1.0X 🇵🇭 Philippines Manila"
+      - "0.5X 🇦🇲 Armenia Vanadzor"
+      - "0.5X Vietnam VNPT ISP"
+      - "1.5X 🇹🇭 Thailand Bangkok"
+      - "1.0X Cambodia Phnom Penh"
+      - "0.7X 🇲🇲 Myanmar"
+      - "0.8X 🇧🇩 Bangladesh Dhaka"
+      - "0.7X 🇱🇦 Laos Vientiane"
+      - "1.5X 🇲🇾 Malaysia"
+      - "0.5X 🇮🇩 Indonesia Jakarta"
+      - "2.0X 🇮🇳 India"
+      - "3.0X 🇹🇱 Timor-Leste"
+      - "3.0X 🇸🇧 Solomon Islands"
+      - "0.5X 🇸🇬 Singapore 1"
+      - "0.5X 🇸🇬 Singapore 2"
+      - "1.0X 🇸🇬 Singapore 3"
+      - "2.0X 🇦🇺 Australia Sydney3"
+      - "2.0X 🇲🇴 Macao 1"
+      - "2.0X 🇲🇴 Macao 2"
+      - "3.0X 🇹🇼 Taiwan 1"
+      - "1.0X 🇹🇼 Taiwan"
+      - "0.5X 🇹🇼 Hinet Taiwan 2"
+      - "5.0X 🇺🇳 Random ISP (Rotate every 12 hours)"
+      - "🇭🇰 香港 01"
+      - "🇺🇸 美国 01"
+      - "🇺🇸 美国 02"
+      - "🇯🇵 日本 01 "
+      - "🇸🇬 新加坡 01 "
+      - "🇰🇷 韩国 01"
+      - "🇺🇸 直连 美国 01 0.1x"
+      - "🇺🇸 直连 美国 02 0.1x"
+      - "VV 4x 加拿大1 A1 Claude 家宽"
+      - "VV 4x 新加坡1 A1"
+      - "VV 4x 新加坡2 A1"
+      - "VV 4x 新加坡3 A1"
+      - "VV 4x 韩国1 A1 家宽"
+      - "VV 4x 越南1 A1 家宽"
+      - "VV 4x 专线A1-伦敦3-解锁BBC iPl A1 家宽"
+      - "VV 4x 专线A1-荷兰1-4倍率 A1"
+      - "VV 4x 德国1 A1"
+      - "VV 4x 专线A1-菲律宾1-4倍率 A1"
+      - "VV 1x D美国3-网页-视频浏览-1倍率"
+      - "VV 3x D美国4v-双ISP家宽IP-适合A"
+      - "VV 4x 新加坡1"
+      - "VV 1x 新加坡2v"
+      - "VV 1x 新加坡3"
+      - "VV 1x D韩国1-家宽住宅IP三网优化-流媒"
+      - "VV 1x 越南1 家宽"
+      - "VV 3x 英国1"
+      - "VV 2x 德国1 AI"
+      - "VV 2x 德国1v AI"
+      - "VV 3x D菲律宾1v-Ai/流媒体全解锁-跨 AI"
+      - "VV 2x D菲律宾1-Ai/流媒体全解锁-跨境 AI"
+      - "VV 1x D荷兰1-YouTube视频带宽足-"
+      - "Niva 防失联"
+      - "Niva 🇯🇵日本·经济¹ 0.3x"
+      - "Niva 🇯🇵日本·优化"
+      - "Niva 🇯🇵日本·ISP·Sony·⭐ 2x"
+      - "Niva 🇰🇷韩国·优化 2x"
+      - "Niva 🇸🇬狮城·经济¹ 0.3x"
+      - "Niva 🇸🇬狮城·ISP·PCCW·⭐"
+      - "Niva 🇻🇳越南·ISP·SPT·VNPT·⭐"
+      - "Niva 🇮🇩印尼·ISP·Abhinawa·⭐"
+      - "Niva 🇬🇧英国·ISP·Glide·⭐"
+      - "Niva 🇫🇷法国·ISP·Orange·⭐"
+      - "Niva 🇺🇸美国·经济 0.3x"
+      - "Niva 🇺🇸美国·ISP·AT&T·⭐"
+      - "Niva 🇺🇸美国·ISP·Comcast·⭐"
+      - "Niva 🇺🇸美国·ISP·COX·⭐"
+      - "Niva 🇺🇸美国·ISP·Frontier·⭐"
+      - "Niva 🇺🇸美国·ISP·RCN·⭐"
+      - "Niva 🇨🇦加拿大·ISP·TELUS·⭐"
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -2526,6 +2682,25 @@ proxy-groups:
       - "🇯🇵 日本 01 "
       - "🇸🇬 新加坡 01 "
       - 🇰🇷 韩国 01
+  - name: 社交媒体
+    type: select
+    default-selected: 🚀 全局设置
+    proxies:
+      - DIRECT
+      - 🚀 全局设置
+      - 🚀 手动选择
+      - ♻️ 自动选择
+      - 自动选择2⚡️
+      - 自动选择3
+      - Huahe选择
+      - vv
+      - link
+      - novas其他国家
+      - 🇭🇰 香港节点
+      - 🇯🇵日本选择
+      - 🇺🇲 美国节点
+      - niva测速
+      - niva选择
   - name: 📲 Telegram
     type: select
     proxies:
@@ -3437,6 +3612,198 @@ proxy-groups:
       - Niva 🇺🇸美国·ISP·RCN·⭐
       - Niva 🇨🇦加拿大·ISP·TELUS·⭐
 rules:
+  # Apple Push Notification service
+  - DOMAIN-SUFFIX,push.apple.com,社交媒体
+  - IP-CIDR,17.249.0.0/16,社交媒体,no-resolve
+  - IP-CIDR,17.252.0.0/16,社交媒体,no-resolve
+  - IP-CIDR,17.57.144.0/22,社交媒体,no-resolve
+  - IP-CIDR,17.188.128.0/18,社交媒体,no-resolve
+  - IP-CIDR,17.188.20.0/23,社交媒体,no-resolve
+  - IP-CIDR6,2620:149:a44::/48,社交媒体,no-resolve
+  - IP-CIDR6,2403:300:a42::/48,社交媒体,no-resolve
+  - IP-CIDR6,2403:300:a51::/48,社交媒体,no-resolve
+  - IP-CIDR6,2a01:b740:a42::/48,社交媒体,no-resolve
+  - DOMAIN-SUFFIX,push-apple.com.akadns.net,社交媒体
+  - DOMAIN-SUFFIX,courier-push-apple.com.akadns.net,社交媒体
+  - AND,((IP-CIDR,17.0.0.0/8,no-resolve),(DST-PORT,5223),(NETWORK,tcp)),社交媒体
+  # Apple China and iCloud
+  - DOMAIN,api.smoot.apple.cn,DIRECT
+  - DOMAIN,appleintelligencefeedback.care.apple.com,DIRECT
+  - DOMAIN-SUFFIX,a1.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,a2.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,a3.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,a4.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,a5.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,adcdownload.apple.com,DIRECT
+  - DOMAIN-SUFFIX,adcdownload.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,amp-api.media.apple.com,DIRECT
+  - DOMAIN-SUFFIX,app-site-association.cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,appldnld.apple.com,DIRECT
+  - DOMAIN-SUFFIX,appldnld.g.aaplimg.com,DIRECT
+  - DOMAIN-SUFFIX,apple.com.cn,DIRECT
+  - DOMAIN,appleid.cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,apps.apple.com,DIRECT
+  - DOMAIN-SUFFIX,apps.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,cdn-cn1.apple-mapkit.com,DIRECT
+  - DOMAIN-SUFFIX,cdn-cn2.apple-mapkit.com,DIRECT
+  - DOMAIN-SUFFIX,cdn-cn3.apple-mapkit.com,DIRECT
+  - DOMAIN-SUFFIX,cdn-cn4.apple-mapkit.com,DIRECT
+  - DOMAIN-SUFFIX,cdn.apple-mapkit.com,DIRECT
+  - DOMAIN-SUFFIX,cdn1.apple-mapkit.com,DIRECT
+  - DOMAIN-SUFFIX,cdn2.apple-mapkit.com,DIRECT
+  - DOMAIN-SUFFIX,cdn3.apple-mapkit.com,DIRECT
+  - DOMAIN-SUFFIX,cdn4.apple-mapkit.com,DIRECT
+  - DOMAIN-SUFFIX,cds-cdn.v.aaplimg.com,DIRECT
+  - DOMAIN-SUFFIX,cds.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cds.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,cdsassets.apple.com,DIRECT
+  - DOMAIN-SUFFIX,certs.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cl1-cdn.origin-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,cl1.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cl2-cn.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cl2.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cl2.apple.com.edgekey.net.globalredir.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,cl3-cdn.origin-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,cl3.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cl4-cdn.origin-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,cl4-cn.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cl4.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cl5-cdn.origin-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,cl5.apple.com,DIRECT
+  - DOMAIN-SUFFIX,clientflow.apple.com,DIRECT
+  - DOMAIN-SUFFIX,clientflow.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,cn-smp-paymentservices.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cn-ssl.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cn.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cn.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,configuration.apple.com,DIRECT
+  - DOMAIN-SUFFIX,configuration.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,crl.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cstat.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cstat.cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,dd-cdn.origin-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,dejavu.apple.com,DIRECT
+  - DOMAIN-SUFFIX,devimages-cdn.apple.com,DIRECT
+  - DOMAIN-SUFFIX,devstreaming-cdn.apple.com,DIRECT
+  - DOMAIN-SUFFIX,download.developer.apple.com,DIRECT
+  - DOMAIN-SUFFIX,experiments.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gs-loc-cn.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gs-loc.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gsp10-ssl-cn.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gsp11-cn.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gsp12-cn.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gsp13-cn.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gsp4-cn.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,gsp5-cn.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gsp85-cn-ssl.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gspe11-2-cn-ssl.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gspe19-2-cn-ssl.ls-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,gspe19-2-cn-ssl.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gspe19-cn-ssl.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gspe19-cn.ls-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,gspe19-cn.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gspe21-ssl.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gspe35-ssl.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gspe79-cn-ssl.ls.apple.com,DIRECT
+  - DOMAIN-SUFFIX,guzzoni-apple-com.v.aaplimg.com,DIRECT
+  - DOMAIN-SUFFIX,guzzoni.apple.com,DIRECT
+  - DOMAIN-SUFFIX,guzzoni.smoot.apple.com,DIRECT
+  - DOMAIN-SUFFIX,iadsdk.apple.com,DIRECT
+  - DOMAIN-SUFFIX,icloud.com.cn,DIRECT
+  - DOMAIN-SUFFIX,images.apple.com.edgekey.net.globalredir.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,init-kt.apple.com,DIRECT
+  - DOMAIN-SUFFIX,init-p01md.apple.com,DIRECT
+  - DOMAIN-SUFFIX,init.ess.apple.com,DIRECT
+  - DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com,DIRECT
+  - DOMAIN-SUFFIX,ipcdn.apple.com,DIRECT
+  - DOMAIN-SUFFIX,iphone-ld.apple.com,DIRECT
+  - DOMAIN-SUFFIX,iphone-ld.origin-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,is1-ssl.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,is1.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,is2-ssl.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,is2.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,is3-ssl.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,is3.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,is4-ssl.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,is4.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,is5-ssl.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,is5.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,itunes-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,itunes.apple.com,DIRECT
+  - DOMAIN-SUFFIX,itunesconnect.apple.com,DIRECT
+  - DOMAIN-SUFFIX,mensura.cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,mesu-cdn.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,mesu-china.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,mesu.apple.com,DIRECT
+  - DOMAIN-SUFFIX,ml.cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,music.apple.com,DIRECT
+  - DOMAIN-SUFFIX,ocsp.apple.com,DIRECT
+  - DOMAIN-SUFFIX,ocsp2.apple.com,DIRECT
+  - DOMAIN-SUFFIX,oscdn.apple.com,DIRECT
+  - DOMAIN-SUFFIX,oscdn.origin-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com,DIRECT
+  - DOMAIN-SUFFIX,pancake.apple.com,DIRECT
+  - DOMAIN-SUFFIX,pba0.apple.com,DIRECT
+  - DOMAIN-SUFFIX,probe.siri.apple.com,DIRECT
+  - DOMAIN-SUFFIX,prod-support.apple-support.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,publicassets.cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,s.mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,seed-sequoia.siri.apple.com,DIRECT
+  - DOMAIN-SUFFIX,seed-swallow.siri.apple.com,DIRECT
+  - DOMAIN-SUFFIX,seed.siri.apple.com,DIRECT
+  - DOMAIN-SUFFIX,sequoia.apple.com,DIRECT
+  - DOMAIN-SUFFIX,sh-pod2-smp-device.apple.com,DIRECT
+  - DOMAIN-SUFFIX,shazam-insights.cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,smp-device-content.apple.com,DIRECT
+  - DOMAIN-SUFFIX,static.gc.apple.com,DIRECT
+  - DOMAIN-SUFFIX,stocks-sparkline-lb.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,stocks-sparkline.apple.com,DIRECT
+  - DOMAIN-SUFFIX,store.apple.com,DIRECT
+  - DOMAIN-SUFFIX,store.apple.com.edgekey.net,DIRECT
+  - DOMAIN-SUFFIX,store.apple.com.edgekey.net.globalredir.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,store.storeimages.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,store.storeimages.cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,support-china.apple-support.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,support.apple.com,DIRECT
+  - DOMAIN-SUFFIX,swallow-apple-com.v.aaplimg.com,DIRECT
+  - DOMAIN-SUFFIX,swallow.apple.com,DIRECT
+  - DOMAIN-SUFFIX,swcatalog-cdn.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,swcatalog.apple.com,DIRECT
+  - DOMAIN-SUFFIX,swcdn.apple.com,DIRECT
+  - DOMAIN-SUFFIX,swcdn.g.aaplimg.com,DIRECT
+  - DOMAIN-SUFFIX,swdist.apple.com,DIRECT
+  - DOMAIN-SUFFIX,swdist.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,swscan-cdn.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,swscan.apple.com,DIRECT
+  - DOMAIN-SUFFIX,sylvan.apple.com,DIRECT
+  - DOMAIN-SUFFIX,tj-pod1-smp-device.apple.com,DIRECT
+  - DOMAIN-SUFFIX,updates-http.cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,updates-http.cdn-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,updates.cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,valid.apple.com,DIRECT
+  - DOMAIN-SUFFIX,valid.origin-apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,weather-data.apple.com,DIRECT
+  - DOMAIN-SUFFIX,weather-data.apple.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,weather-map.apple.com,DIRECT
+  - DOMAIN-SUFFIX,weather-map2.apple.com,DIRECT
+  - DOMAIN-SUFFIX,weatherkit.apple.com,DIRECT
+  - DOMAIN-SUFFIX,www.apple.com,DIRECT
+  - DOMAIN-SUFFIX,www.apple.com.edgekey.net.globalredir.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,xp.apple.com,DIRECT
+  - DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
+  - DOMAIN-SUFFIX,apple-livephotoskit.com,DIRECT
+  - DOMAIN-SUFFIX,apzones.com,DIRECT
+  - DOMAIN-SUFFIX,apple-dns.net,DIRECT
+  - DOMAIN-SUFFIX,icloud.com,DIRECT
+  - DOMAIN-SUFFIX,icloud.apple.com,DIRECT
+  - DOMAIN-SUFFIX,icloud-content.com,DIRECT
+  - DOMAIN-SUFFIX,iwork.apple.com,DIRECT
+  - DOMAIN-SUFFIX,gc.apple.com,DIRECT
+  - DOMAIN-SUFFIX,me.com,DIRECT
+  - DOMAIN,account.apple.com,DIRECT
+  - DOMAIN,idmsa.apple.com,DIRECT
+  - DOMAIN,gsa.apple.com,DIRECT
   - DOMAIN,gemini.google.com,📢 谷歌FCM
   - DOMAIN,geminiweb-pa.googleapis.com,📢 谷歌FCM
   - DOMAIN,clientservices.googleapis.com,📢 谷歌FCM
@@ -5236,35 +5603,36 @@ rules:
   - DOMAIN-SUFFIX,spoprod-a.akamaihd.net,Ⓜ️ 微软云盘
   - DOMAIN-SUFFIX,storage.live.com,Ⓜ️ 微软云盘
   - DOMAIN-SUFFIX,storage.msn.com,Ⓜ️ 微软云盘
-  - DOMAIN,apple.comscoreresearch.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,aaplimg.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,akadns.net,🍎 苹果服务
-  - DOMAIN-SUFFIX,apple-cloudkit.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,apple-dns.net,🍎 苹果服务
-  - DOMAIN-SUFFIX,apple-mapkit.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,apple.co,🍎 苹果服务
-  - DOMAIN-SUFFIX,apple.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,apple.com.cn,🍎 苹果服务
-  - DOMAIN-SUFFIX,apple.news,🍎 苹果服务
-  - DOMAIN-SUFFIX,appstore.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,cdn-apple.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,crashlytics.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,icloud-content.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,icloud.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,icloud.com.cn,🍎 苹果服务
-  - DOMAIN-SUFFIX,itunes.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,me.com,🍎 苹果服务
-  - DOMAIN-SUFFIX,mzstatic.com,🍎 苹果服务
-  - IP-CIDR,17.0.0.0/8,🍎 苹果服务,no-resolve
-  - IP-CIDR,63.92.224.0/19,🍎 苹果服务,no-resolve
-  - IP-CIDR,65.199.22.0/23,🍎 苹果服务,no-resolve
-  - IP-CIDR,139.178.128.0/18,🍎 苹果服务,no-resolve
-  - IP-CIDR,144.178.0.0/19,🍎 苹果服务,no-resolve
-  - IP-CIDR,144.178.36.0/22,🍎 苹果服务,no-resolve
-  - IP-CIDR,144.178.48.0/20,🍎 苹果服务,no-resolve
-  - IP-CIDR,192.35.50.0/24,🍎 苹果服务,no-resolve
-  - IP-CIDR,198.183.17.0/24,🍎 苹果服务,no-resolve
-  - IP-CIDR,205.180.175.0/24,🍎 苹果服务,no-resolve
+  - DOMAIN,apple.comscoreresearch.com,社交媒体
+  - DOMAIN-SUFFIX,aaplimg.com,社交媒体
+  - DOMAIN-KEYWORD,apple.com.akadns.net,社交媒体
+  - DOMAIN-KEYWORD,apple.com.edgekey.net,社交媒体
+  - DOMAIN-SUFFIX,apple-cloudkit.com,社交媒体
+  - DOMAIN-SUFFIX,apple-dns.net,社交媒体
+  - DOMAIN-SUFFIX,apple-mapkit.com,社交媒体
+  - DOMAIN-SUFFIX,apple.co,社交媒体
+  - DOMAIN-SUFFIX,apple.com,社交媒体
+  - DOMAIN-SUFFIX,apple.com.cn,社交媒体
+  - DOMAIN-SUFFIX,apple.news,社交媒体
+  - DOMAIN-SUFFIX,appstore.com,社交媒体
+  - DOMAIN-SUFFIX,cdn-apple.com,社交媒体
+  - DOMAIN-SUFFIX,crashlytics.com,社交媒体
+  - DOMAIN-SUFFIX,icloud-content.com,社交媒体
+  - DOMAIN-SUFFIX,icloud.com,社交媒体
+  - DOMAIN-SUFFIX,icloud.com.cn,社交媒体
+  - DOMAIN-SUFFIX,itunes.com,社交媒体
+  - DOMAIN-SUFFIX,me.com,社交媒体
+  - DOMAIN-SUFFIX,mzstatic.com,社交媒体
+  - IP-CIDR,17.0.0.0/8,社交媒体,no-resolve
+  - IP-CIDR,63.92.224.0/19,社交媒体,no-resolve
+  - IP-CIDR,65.199.22.0/23,社交媒体,no-resolve
+  - IP-CIDR,139.178.128.0/18,社交媒体,no-resolve
+  - IP-CIDR,144.178.0.0/19,社交媒体,no-resolve
+  - IP-CIDR,144.178.36.0/22,社交媒体,no-resolve
+  - IP-CIDR,144.178.48.0/20,社交媒体,no-resolve
+  - IP-CIDR,192.35.50.0/24,社交媒体,no-resolve
+  - IP-CIDR,198.183.17.0/24,社交媒体,no-resolve
+  - IP-CIDR,205.180.175.0/24,社交媒体,no-resolve
   - DOMAIN-SUFFIX,t.me,📲 Telegram
   - DOMAIN-SUFFIX,tdesktop.com,📲 Telegram
   - DOMAIN-SUFFIX,telegra.ph,📲 Telegram
