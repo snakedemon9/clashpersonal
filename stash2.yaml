@@ -2797,6 +2797,14 @@ proxy-groups:
       - Huahe选择
       - niva测速
       - niva选择
+  - name: Muse
+    type: select
+    proxies:
+      - 🇺🇲 美国节点
+      - 🚀 手动选择
+      - 🚀 全局设置
+      - link
+      - DIRECT
   - name: 📹 Youtube
     type: select
     proxies:
@@ -3492,6 +3500,14 @@ proxy-groups:
       - Huahe选择
       - niva测速
       - niva选择
+  - name: iCloud
+    type: select
+    proxies:
+      - DIRECT
+      - 🍎 苹果服务
+      - 🚀 手动选择
+      - 🚀 全局设置
+      - link
   - name: 🍃 应用净化
     type: select
     proxies:
@@ -3613,197 +3629,216 @@ proxy-groups:
       - Niva 🇨🇦加拿大·ISP·TELUS·⭐
 rules:
   # Apple Push Notification service
-  - DOMAIN-SUFFIX,push.apple.com,社交媒体
-  - IP-CIDR,17.249.0.0/16,社交媒体,no-resolve
-  - IP-CIDR,17.252.0.0/16,社交媒体,no-resolve
-  - IP-CIDR,17.57.144.0/22,社交媒体,no-resolve
-  - IP-CIDR,17.188.128.0/18,社交媒体,no-resolve
-  - IP-CIDR,17.188.20.0/23,社交媒体,no-resolve
-  - IP-CIDR6,2620:149:a44::/48,社交媒体,no-resolve
-  - IP-CIDR6,2403:300:a42::/48,社交媒体,no-resolve
-  - IP-CIDR6,2403:300:a51::/48,社交媒体,no-resolve
-  - IP-CIDR6,2a01:b740:a42::/48,社交媒体,no-resolve
-  - DOMAIN-SUFFIX,push-apple.com.akadns.net,社交媒体
-  - DOMAIN-SUFFIX,courier-push-apple.com.akadns.net,社交媒体
-  - AND,((IP-CIDR,17.0.0.0/8,no-resolve),(DST-PORT,5223),(NETWORK,tcp)),社交媒体
-  # Apple China and iCloud
-  - DOMAIN,api.smoot.apple.cn,DIRECT
-  - DOMAIN,appleintelligencefeedback.care.apple.com,DIRECT
-  - DOMAIN-SUFFIX,a1.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,a2.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,a3.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,a4.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,a5.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,adcdownload.apple.com,DIRECT
-  - DOMAIN-SUFFIX,adcdownload.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,amp-api.media.apple.com,DIRECT
-  - DOMAIN-SUFFIX,app-site-association.cdn-apple.com,DIRECT
-  - DOMAIN-SUFFIX,appldnld.apple.com,DIRECT
-  - DOMAIN-SUFFIX,appldnld.g.aaplimg.com,DIRECT
-  - DOMAIN-SUFFIX,apple.com.cn,DIRECT
-  - DOMAIN,appleid.cdn-apple.com,DIRECT
-  - DOMAIN-SUFFIX,apps.apple.com,DIRECT
-  - DOMAIN-SUFFIX,apps.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,cdn-cn1.apple-mapkit.com,DIRECT
-  - DOMAIN-SUFFIX,cdn-cn2.apple-mapkit.com,DIRECT
-  - DOMAIN-SUFFIX,cdn-cn3.apple-mapkit.com,DIRECT
-  - DOMAIN-SUFFIX,cdn-cn4.apple-mapkit.com,DIRECT
-  - DOMAIN-SUFFIX,cdn.apple-mapkit.com,DIRECT
-  - DOMAIN-SUFFIX,cdn1.apple-mapkit.com,DIRECT
-  - DOMAIN-SUFFIX,cdn2.apple-mapkit.com,DIRECT
-  - DOMAIN-SUFFIX,cdn3.apple-mapkit.com,DIRECT
-  - DOMAIN-SUFFIX,cdn4.apple-mapkit.com,DIRECT
-  - DOMAIN-SUFFIX,cds-cdn.v.aaplimg.com,DIRECT
-  - DOMAIN-SUFFIX,cds.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cds.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,cdsassets.apple.com,DIRECT
-  - DOMAIN-SUFFIX,certs.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cl1-cdn.origin-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,cl1.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cl2-cn.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cl2.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cl2.apple.com.edgekey.net.globalredir.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,cl3-cdn.origin-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,cl3.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cl4-cdn.origin-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,cl4-cn.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cl4.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cl5-cdn.origin-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,cl5.apple.com,DIRECT
-  - DOMAIN-SUFFIX,clientflow.apple.com,DIRECT
-  - DOMAIN-SUFFIX,clientflow.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,cn-smp-paymentservices.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cn-ssl.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cn.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cn.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,configuration.apple.com,DIRECT
-  - DOMAIN-SUFFIX,configuration.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,crl.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cstat.apple.com,DIRECT
-  - DOMAIN-SUFFIX,cstat.cdn-apple.com,DIRECT
-  - DOMAIN-SUFFIX,dd-cdn.origin-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,dejavu.apple.com,DIRECT
-  - DOMAIN-SUFFIX,devimages-cdn.apple.com,DIRECT
-  - DOMAIN-SUFFIX,devstreaming-cdn.apple.com,DIRECT
-  - DOMAIN-SUFFIX,download.developer.apple.com,DIRECT
-  - DOMAIN-SUFFIX,experiments.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gs-loc-cn.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gs-loc.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gsp10-ssl-cn.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gsp11-cn.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gsp12-cn.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gsp13-cn.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gsp4-cn.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,gsp5-cn.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gsp85-cn-ssl.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gspe11-2-cn-ssl.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gspe19-2-cn-ssl.ls-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,gspe19-2-cn-ssl.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gspe19-cn-ssl.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gspe19-cn.ls-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,gspe19-cn.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gspe21-ssl.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gspe35-ssl.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gspe79-cn-ssl.ls.apple.com,DIRECT
-  - DOMAIN-SUFFIX,guzzoni-apple-com.v.aaplimg.com,DIRECT
-  - DOMAIN-SUFFIX,guzzoni.apple.com,DIRECT
-  - DOMAIN-SUFFIX,guzzoni.smoot.apple.com,DIRECT
-  - DOMAIN-SUFFIX,iadsdk.apple.com,DIRECT
-  - DOMAIN-SUFFIX,icloud.com.cn,DIRECT
-  - DOMAIN-SUFFIX,images.apple.com.edgekey.net.globalredir.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,init-kt.apple.com,DIRECT
-  - DOMAIN-SUFFIX,init-p01md.apple.com,DIRECT
-  - DOMAIN-SUFFIX,init.ess.apple.com,DIRECT
-  - DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com,DIRECT
-  - DOMAIN-SUFFIX,ipcdn.apple.com,DIRECT
-  - DOMAIN-SUFFIX,iphone-ld.apple.com,DIRECT
-  - DOMAIN-SUFFIX,iphone-ld.origin-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,is1-ssl.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,is1.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,is2-ssl.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,is2.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,is3-ssl.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,is3.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,is4-ssl.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,is4.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,is5-ssl.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,is5.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,itunes-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,itunes.apple.com,DIRECT
-  - DOMAIN-SUFFIX,itunesconnect.apple.com,DIRECT
-  - DOMAIN-SUFFIX,mensura.cdn-apple.com,DIRECT
-  - DOMAIN-SUFFIX,mesu-cdn.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,mesu-china.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,mesu.apple.com,DIRECT
-  - DOMAIN-SUFFIX,ml.cdn-apple.com,DIRECT
-  - DOMAIN-SUFFIX,music.apple.com,DIRECT
-  - DOMAIN-SUFFIX,ocsp.apple.com,DIRECT
-  - DOMAIN-SUFFIX,ocsp2.apple.com,DIRECT
-  - DOMAIN-SUFFIX,oscdn.apple.com,DIRECT
-  - DOMAIN-SUFFIX,oscdn.origin-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com,DIRECT
-  - DOMAIN-SUFFIX,pancake.apple.com,DIRECT
-  - DOMAIN-SUFFIX,pba0.apple.com,DIRECT
-  - DOMAIN-SUFFIX,probe.siri.apple.com,DIRECT
-  - DOMAIN-SUFFIX,prod-support.apple-support.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,publicassets.cdn-apple.com,DIRECT
-  - DOMAIN-SUFFIX,s.mzstatic.com,DIRECT
-  - DOMAIN-SUFFIX,seed-sequoia.siri.apple.com,DIRECT
-  - DOMAIN-SUFFIX,seed-swallow.siri.apple.com,DIRECT
-  - DOMAIN-SUFFIX,seed.siri.apple.com,DIRECT
-  - DOMAIN-SUFFIX,sequoia.apple.com,DIRECT
-  - DOMAIN-SUFFIX,sh-pod2-smp-device.apple.com,DIRECT
-  - DOMAIN-SUFFIX,shazam-insights.cdn-apple.com,DIRECT
-  - DOMAIN-SUFFIX,smp-device-content.apple.com,DIRECT
-  - DOMAIN-SUFFIX,static.gc.apple.com,DIRECT
-  - DOMAIN-SUFFIX,stocks-sparkline-lb.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,stocks-sparkline.apple.com,DIRECT
-  - DOMAIN-SUFFIX,store.apple.com,DIRECT
-  - DOMAIN-SUFFIX,store.apple.com.edgekey.net,DIRECT
-  - DOMAIN-SUFFIX,store.apple.com.edgekey.net.globalredir.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,store.storeimages.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,store.storeimages.cdn-apple.com,DIRECT
-  - DOMAIN-SUFFIX,support-china.apple-support.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,support.apple.com,DIRECT
-  - DOMAIN-SUFFIX,swallow-apple-com.v.aaplimg.com,DIRECT
-  - DOMAIN-SUFFIX,swallow.apple.com,DIRECT
-  - DOMAIN-SUFFIX,swcatalog-cdn.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,swcatalog.apple.com,DIRECT
-  - DOMAIN-SUFFIX,swcdn.apple.com,DIRECT
-  - DOMAIN-SUFFIX,swcdn.g.aaplimg.com,DIRECT
-  - DOMAIN-SUFFIX,swdist.apple.com,DIRECT
-  - DOMAIN-SUFFIX,swdist.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,swscan-cdn.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,swscan.apple.com,DIRECT
-  - DOMAIN-SUFFIX,sylvan.apple.com,DIRECT
-  - DOMAIN-SUFFIX,tj-pod1-smp-device.apple.com,DIRECT
-  - DOMAIN-SUFFIX,updates-http.cdn-apple.com,DIRECT
-  - DOMAIN-SUFFIX,updates-http.cdn-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,updates.cdn-apple.com,DIRECT
-  - DOMAIN-SUFFIX,valid.apple.com,DIRECT
-  - DOMAIN-SUFFIX,valid.origin-apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,weather-data.apple.com,DIRECT
-  - DOMAIN-SUFFIX,weather-data.apple.com.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,weather-map.apple.com,DIRECT
-  - DOMAIN-SUFFIX,weather-map2.apple.com,DIRECT
-  - DOMAIN-SUFFIX,weatherkit.apple.com,DIRECT
-  - DOMAIN-SUFFIX,www.apple.com,DIRECT
-  - DOMAIN-SUFFIX,www.apple.com.edgekey.net.globalredir.akadns.net,DIRECT
-  - DOMAIN-SUFFIX,xp.apple.com,DIRECT
-  - DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
-  - DOMAIN-SUFFIX,apple-livephotoskit.com,DIRECT
-  - DOMAIN-SUFFIX,apzones.com,DIRECT
-  - DOMAIN-SUFFIX,apple-dns.net,DIRECT
-  - DOMAIN-SUFFIX,icloud.com,DIRECT
-  - DOMAIN-SUFFIX,icloud.apple.com,DIRECT
-  - DOMAIN-SUFFIX,icloud-content.com,DIRECT
-  - DOMAIN-SUFFIX,iwork.apple.com,DIRECT
-  - DOMAIN-SUFFIX,gc.apple.com,DIRECT
-  - DOMAIN-SUFFIX,me.com,DIRECT
-  - DOMAIN,account.apple.com,DIRECT
-  - DOMAIN,idmsa.apple.com,DIRECT
-  - DOMAIN,gsa.apple.com,DIRECT
+  - DOMAIN-SUFFIX,push.apple.com,🍎 苹果服务
+  - IP-CIDR,17.249.0.0/16,🍎 苹果服务,no-resolve
+  - IP-CIDR,17.252.0.0/16,🍎 苹果服务,no-resolve
+  - IP-CIDR,17.57.144.0/22,🍎 苹果服务,no-resolve
+  - IP-CIDR,17.188.128.0/18,🍎 苹果服务,no-resolve
+  - IP-CIDR,17.188.20.0/23,🍎 苹果服务,no-resolve
+  - IP-CIDR6,2620:149:a44::/48,🍎 苹果服务,no-resolve
+  - IP-CIDR6,2403:300:a42::/48,🍎 苹果服务,no-resolve
+  - IP-CIDR6,2403:300:a51::/48,🍎 苹果服务,no-resolve
+  - IP-CIDR6,2a01:b740:a42::/48,🍎 苹果服务,no-resolve
+  - DOMAIN-SUFFIX,push-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,courier-push-apple.com.akadns.net,🍎 苹果服务
+  - AND,((IP-CIDR,17.0.0.0/8,no-resolve),(DST-PORT,5223),(NETWORK,tcp)),🍎 苹果服务
+  # iCloud and iCloud Mail
+  - DOMAIN-SUFFIX,apple-cloudkit.com,iCloud
+  - DOMAIN-SUFFIX,apple-livephotoskit.com,iCloud
+  - DOMAIN-SUFFIX,apzones.com,iCloud
+  - DOMAIN-SUFFIX,gc.apple.com,iCloud
+  - DOMAIN-SUFFIX,icloud-content.com,iCloud
+  - DOMAIN-SUFFIX,icloud-content.com.cn,iCloud
+  - DOMAIN-SUFFIX,icloud.apple.com,iCloud
+  - DOMAIN-SUFFIX,icloud.cn,iCloud
+  - DOMAIN-SUFFIX,icloud.com,iCloud
+  - DOMAIN-SUFFIX,icloud.com.cn,iCloud
+  - DOMAIN-SUFFIX,icloudmail.net,iCloud
+  - DOMAIN-SUFFIX,iwork.apple.com,iCloud
+  - DOMAIN-SUFFIX,me.com,iCloud
+  - DOMAIN-SUFFIX,www-cdn.icloud.com.akadns.net,iCloud
+  - DOMAIN-KEYWORD,icloud.com.akadns.net,iCloud
+  - DOMAIN-SUFFIX,mail.icloud.com.cn,iCloud
+  - DOMAIN-SUFFIX,mail.me.com,iCloud
+  - DOMAIN-SUFFIX,apple-dns.net,iCloud
+  # Apple services
+  - DOMAIN,api.smoot.apple.cn,🍎 苹果服务
+  - DOMAIN,appleintelligencefeedback.care.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,a1.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,a2.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,a3.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,a4.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,a5.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,adcdownload.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,adcdownload.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,amp-api.media.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,app-site-association.cdn-apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,appldnld.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,appldnld.g.aaplimg.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,apple.com.cn,🍎 苹果服务
+  - DOMAIN,appleid.cdn-apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,apps.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,apps.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cdn-cn1.apple-mapkit.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cdn-cn2.apple-mapkit.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cdn-cn3.apple-mapkit.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cdn-cn4.apple-mapkit.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cdn.apple-mapkit.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cdn1.apple-mapkit.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cdn2.apple-mapkit.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cdn3.apple-mapkit.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cdn4.apple-mapkit.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cds-cdn.v.aaplimg.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cds.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cds.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,cdsassets.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,certs.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl1-cdn.origin-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl1.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl2-cn.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl2.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl2.apple.com.edgekey.net.globalredir.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl3-cdn.origin-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl3.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl4-cdn.origin-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl4-cn.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl4.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl5-cdn.origin-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,cl5.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,clientflow.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,clientflow.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,cn-smp-paymentservices.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cn-ssl.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cn.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cn.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,configuration.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,configuration.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,crl.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cstat.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cstat.cdn-apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,dd-cdn.origin-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,dejavu.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,devimages-cdn.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,devstreaming-cdn.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,download.developer.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,experiments.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gs-loc-cn.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gs-loc.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gsp10-ssl-cn.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gsp11-cn.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gsp12-cn.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gsp13-cn.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gsp4-cn.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,gsp5-cn.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gsp85-cn-ssl.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gspe11-2-cn-ssl.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gspe19-2-cn-ssl.ls-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,gspe19-2-cn-ssl.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gspe19-cn-ssl.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gspe19-cn.ls-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,gspe19-cn.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gspe21-ssl.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gspe35-ssl.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,gspe79-cn-ssl.ls.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,guzzoni-apple-com.v.aaplimg.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,guzzoni.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,guzzoni.smoot.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,iadsdk.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,images.apple.com.edgekey.net.globalredir.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,init-kt.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,init-p01md.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,init.ess.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,ipcdn.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,iphone-ld.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,iphone-ld.origin-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,is1-ssl.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,is1.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,is2-ssl.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,is2.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,is3-ssl.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,is3.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,is4-ssl.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,is4.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,is5-ssl.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,is5.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,itunes-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,itunes.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,itunesconnect.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,mensura.cdn-apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,mesu-cdn.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,mesu-china.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,mesu.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,ml.cdn-apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,music.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,ocsp.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,ocsp2.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,oscdn.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,oscdn.origin-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,pancake.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,pba0.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,probe.siri.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,prod-support.apple-support.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,publicassets.cdn-apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,s.mzstatic.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,seed-sequoia.siri.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,seed-swallow.siri.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,seed.siri.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,sequoia.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,sh-pod2-smp-device.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,shazam-insights.cdn-apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,smp-device-content.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,static.gc.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,stocks-sparkline-lb.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,stocks-sparkline.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,store.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,store.apple.com.edgekey.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,store.apple.com.edgekey.net.globalredir.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,store.storeimages.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,store.storeimages.cdn-apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,support-china.apple-support.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,support.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,swallow-apple-com.v.aaplimg.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,swallow.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,swcatalog-cdn.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,swcatalog.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,swcdn.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,swcdn.g.aaplimg.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,swdist.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,swdist.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,swscan-cdn.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,swscan.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,sylvan.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,tj-pod1-smp-device.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,updates-http.cdn-apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,updates-http.cdn-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,updates.cdn-apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,valid.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,valid.origin-apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,weather-data.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,weather-data.apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,weather-map.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,weather-map2.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,weatherkit.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,www.apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,www.apple.com.edgekey.net.globalredir.akadns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,xp.apple.com,🍎 苹果服务
+  - DOMAIN,account.apple.com,🍎 苹果服务
+  - DOMAIN,idmsa.apple.com,🍎 苹果服务
+  - DOMAIN,gsa.apple.com,🍎 苹果服务
+  # Meta Muse
+  - DOMAIN-SUFFIX,muse.ai,Muse
+  - DOMAIN-SUFFIX,metaaivm.com,Muse
+  - DOMAIN-SUFFIX,meta.ai,Muse
+  - DOMAIN-SUFFIX,ai.meta.com,Muse
+  - DOMAIN-SUFFIX,metaaiusercontent.com,Muse
+  - DOMAIN-SUFFIX,ecto1usercontent.com,Muse
+  - DOMAIN,meta-agents-apps.workers.dev,Muse
+  - DOMAIN,production.museai.com,Muse
+  - DOMAIN,meta-ohttp-config-prod.fastly-edge.com,Muse
+  - DOMAIN,meta-ohttp-relay-prod.fastly-edge.com,Muse
   - DOMAIN,gemini.google.com,📢 谷歌FCM
   - DOMAIN,geminiweb-pa.googleapis.com,📢 谷歌FCM
   - DOMAIN,clientservices.googleapis.com,📢 谷歌FCM
@@ -5603,36 +5638,36 @@ rules:
   - DOMAIN-SUFFIX,spoprod-a.akamaihd.net,Ⓜ️ 微软云盘
   - DOMAIN-SUFFIX,storage.live.com,Ⓜ️ 微软云盘
   - DOMAIN-SUFFIX,storage.msn.com,Ⓜ️ 微软云盘
-  - DOMAIN,apple.comscoreresearch.com,社交媒体
-  - DOMAIN-SUFFIX,aaplimg.com,社交媒体
-  - DOMAIN-KEYWORD,apple.com.akadns.net,社交媒体
-  - DOMAIN-KEYWORD,apple.com.edgekey.net,社交媒体
-  - DOMAIN-SUFFIX,apple-cloudkit.com,社交媒体
-  - DOMAIN-SUFFIX,apple-dns.net,社交媒体
-  - DOMAIN-SUFFIX,apple-mapkit.com,社交媒体
-  - DOMAIN-SUFFIX,apple.co,社交媒体
-  - DOMAIN-SUFFIX,apple.com,社交媒体
-  - DOMAIN-SUFFIX,apple.com.cn,社交媒体
-  - DOMAIN-SUFFIX,apple.news,社交媒体
-  - DOMAIN-SUFFIX,appstore.com,社交媒体
-  - DOMAIN-SUFFIX,cdn-apple.com,社交媒体
-  - DOMAIN-SUFFIX,crashlytics.com,社交媒体
-  - DOMAIN-SUFFIX,icloud-content.com,社交媒体
-  - DOMAIN-SUFFIX,icloud.com,社交媒体
-  - DOMAIN-SUFFIX,icloud.com.cn,社交媒体
-  - DOMAIN-SUFFIX,itunes.com,社交媒体
-  - DOMAIN-SUFFIX,me.com,社交媒体
-  - DOMAIN-SUFFIX,mzstatic.com,社交媒体
-  - IP-CIDR,17.0.0.0/8,社交媒体,no-resolve
-  - IP-CIDR,63.92.224.0/19,社交媒体,no-resolve
-  - IP-CIDR,65.199.22.0/23,社交媒体,no-resolve
-  - IP-CIDR,139.178.128.0/18,社交媒体,no-resolve
-  - IP-CIDR,144.178.0.0/19,社交媒体,no-resolve
-  - IP-CIDR,144.178.36.0/22,社交媒体,no-resolve
-  - IP-CIDR,144.178.48.0/20,社交媒体,no-resolve
-  - IP-CIDR,192.35.50.0/24,社交媒体,no-resolve
-  - IP-CIDR,198.183.17.0/24,社交媒体,no-resolve
-  - IP-CIDR,205.180.175.0/24,社交媒体,no-resolve
+  - DOMAIN,apple.comscoreresearch.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,aaplimg.com,🍎 苹果服务
+  - DOMAIN-KEYWORD,apple.com.akadns.net,🍎 苹果服务
+  - DOMAIN-KEYWORD,apple.com.edgekey.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,apple-cloudkit.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,apple-dns.net,🍎 苹果服务
+  - DOMAIN-SUFFIX,apple-mapkit.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,apple.co,🍎 苹果服务
+  - DOMAIN-SUFFIX,apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,apple.com.cn,🍎 苹果服务
+  - DOMAIN-SUFFIX,apple.news,🍎 苹果服务
+  - DOMAIN-SUFFIX,appstore.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,cdn-apple.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,crashlytics.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,icloud-content.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,icloud.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,icloud.com.cn,🍎 苹果服务
+  - DOMAIN-SUFFIX,itunes.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,me.com,🍎 苹果服务
+  - DOMAIN-SUFFIX,mzstatic.com,🍎 苹果服务
+  - IP-CIDR,17.0.0.0/8,🍎 苹果服务,no-resolve
+  - IP-CIDR,63.92.224.0/19,🍎 苹果服务,no-resolve
+  - IP-CIDR,65.199.22.0/23,🍎 苹果服务,no-resolve
+  - IP-CIDR,139.178.128.0/18,🍎 苹果服务,no-resolve
+  - IP-CIDR,144.178.0.0/19,🍎 苹果服务,no-resolve
+  - IP-CIDR,144.178.36.0/22,🍎 苹果服务,no-resolve
+  - IP-CIDR,144.178.48.0/20,🍎 苹果服务,no-resolve
+  - IP-CIDR,192.35.50.0/24,🍎 苹果服务,no-resolve
+  - IP-CIDR,198.183.17.0/24,🍎 苹果服务,no-resolve
+  - IP-CIDR,205.180.175.0/24,🍎 苹果服务,no-resolve
   - DOMAIN-SUFFIX,t.me,📲 Telegram
   - DOMAIN-SUFFIX,tdesktop.com,📲 Telegram
   - DOMAIN-SUFFIX,telegra.ph,📲 Telegram
@@ -19546,32 +19581,32 @@ rules:
   - IP-CIDR,101.198.192.0/19,🎯 国内网络,no-resolve
   - IP-CIDR,101.199.196.0/22,🎯 国内网络,no-resolve
   - RULE-SET,cn-domains,🎯 国内网络
-  - IP-CIDR,103.2.28.0/22,社交媒体,no-resolve
-  - IP-CIDR,119.235.224.0/21,社交媒体,no-resolve
-  - IP-CIDR,119.235.232.0/23,社交媒体,no-resolve
-  - IP-CIDR,119.235.235.0/24,社交媒体,no-resolve
-  - IP-CIDR,119.235.236.0/23,社交媒体,no-resolve
-  - IP-CIDR,125.209.208.0/20,社交媒体,no-resolve
-  - IP-CIDR,125.209.252.103/32,社交媒体,no-resolve
-  - IP-CIDR,125.209.252.208/32,社交媒体,no-resolve
-  - IP-CIDR,125.6.146.0/24,社交媒体,no-resolve
-  - IP-CIDR,125.6.149.0/24,社交媒体,no-resolve
-  - IP-CIDR,125.6.190.0/24,社交媒体,no-resolve
-  - IP-CIDR,129.134.0.0/17,社交媒体,no-resolve
-  - IP-CIDR,147.92.128.0/17,社交媒体,no-resolve
-  - IP-CIDR,157.240.0.0/17,社交媒体,no-resolve
-  - IP-CIDR,173.252.64.0/18,社交媒体,no-resolve
-  - IP-CIDR,192.133.76.0/22,社交媒体,no-resolve
-  - IP-CIDR,199.59.148.0/22,社交媒体,no-resolve
-  - IP-CIDR,199.96.56.0/21,社交媒体,no-resolve
-  - IP-CIDR,202.160.128.0/22,社交媒体,no-resolve
-  - IP-CIDR,203.104.103.0/24,社交媒体,no-resolve
-  - IP-CIDR,203.104.128.0/19,社交媒体,no-resolve
-  - IP-CIDR,203.174.66.64/26,社交媒体,no-resolve
-  - IP-CIDR,203.174.77.0/24,社交媒体,no-resolve
-  - IP-CIDR,209.237.192.0/19,社交媒体,no-resolve
-  - IP-CIDR,31.13.64.0/18,社交媒体,no-resolve
-  - IP-CIDR,69.195.160.0/19,社交媒体,no-resolve
+  - IP-CIDR,103.2.28.0/22,🍎 苹果服务,no-resolve
+  - IP-CIDR,119.235.224.0/21,🍎 苹果服务,no-resolve
+  - IP-CIDR,119.235.232.0/23,🍎 苹果服务,no-resolve
+  - IP-CIDR,119.235.235.0/24,🍎 苹果服务,no-resolve
+  - IP-CIDR,119.235.236.0/23,🍎 苹果服务,no-resolve
+  - IP-CIDR,125.209.208.0/20,🍎 苹果服务,no-resolve
+  - IP-CIDR,125.209.252.103/32,🍎 苹果服务,no-resolve
+  - IP-CIDR,125.209.252.208/32,🍎 苹果服务,no-resolve
+  - IP-CIDR,125.6.146.0/24,🍎 苹果服务,no-resolve
+  - IP-CIDR,125.6.149.0/24,🍎 苹果服务,no-resolve
+  - IP-CIDR,125.6.190.0/24,🍎 苹果服务,no-resolve
+  - IP-CIDR,129.134.0.0/17,🍎 苹果服务,no-resolve
+  - IP-CIDR,147.92.128.0/17,🍎 苹果服务,no-resolve
+  - IP-CIDR,157.240.0.0/17,🍎 苹果服务,no-resolve
+  - IP-CIDR,173.252.64.0/18,🍎 苹果服务,no-resolve
+  - IP-CIDR,192.133.76.0/22,🍎 苹果服务,no-resolve
+  - IP-CIDR,199.59.148.0/22,🍎 苹果服务,no-resolve
+  - IP-CIDR,199.96.56.0/21,🍎 苹果服务,no-resolve
+  - IP-CIDR,202.160.128.0/22,🍎 苹果服务,no-resolve
+  - IP-CIDR,203.104.103.0/24,🍎 苹果服务,no-resolve
+  - IP-CIDR,203.104.128.0/19,🍎 苹果服务,no-resolve
+  - IP-CIDR,203.174.66.64/26,🍎 苹果服务,no-resolve
+  - IP-CIDR,203.174.77.0/24,🍎 苹果服务,no-resolve
+  - IP-CIDR,209.237.192.0/19,🍎 苹果服务,no-resolve
+  - IP-CIDR,31.13.64.0/18,🍎 苹果服务,no-resolve
+  - IP-CIDR,69.195.160.0/19,🍎 苹果服务,no-resolve
   - GEOIP,CN,🎯 国内网络
   - MATCH,🐟 其他网站
 redir-port: 23457
