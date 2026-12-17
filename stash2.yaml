@@ -1178,43 +1178,43 @@ proxies:
     udp: true
   - name: 🇭🇰 香港 01
     type: vless
-    server: wuveob.huatls.top
+    server: ace6yo.huatls.top
     port: 10000
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
     udp: true
     tls: true
     skip-cert-verify: false
-    servername: kpgsp9.ssl.huatls.top
+    servername: a83itc.ssl.huatls.top
     network: tcp
     flow: xtls-rprx-vision
-    client-fingerprint: chrome
     alpn:
       - h2
+    client-fingerprint: chrome
     ech-opts:
       enable: true
       config: AEb+DQBCAAAgACDnSzY/2Her9GmaDb9Lhz/JrzPzuxy6FuRfvHU5uMjTTgAMAAEAAQABAAIAAQADAAt2aXNhLmNvbS5oawAA
   - name: 🇺🇸 美国 01
     type: vless
-    server: lk468w.huatls.top
+    server: ddb6hv.huatls.top
     port: 10001
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
     udp: true
     tls: true
     skip-cert-verify: false
-    servername: g8yc0d.ssl.huatls.top
+    servername: trn442.ssl.huatls.top
     network: tcp
     flow: xtls-rprx-vision
-    client-fingerprint: chrome
     alpn:
       - h2
+    client-fingerprint: chrome
     ech-opts:
       enable: true
       config: AEb+DQBCAAAgACDVNIBiEushtR+SKAPHooT5vncI3C2ooNNNKoor8HtQeAAMAAEAAQABAAIAAQADAAt2aXNhLmNvbS5oawAA
   - name: 🇺🇸 美国 02
     type: vless
-    server: kb7kur.huatls.top
+    server: mqm74p.huatls.top
     port: 32010
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1230,7 +1230,7 @@ proxies:
       short-id: ab8531d480d98d47
   - name: "🇯🇵 日本 01 "
     type: vless
-    server: f787ze.huatls.top
+    server: w5yx1o.huatls.top
     port: 31003
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1246,7 +1246,7 @@ proxies:
       short-id: 3890633dbe322fe3
   - name: "🇸🇬 新加坡 01 "
     type: vless
-    server: zdz3wz.huatls.top
+    server: ccrade.huatls.top
     port: 31004
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1262,7 +1262,7 @@ proxies:
       short-id: aa079ab318ee814d
   - name: 🇰🇷 韩国 01
     type: vless
-    server: fwtgge.huatls.top
+    server: pfvwf3.huatls.top
     port: 32012
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
@@ -1278,11 +1278,11 @@ proxies:
       short-id: ab8531d480d98d47
   - name: 🇺🇸 直连 美国 01 0.1x
     type: tuic
-    server: trazg0.2zi2js.huatls.top
+    server: drtghi.2zi2js.huatls.top
     port: 57003
     password: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    sni: trazg0.2zi2js.huatls.top
+    sni: drtghi.2zi2js.huatls.top
     disable-sni: false
     congestion-controller: bbr
     reduce-rtt: false
@@ -1708,7 +1708,7 @@ proxies:
     reality-opts:
       public-key: AhILoJxA86LB54Ogow_fXguB8vtFxBy_qp4fLUcIDm4
       short-id: 7121954f59d050
-    client-fingerprint: chrome
+    client-fingerprint: firefox
     network: tcp
   - name: VV 4.5x 日本4 AI Claude 家宽 双ISP
     type: anytls
