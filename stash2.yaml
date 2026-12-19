@@ -1997,7 +1997,7 @@ proxies:
     network: tcp
   - name: Niva 防失联
     type: trojan
-    server: 34.146.7.99
+    server: 34.104.132.40
     port: 16449
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
@@ -2005,156 +2005,197 @@ proxies:
     sni: 116.204.169.174
     client-fingerprint: chrome
     network: tcp
-  - name: Niva 🇯🇵日本·经济¹ 0.3x
+  - name: Niva 🇭🇰香港·测试
     type: anytls
-    server: 34.104.233.37
+    server: 103.158.117.70
+    port: 443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 103.158.117.70
+    client-fingerprint: chrome
+  - name: Niva 🇯🇵日本·经济 0.3x
+    type: anytls
+    server: 35.243.78.224
     port: 1443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: jpg2.nivagate.com
+    sni: jpg-20261204.nivagate.com
     client-fingerprint: chrome
-  - name: Niva 🇯🇵日本·优化
-    server: 45.137.180.23
-    port: 40006
-    sni: 45.137.180.23
-    up: 0
-    down: 0
-    skip-cert-verify: false
-    ports: 40000-40015
-    hop-interval: 30
-    type: hysteria2
-    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
-    obfs: salamander
-    obfs-password: MLog68OYCOg4ZNDxywFF09cHOyJdLml7
-  - name: Niva 🇯🇵日本·ISP·Sony·⭐ 2x
+  - name: Niva 🇯🇵日本·IIJ
     type: anytls
-    server: 34.84.104.47
-    port: 8443
+    server: 154.83.95.23
+    port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 34.85.43.149
+    sni: 154.83.95.23
+    client-fingerprint: chrome
+  - name: Niva 🇯🇵日本·优化
+    type: anytls
+    server: jp29.aws-opt.nivagate.com
+    port: 443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 54.64.150.114
+    client-fingerprint: chrome
+  - name: Niva 🇯🇵日本·ISP·Sony·⭐ 2x
+    type: anytls
+    server: 34.104.218.110
+    port: 2096
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: relay.jpg3-1216.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇯🇵日本·ISP·Softbank 2x
+    type: anytls
+    server: 34.85.29.126
+    port: 8446
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: relay.jpg3-1216.nivagate.com
     client-fingerprint: chrome
   - name: Niva 🇰🇷韩国·优化 2x
     type: anytls
-    server: 35.200.90.194
+    server: 35.200.62.66
     port: 2053
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
     sni: 116.204.169.174
     client-fingerprint: chrome
-  - name: Niva 🇸🇬狮城·经济¹ 0.3x
-    type: vless
-    server: 35.247.161.179
-    port: 1443
-    uuid: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
-    alterId: 0
-    cipher: auto
-    udp: true
-    encryption: none
-    tls: true
-    flow: xtls-rprx-vision
-    skip-cert-verify: false
-    servername: www.apple.com
-    reality-opts:
-      public-key: mb5fJaC2WnZbu-EaapyDUb0ufTJKQOPXb8AfNEWMhGs
-      short-id: 74f7ccad2a64a6fd
-    client-fingerprint: chrome
-    network: tcp
-  - name: Niva 🇸🇬狮城·ISP·PCCW·⭐
+  - name: Niva 🇸🇬狮城·经济 0.3x
     type: anytls
-    server: 136.85.55.57
-    port: 8043
+    server: 136.85.127.51
+    port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n8818.us-entry.nivagate.com
+    sni: sgg2.nivagate.com
     client-fingerprint: chrome
-  - name: Niva 🇻🇳越南·ISP·SPT·VNPT·⭐
+  - name: Niva 🇸🇬狮城·优化
     type: anytls
-    server: 35.247.187.218
-    port: 8081
+    server: sg46.aws-opt.niva.page
+    port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 136.110.62.51
+    sni: 13.214.174.104
+    client-fingerprint: chrome
+  - name: Niva 🇻🇳越南·ISP·VNPT·⭐
+    type: anytls
+    server: 34.146.7.99
+    port: 19107
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: relay.jpg-20261204.nivagate.com
     client-fingerprint: chrome
   - name: Niva 🇮🇩印尼·ISP·Abhinawa·⭐
     type: anytls
-    server: 34.143.155.35
-    port: 8443
+    server: 34.104.210.207
+    port: 19205
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 34.143.155.35
+    sni: relay.jpg-20261204.nivagate.com
     client-fingerprint: chrome
-  - name: Niva 🇬🇧英国·ISP·Glide·⭐
+  - name: Niva 🇬🇧英国·ISP·Telekom·⭐
     type: anytls
-    server: 156.225.88.183
+    server: 104.166.77.164
     port: 8443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n4015.us-entry.nivagate.com
+    sni: n4080.us-entry.nivagate.com
     client-fingerprint: chrome
   - name: Niva 🇫🇷法国·ISP·Orange·⭐
     type: anytls
-    server: 104.166.77.74
-    port: 8443
+    server: 34.84.220.26
+    port: 19080
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n4346.us-entry.nivagate.com
+    sni: relay.jpg3-1216.nivagate.com
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·经济 0.3x
     type: anytls
-    server: 103.119.13.43
+    server: 103.119.13.51
     port: 2087
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
     sni: 103.119.13.43
     client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·ISP·AT&T·⭐
+  - name: Niva 🇺🇸美国·测试¹ 0.1x
     type: anytls
-    server: 103.119.13.43
-    port: 1443
+    server: 144.225.7.149
+    port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n2674.us-entry.nivagate.com
+    sni: 144.225.7.149
+    client-fingerprint: chrome
+  - name: Niva 🇺🇸美国·测试² 0.1x
+    type: anytls
+    server: 142.111.211.124
+    port: 443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 142.111.211.124
+    client-fingerprint: chrome
+  - name: Niva 🇺🇸美国·ISP·AT&T·⭐
+    type: anytls
+    server: 34.84.220.26
+    port: 7443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: n16161.jpg3-1216.nivagate.com
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·Comcast·⭐
     type: anytls
-    server: 156.225.88.182
-    port: 8443
+    server: 34.146.7.99
+    port: 19062
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n3663.us-entry.nivagate.com
+    sni: relay.jpg3-1216.nivagate.com
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·COX·⭐
     type: anytls
-    server: 156.225.88.182
-    port: 8443
+    server: 34.85.29.126
+    port: 19049
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n3328.us-entry.nivagate.com
+    sni: relay.jpg3-1216.nivagate.com
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·Frontier·⭐
     type: anytls
-    server: 104.166.77.73
+    server: 156.225.88.184
     port: 8443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n3728.us-entry.nivagate.com
+    sni: n3743.us-entry.nivagate.com
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·RCN·⭐
     type: anytls
-    server: 104.166.77.73
-    port: 1443
+    server: 35.189.138.122
+    port: 19034
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n2982.us-entry.nivagate.com
+    sni: relay.jpg3-1216.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇺🇸美国·ISP·Frontier²·⭐
+    type: anytls
+    server: 34.104.132.40
+    port: 19431
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: relay.us-entry.nivagate.com
+    client-fingerprint: chrome
+  - name: Niva 🇺🇸美国·ISP·Windstream·⭐
+    type: anytls
+    server: 34.84.57.244
+    port: 19116
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: relay.jpg3-1216.nivagate.com
     client-fingerprint: chrome
   - name: Niva 🇨🇦加拿大·ISP·TELUS·⭐
     type: anytls
-    server: 104.166.77.166
+    server: 104.166.77.73
     port: 8443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: n3960.us-entry.nivagate.com
+    sni: n3965.us-entry.nivagate.com
     client-fingerprint: chrome
 proxy-groups:
   - name: 🚀 全局设置
@@ -2445,24 +2486,31 @@ proxy-groups:
       - "VV 3x D菲律宾1v-Ai/流媒体全解锁-跨 AI"
       - "VV 2x D菲律宾1-Ai/流媒体全解锁-跨境 AI"
       - "VV 1x D荷兰1-YouTube视频带宽足-"
-      - "Niva 防失联"
-      - "Niva 🇯🇵日本·经济¹ 0.3x"
-      - "Niva 🇯🇵日本·优化"
-      - "Niva 🇯🇵日本·ISP·Sony·⭐ 2x"
-      - "Niva 🇰🇷韩国·优化 2x"
-      - "Niva 🇸🇬狮城·经济¹ 0.3x"
-      - "Niva 🇸🇬狮城·ISP·PCCW·⭐"
-      - "Niva 🇻🇳越南·ISP·SPT·VNPT·⭐"
-      - "Niva 🇮🇩印尼·ISP·Abhinawa·⭐"
-      - "Niva 🇬🇧英国·ISP·Glide·⭐"
-      - "Niva 🇫🇷法国·ISP·Orange·⭐"
-      - "Niva 🇺🇸美国·经济 0.3x"
-      - "Niva 🇺🇸美国·ISP·AT&T·⭐"
-      - "Niva 🇺🇸美国·ISP·Comcast·⭐"
-      - "Niva 🇺🇸美国·ISP·COX·⭐"
-      - "Niva 🇺🇸美国·ISP·Frontier·⭐"
-      - "Niva 🇺🇸美国·ISP·RCN·⭐"
-      - "Niva 🇨🇦加拿大·ISP·TELUS·⭐"
+      - Niva 防失联
+      - Niva 🇭🇰香港·测试
+      - Niva 🇯🇵日本·经济 0.3x
+      - Niva 🇯🇵日本·IIJ
+      - Niva 🇯🇵日本·优化
+      - Niva 🇯🇵日本·ISP·Sony·⭐ 2x
+      - Niva 🇯🇵日本·ISP·Softbank 2x
+      - Niva 🇰🇷韩国·优化 2x
+      - Niva 🇸🇬狮城·经济 0.3x
+      - Niva 🇸🇬狮城·优化
+      - Niva 🇻🇳越南·ISP·VNPT·⭐
+      - Niva 🇮🇩印尼·ISP·Abhinawa·⭐
+      - Niva 🇬🇧英国·ISP·Telekom·⭐
+      - Niva 🇫🇷法国·ISP·Orange·⭐
+      - Niva 🇺🇸美国·经济 0.3x
+      - Niva 🇺🇸美国·测试¹ 0.1x
+      - Niva 🇺🇸美国·测试² 0.1x
+      - Niva 🇺🇸美国·ISP·AT&T·⭐
+      - Niva 🇺🇸美国·ISP·Comcast·⭐
+      - Niva 🇺🇸美国·ISP·COX·⭐
+      - Niva 🇺🇸美国·ISP·Frontier·⭐
+      - Niva 🇺🇸美国·ISP·RCN·⭐
+      - Niva 🇺🇸美国·ISP·Frontier²·⭐
+      - Niva 🇺🇸美国·ISP·Windstream·⭐
+      - Niva 🇨🇦加拿大·ISP·TELUS·⭐
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -3559,45 +3607,58 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - Niva 防失联
-      - Niva 🇯🇵日本·经济¹ 0.3x
+      - Niva 🇭🇰香港·测试
+      - Niva 🇯🇵日本·经济 0.3x
+      - Niva 🇯🇵日本·IIJ
       - Niva 🇯🇵日本·优化
       - Niva 🇯🇵日本·ISP·Sony·⭐ 2x
+      - Niva 🇯🇵日本·ISP·Softbank 2x
       - Niva 🇰🇷韩国·优化 2x
-      - Niva 🇸🇬狮城·经济¹ 0.3x
-      - Niva 🇸🇬狮城·ISP·PCCW·⭐
-      - Niva 🇻🇳越南·ISP·SPT·VNPT·⭐
+      - Niva 🇸🇬狮城·经济 0.3x
+      - Niva 🇸🇬狮城·优化
+      - Niva 🇻🇳越南·ISP·VNPT·⭐
       - Niva 🇮🇩印尼·ISP·Abhinawa·⭐
-      - Niva 🇬🇧英国·ISP·Glide·⭐
+      - Niva 🇬🇧英国·ISP·Telekom·⭐
       - Niva 🇫🇷法国·ISP·Orange·⭐
       - Niva 🇺🇸美国·经济 0.3x
+      - Niva 🇺🇸美国·测试¹ 0.1x
+      - Niva 🇺🇸美国·测试² 0.1x
       - Niva 🇺🇸美国·ISP·AT&T·⭐
       - Niva 🇺🇸美国·ISP·Comcast·⭐
       - Niva 🇺🇸美国·ISP·COX·⭐
       - Niva 🇺🇸美国·ISP·Frontier·⭐
       - Niva 🇺🇸美国·ISP·RCN·⭐
+      - Niva 🇺🇸美国·ISP·Frontier²·⭐
+      - Niva 🇺🇸美国·ISP·Windstream·⭐
       - Niva 🇨🇦加拿大·ISP·TELUS·⭐
   - name: niva选择
     type: select
     proxies:
       - niva测速
       - Niva 防失联
-      - Niva 🇯🇵日本·经济¹ 0.3x
+      - Niva 🇭🇰香港·测试
+      - Niva 🇯🇵日本·经济 0.3x
+      - Niva 🇯🇵日本·IIJ
       - Niva 🇯🇵日本·优化
       - Niva 🇯🇵日本·ISP·Sony·⭐ 2x
+      - Niva 🇯🇵日本·ISP·Softbank 2x
       - Niva 🇰🇷韩国·优化 2x
-      - Niva 🇸🇬狮城·经济¹ 0.3x
-      - Niva 🇸🇬狮城·ISP·PCCW·⭐
-      - Niva 🇻🇳越南·ISP·SPT·VNPT·⭐
+      - Niva 🇸🇬狮城·经济 0.3x
+      - Niva 🇸🇬狮城·优化
+      - Niva 🇻🇳越南·ISP·VNPT·⭐
       - Niva 🇮🇩印尼·ISP·Abhinawa·⭐
-      - Niva 🇬🇧英国·ISP·Glide·⭐
+      - Niva 🇬🇧英国·ISP·Telekom·⭐
       - Niva 🇫🇷法国·ISP·Orange·⭐
       - Niva 🇺🇸美国·经济 0.3x
+      - Niva 🇺🇸美国·测试¹ 0.1x
+      - Niva 🇺🇸美国·测试² 0.1x
       - Niva 🇺🇸美国·ISP·AT&T·⭐
       - Niva 🇺🇸美国·ISP·Comcast·⭐
       - Niva 🇺🇸美国·ISP·COX·⭐
       - Niva 🇺🇸美国·ISP·Frontier·⭐
       - Niva 🇺🇸美国·ISP·RCN·⭐
+      - Niva 🇺🇸美国·ISP·Frontier²·⭐
+      - Niva 🇺🇸美国·ISP·Windstream·⭐
       - Niva 🇨🇦加拿大·ISP·TELUS·⭐
   - name: 故障转移
     type: fallback
