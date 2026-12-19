@@ -2186,6 +2186,7 @@ proxy-groups:
       - Huahe选择
       - niva选择
       - niva测速
+      - 故障转移
   - name: 🚀 手动选择
     type: select
     proxies:
@@ -3598,6 +3599,14 @@ proxy-groups:
       - Niva 🇺🇸美国·ISP·Frontier·⭐
       - Niva 🇺🇸美国·ISP·RCN·⭐
       - Niva 🇨🇦加拿大·ISP·TELUS·⭐
+  - name: 故障转移
+    type: fallback
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    proxies:
+      - Huahe选择
+      - link
+      - niva选择
 rules:
   # Apple Push Notification service
   - DOMAIN-SUFFIX,push.apple.com,🍎 苹果服务
