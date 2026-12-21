@@ -2189,6 +2189,24 @@ proxies:
     udp: true
     sni: relay.jpg3-1216.nivagate.com
     client-fingerprint: chrome
+  - name: VV 美国7v C1
+    type: vless
+    server: farmer6iepl01.xxssplay.com
+    port: 55097
+    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
+    alterId: 0
+    cipher: auto
+    udp: true
+    flow: xtls-rprx-vision
+    encryption: none
+    tls: true
+    skip-cert-verify: false
+    servername: download-porter.hoyoverse.com
+    reality-opts:
+      public-key: T34psoAzqx0smo8GGO2SjGgm8bpl9vRYzhvJ5_exowg
+      short-id: "40"
+    client-fingerprint: chrome
+    network: tcp
   - name: Niva 🇨🇦加拿大·ISP·TELUS·⭐
     type: anytls
     server: 104.166.77.73
@@ -2510,6 +2528,7 @@ proxy-groups:
       - Niva 🇺🇸美国·ISP·RCN·⭐
       - Niva 🇺🇸美国·ISP·Frontier²·⭐
       - Niva 🇺🇸美国·ISP·Windstream·⭐
+      - VV 美国7v C1
       - Niva 🇨🇦加拿大·ISP·TELUS·⭐
   - name: ♻️ 自动选择
     type: url-test
@@ -3247,6 +3266,7 @@ proxy-groups:
       - VV 5x 美国7a AI Claude 家宽
       - VV 3x 美国8 AI Claude 家宽 双ISP
       - VV 4x 美国9 AI Claude 家宽 双ISP
+      - VV 美国7v C1
       - VV 4x 美国9a
   - name: 🇸🇬 新加坡节点
     type: select
@@ -3389,6 +3409,7 @@ proxy-groups:
       - VV 香港1 家宽
       - VV 香港2 家宽
       - VV 香港4 家宽
+      - VV 美国7v C1
       - VV 香港1
   - name: novas其他国家
     type: select
