@@ -2215,6 +2215,398 @@ proxies:
     udp: true
     sni: n3965.us-entry.nivagate.com
     client-fingerprint: chrome
+  - name: link2 🇭🇰 HKG 香港 01
+    server: aliyun-gz.linkcubecloud.com
+    port: 8100
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇭🇰 HKG 香港 02
+    server: aliyun-gz.linkcubecloud.com
+    port: 8101
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇭🇰 HKG 香港 03
+    server: aliyun-gz.linkcubecloud.com
+    port: 8103
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇭🇰 HKG 香港 04
+    server: aliyun-gz.linkcubecloud.com
+    port: 8102
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇭🇰 HKG 香港 05
+    server: aliyun-gz.linkcubecloud.com
+    port: 8104
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇭🇰 HKG 香港 06
+    server: aliyun-gz.linkcubecloud.com
+    port: 8105
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇭🇰 HKG 香港 07
+    server: aliyun-gz.linkcubecloud.com
+    port: 8107
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇭🇰 HKG 香港 08
+    server: aliyun-gz.linkcubecloud.com
+    port: 8106
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇯🇵 JPN 日本 01
+    server: aliyun-sh.linkcubecloud.com
+    port: 8200
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇯🇵 JPN 日本 02
+    server: aliyun-sh.linkcubecloud.com
+    port: 8201
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇯🇵 JPN 日本 03
+    server: aliyun-sh.linkcubecloud.com
+    port: 8203
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇯🇵 JPN 日本 04
+    server: aliyun-sh.linkcubecloud.com
+    port: 8202
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇯🇵 JPN 日本 05
+    server: aliyun-sh.linkcubecloud.com
+    port: 8204
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇯🇵 JPN 日本 06
+    server: aliyun-sh.linkcubecloud.com
+    port: 8205
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇯🇵 JPN 日本 07
+    server: aliyun-sh.linkcubecloud.com
+    port: 8207
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇯🇵 JPN 日本 08
+    server: aliyun-sh.linkcubecloud.com
+    port: 8206
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇸🇬 SGP 狮城 01
+    server: aliyun-gz.linkcubecloud.com
+    port: 8300
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇸🇬 SGP 狮城 02
+    server: aliyun-gz.linkcubecloud.com
+    port: 8306
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇸🇬 SGP 狮城 03
+    server: aliyun-gz.linkcubecloud.com
+    port: 8302
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇸🇬 SGP 狮城 04
+    server: aliyun-gz.linkcubecloud.com
+    port: 8307
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇸🇬 SGP 狮城 05
+    server: aliyun-gz.linkcubecloud.com
+    port: 8305
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇸🇬 SGP 狮城 06
+    server: aliyun-gz.linkcubecloud.com
+    port: 8304
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇸🇬 SGP 狮城 07
+    server: aliyun-gz.linkcubecloud.com
+    port: 8301
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇸🇬 SGP 狮城 08
+    server: aliyun-gz.linkcubecloud.com
+    port: 8303
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇨🇳 TWN 台湾 01
+    server: aliyun-gz.linkcubecloud.com
+    port: 8400
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇨🇳 TWN 台湾 02
+    server: aliyun-gz.linkcubecloud.com
+    port: 8401
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇺🇸 USA 美国 01
+    server: aliyun-sh.linkcubecloud.com
+    port: 8500
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇺🇸 USA 美国 02
+    server: aliyun-sh.linkcubecloud.com
+    port: 8501
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇺🇸 USA 美国 03
+    server: aliyun-sh.linkcubecloud.com
+    port: 8503
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇺🇸 USA 美国 04
+    server: aliyun-sh.linkcubecloud.com
+    port: 8502
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇺🇸 USA 美国 05
+    server: aliyun-sh.linkcubecloud.com
+    port: 8504
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇺🇸 USA 美国 06
+    server: aliyun-sh.linkcubecloud.com
+    port: 8505
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇺🇸 USA 美国 07
+    server: aliyun-sh.linkcubecloud.com
+    port: 8507
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇺🇸 USA 美国 08
+    server: aliyun-sh.linkcubecloud.com
+    port: 8506
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇬🇧 GBR 英国 01
+    server: aliyun-bj.linkcubecloud.com
+    port: 8600
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇬🇧 GBR 英国 02
+    server: aliyun-bj.linkcubecloud.com
+    port: 8601
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇩🇪 DEU 德国 01
+    server: aliyun-bj.linkcubecloud.com
+    port: 8602
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇩🇪 DEU 德国 02
+    server: aliyun-bj.linkcubecloud.com
+    port: 8603
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇳🇱 NLD 荷兰 01
+    server: aliyun-bj.linkcubecloud.com
+    port: 8604
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇳🇱 NLD 荷兰 02
+    server: aliyun-bj.linkcubecloud.com
+    port: 8605
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇦🇷 ARG 阿根廷 01
+    server: aliyun-sh.linkcubecloud.com
+    port: 8606
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇧🇷 BRA 巴西 01
+    server: aliyun-sh.linkcubecloud.com
+    port: 8607
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇰🇷 KOR 韩国 01
+    server: aliyun-sh.linkcubecloud.com
+    port: 8608
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇰🇷 KOR 韩国 02
+    server: aliyun-sh.linkcubecloud.com
+    port: 8609
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇦🇺 AUS 澳洲 01
+    server: aliyun-gz.linkcubecloud.com
+    port: 8610
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇮🇳 IND 印度 01
+    server: aliyun-gz.linkcubecloud.com
+    port: 8611
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇨🇦 CAN 加拿大 01
+    server: aliyun-sh.linkcubecloud.com
+    port: 8612
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇷🇺 RUS 俄罗斯 01
+    server: aliyun-bj.linkcubecloud.com
+    port: 8613
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: link2 🇹🇷 TUR 土耳其 01
+    server: aliyun-bj.linkcubecloud.com
+    port: 8614
+    type: trojan
+    password: A9AE0F90-F182-2392-2EE7-22F8703E9534
+    sni: cos.ap-guangzhou.myqcloud.com
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: 🚀 全局设置
     type: select
@@ -2225,6 +2617,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -2275,6 +2669,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - VV 4x 日本2 A1
       - VV 4x 日本3 A1
@@ -2743,6 +3139,121 @@ proxy-groups:
       - link 🇨🇦 CAN 加拿大 01
       - link 🇷🇺 RUS 俄罗斯 01
       - link 🇹🇷 TUR 土耳其 01
+  - name: 📊 link · 剩余 21.20 GiB
+    type: select
+    proxies:
+      - REJECT
+  - name: link2测速
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    proxies:
+      - link2 🇭🇰 HKG 香港 01
+      - link2 🇭🇰 HKG 香港 02
+      - link2 🇭🇰 HKG 香港 03
+      - link2 🇭🇰 HKG 香港 04
+      - link2 🇭🇰 HKG 香港 05
+      - link2 🇭🇰 HKG 香港 06
+      - link2 🇭🇰 HKG 香港 07
+      - link2 🇭🇰 HKG 香港 08
+      - link2 🇯🇵 JPN 日本 01
+      - link2 🇯🇵 JPN 日本 02
+      - link2 🇯🇵 JPN 日本 03
+      - link2 🇯🇵 JPN 日本 04
+      - link2 🇯🇵 JPN 日本 05
+      - link2 🇯🇵 JPN 日本 06
+      - link2 🇯🇵 JPN 日本 07
+      - link2 🇯🇵 JPN 日本 08
+      - link2 🇸🇬 SGP 狮城 01
+      - link2 🇸🇬 SGP 狮城 02
+      - link2 🇸🇬 SGP 狮城 03
+      - link2 🇸🇬 SGP 狮城 04
+      - link2 🇸🇬 SGP 狮城 05
+      - link2 🇸🇬 SGP 狮城 06
+      - link2 🇸🇬 SGP 狮城 07
+      - link2 🇸🇬 SGP 狮城 08
+      - link2 🇨🇳 TWN 台湾 01
+      - link2 🇨🇳 TWN 台湾 02
+      - link2 🇺🇸 USA 美国 01
+      - link2 🇺🇸 USA 美国 02
+      - link2 🇺🇸 USA 美国 03
+      - link2 🇺🇸 USA 美国 04
+      - link2 🇺🇸 USA 美国 05
+      - link2 🇺🇸 USA 美国 06
+      - link2 🇺🇸 USA 美国 07
+      - link2 🇺🇸 USA 美国 08
+      - link2 🇬🇧 GBR 英国 01
+      - link2 🇬🇧 GBR 英国 02
+      - link2 🇩🇪 DEU 德国 01
+      - link2 🇩🇪 DEU 德国 02
+      - link2 🇳🇱 NLD 荷兰 01
+      - link2 🇳🇱 NLD 荷兰 02
+      - link2 🇦🇷 ARG 阿根廷 01
+      - link2 🇧🇷 BRA 巴西 01
+      - link2 🇰🇷 KOR 韩国 01
+      - link2 🇰🇷 KOR 韩国 02
+      - link2 🇦🇺 AUS 澳洲 01
+      - link2 🇮🇳 IND 印度 01
+      - link2 🇨🇦 CAN 加拿大 01
+      - link2 🇷🇺 RUS 俄罗斯 01
+      - link2 🇹🇷 TUR 土耳其 01
+  - name: link2选择
+    type: select
+    proxies:
+      - link2测速
+      - link2 🇭🇰 HKG 香港 01
+      - link2 🇭🇰 HKG 香港 02
+      - link2 🇭🇰 HKG 香港 03
+      - link2 🇭🇰 HKG 香港 04
+      - link2 🇭🇰 HKG 香港 05
+      - link2 🇭🇰 HKG 香港 06
+      - link2 🇭🇰 HKG 香港 07
+      - link2 🇭🇰 HKG 香港 08
+      - link2 🇯🇵 JPN 日本 01
+      - link2 🇯🇵 JPN 日本 02
+      - link2 🇯🇵 JPN 日本 03
+      - link2 🇯🇵 JPN 日本 04
+      - link2 🇯🇵 JPN 日本 05
+      - link2 🇯🇵 JPN 日本 06
+      - link2 🇯🇵 JPN 日本 07
+      - link2 🇯🇵 JPN 日本 08
+      - link2 🇸🇬 SGP 狮城 01
+      - link2 🇸🇬 SGP 狮城 02
+      - link2 🇸🇬 SGP 狮城 03
+      - link2 🇸🇬 SGP 狮城 04
+      - link2 🇸🇬 SGP 狮城 05
+      - link2 🇸🇬 SGP 狮城 06
+      - link2 🇸🇬 SGP 狮城 07
+      - link2 🇸🇬 SGP 狮城 08
+      - link2 🇨🇳 TWN 台湾 01
+      - link2 🇨🇳 TWN 台湾 02
+      - link2 🇺🇸 USA 美国 01
+      - link2 🇺🇸 USA 美国 02
+      - link2 🇺🇸 USA 美国 03
+      - link2 🇺🇸 USA 美国 04
+      - link2 🇺🇸 USA 美国 05
+      - link2 🇺🇸 USA 美国 06
+      - link2 🇺🇸 USA 美国 07
+      - link2 🇺🇸 USA 美国 08
+      - link2 🇬🇧 GBR 英国 01
+      - link2 🇬🇧 GBR 英国 02
+      - link2 🇩🇪 DEU 德国 01
+      - link2 🇩🇪 DEU 德国 02
+      - link2 🇳🇱 NLD 荷兰 01
+      - link2 🇳🇱 NLD 荷兰 02
+      - link2 🇦🇷 ARG 阿根廷 01
+      - link2 🇧🇷 BRA 巴西 01
+      - link2 🇰🇷 KOR 韩国 01
+      - link2 🇰🇷 KOR 韩国 02
+      - link2 🇦🇺 AUS 澳洲 01
+      - link2 🇮🇳 IND 印度 01
+      - link2 🇨🇦 CAN 加拿大 01
+      - link2 🇷🇺 RUS 俄罗斯 01
+      - link2 🇹🇷 TUR 土耳其 01
+  - name: 📊 link2 · 剩余 94.69 GiB
+    type: select
+    proxies:
+      - REJECT
   - name: Huahe测速
     type: url-test
     url: https://www.gstatic.com/generate_204
@@ -2768,6 +3279,8 @@ proxy-groups:
       - Huahe选择
       - vv
       - link
+      - link2选择
+      - link2测速
       - novas其他国家
       - 🇭🇰 香港节点
       - 🇯🇵日本选择
@@ -2784,6 +3297,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -2808,6 +3323,8 @@ proxy-groups:
     type: select
     proxies:
       - link
+      - link2选择
+      - link2测速
       - 🚀 全局设置
       - 🚀 手动选择
       - ♻️ 自动选择
@@ -2838,6 +3355,8 @@ proxy-groups:
     type: select
     proxies:
       - link
+      - link2选择
+      - link2测速
       - 🚀 全局设置
       - 🚀 手动选择
       - ♻️ 自动选择
@@ -2868,6 +3387,8 @@ proxy-groups:
     type: select
     proxies:
       - link
+      - link2选择
+      - link2测速
       - 🚀 全局设置
       - 🚀 手动选择
       - ♻️ 自动选择
@@ -2905,6 +3426,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - DIRECT
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -2939,6 +3462,8 @@ proxy-groups:
       - Huahe选择
       - vv
       - link
+      - link2选择
+      - link2测速
       - novas其他国家
       - 🇭🇰 香港节点
       - 🇯🇵日本选择
@@ -2955,6 +3480,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - 🤖 ChatGPT
       - DIRECT
@@ -2985,6 +3512,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - 📢 谷歌FCM
       - 🤖 ChatGPT
@@ -3024,6 +3553,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -3052,6 +3583,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -3082,6 +3615,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -3111,6 +3646,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - DIRECT
       - Huahe测速
       - 🇭🇰 香港节点
@@ -3142,6 +3679,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -3526,6 +4065,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -3563,6 +4104,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -3590,6 +4133,8 @@ proxy-groups:
       - 📍精选测速
       - 自动选择3
       - link
+      - link2选择
+      - link2测速
       - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -3681,6 +4226,10 @@ proxy-groups:
       - Niva 🇺🇸美国·ISP·Frontier²·⭐
       - Niva 🇺🇸美国·ISP·Windstream·⭐
       - Niva 🇨🇦加拿大·ISP·TELUS·⭐
+  - name: 📊 niva · 剩余 474.02 GiB
+    type: select
+    proxies:
+      - REJECT
   - name: 故障转移
     type: fallback
     url: https://www.gstatic.com/generate_204
