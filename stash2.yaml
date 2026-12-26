@@ -4167,6 +4167,10 @@ proxy-groups:
       - 🇰🇷 韩国 01
       - 🇺🇸 直连 美国 01 0.1x
       - 🇺🇸 直连 美国 02 0.1x
+  - name: 📊 Huahe · 剩余 464.23 GiB
+    type: select
+    proxies:
+      - REJECT
   - name: niva测速
     type: url-test
     url: https://www.gstatic.com/generate_204
