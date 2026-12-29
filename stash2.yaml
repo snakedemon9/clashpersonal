@@ -2005,21 +2005,21 @@ proxies:
     sni: 3.36.103.111
     client-fingerprint: chrome
     network: tcp
-  - name: Niva 🇭🇰香港·测试
+  - name: Niva 🇹🇼台湾·测试
     type: anytls
-    server: 103.158.117.70
+    server: 78.105.183.51
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 103.158.117.70
+    sni: 78.105.183.51
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·经济 0.3x
     type: anytls
-    server: 34.104.176.243
+    server: 34.146.7.99
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 34.104.176.243
+    sni: 34.146.7.99
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·移动优化
     type: anytls
@@ -2031,99 +2031,115 @@ proxies:
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·优化
     type: anytls
-    server: 13.230.4.84
+    server: 18.183.188.166
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 13.230.4.84
+    sni: 18.183.188.166
+    client-fingerprint: chrome
+  - name: Niva 🇯🇵日本·测试
+    type: anytls
+    server: 82.108.198.152
+    port: 443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 82.108.198.152
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·ISP·Sony 2x
     type: anytls
-    server: 34.104.130.28
+    server: 34.84.57.244
     port: 443
     password: 9a4a7181694550316c2f6e540fd6bf35ca02c6e3118eae3157ca69840dcc688d
     udp: true
-    sni: 34.104.130.28
+    sni: 34.84.57.244
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·ISP·Softbank 2x
     type: anytls
-    server: 35.243.113.70
+    server: 34.104.240.104
     port: 443
-    password: c3b4eaa531b287eead204470f57400fc9c8f2cb7d3f331dbdddc4a4a2f7ed0bb
+    password: 79775aac66461249cb47e8e619aeed7c756f7a86138cf62467442a57c9b7a2e0
     udp: true
-    sni: 35.243.113.70
+    sni: 34.104.240.104
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·ISP·IIJ
     type: anytls
-    server: 34.180.107.97
+    server: 34.85.8.197
     port: 443
-    password: f642563be52735f3125c3d5e2352717daab96a041d347423dc09f042b1efd413
+    password: 4d29d0b37f029ffdd59d48a92e5a37a9eb39b1a8c07ab08da838050739fe5b28
     udp: true
-    sni: 34.180.107.97
+    sni: 34.85.8.197
     client-fingerprint: chrome
   - name: Niva 🇰🇷韩国·优化
     type: anytls
-    server: 3.34.187.78
+    server: 3.39.250.121
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 3.34.187.78
+    sni: 3.39.250.121
     client-fingerprint: chrome
   - name: Niva 🇸🇬狮城·经济 0.3x
     type: anytls
-    server: 34.21.213.107
+    server: 34.126.124.21
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 34.21.213.107
+    sni: 34.126.124.21
     client-fingerprint: chrome
   - name: Niva 🇸🇬狮城·优化
     type: anytls
-    server: 18.141.169.114
+    server: 13.212.136.5
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 18.141.169.114
+    sni: 13.212.136.5
+    client-fingerprint: chrome
+  - name: Niva 🇸🇬狮城·测试
+    type: anytls
+    server: 94.118.189.43
+    port: 443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 94.118.189.43
     client-fingerprint: chrome
   - name: Niva 🇻🇳越南·ISP·VNPT·⭐
     type: anytls
-    server: 34.146.239.0
+    server: 34.104.218.110
     port: 443
-    password: 621f95e92bb1e00163433acd8e49892ef6ea9d1797a221f7eab369948c406281
+    password: a97c244f7f937cf4fd5589869629c09381599f06d7d189b9e96a03fc863a5b1a
     udp: true
-    sni: 34.146.239.0
+    sni: 34.104.218.110
     client-fingerprint: chrome
   - name: Niva 🇮🇩印尼·ISP·Abhinawa
     type: anytls
-    server: 34.84.98.148
+    server: 35.247.170.81
     port: 443
-    password: c45c91051ec9ef7e2e961961f6dbfa5f97e02b8949b791c68343bbbffb0dfa64
+    password: d5b7ba9144471c2339c8d525dac3226d100e9306d5aa655b91822c1382d1cc86
     udp: true
-    sni: 34.84.98.148
+    sni: 35.247.170.81
     client-fingerprint: chrome
   - name: Niva 🇩🇪德国·优化 3x
     type: anytls
-    server: 189.24.115.238
+    server: 189.24.115.184
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 189.24.115.238
+    sni: 189.24.115.184
     client-fingerprint: chrome
   - name: Niva 🇬🇧英国·ISP·Telekom·⭐
     type: anytls
-    server: 189.24.114.12
+    server: 189.24.115.13
     port: 443
-    password: 4a30f78240f9e762ba0ab92737388f3ae1289ad8c406788452d25f19445b6ceb
+    password: a50337b39c7bfcff36b9b1f2ae367735b29536f9f169d0fe49584181c9d33602
     udp: true
-    sni: 189.24.114.12
+    sni: 189.24.115.13
     client-fingerprint: chrome
   - name: Niva 🇫🇷法国·ISP·Orange·⭐
     type: anytls
-    server: 189.24.115.238
+    server: 189.24.109.69
     port: 443
-    password: a13e604f575968d7788586917cd9a2d64aedf01ddcafb6606ec86d7bda278925
+    password: b384d5758944dfecd912a3401e68c175d3dc74dee003e51729a8848f767d9bf5
     udp: true
-    sni: 189.24.115.238
+    sni: 189.24.109.69
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·经济 0.3x
     type: anytls
@@ -2133,15 +2149,7 @@ proxies:
     udp: true
     sni: 144.225.35.89
     client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·测试¹ 0.1x
-    type: anytls
-    server: 144.225.7.149
-    port: 443
-    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
-    udp: true
-    sni: 144.225.7.149
-    client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·测试² 0.1x
+  - name: Niva 🇺🇸美国·测试 0.1x
     type: anytls
     server: 142.111.211.124
     port: 443
@@ -2151,67 +2159,67 @@ proxies:
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·AT&T·⭐
     type: anytls
-    server: 34.104.224.95
+    server: 104.166.77.71
     port: 443
-    password: 4e71378397f7c029b513897771244213c39fc677f72d705736fa3a6184437de9
+    password: f4527d4d51fad4ff29fed0423727b5d6410feb3c2135646910abb8eef6e1813f
     udp: true
-    sni: 34.104.224.95
+    sni: 104.166.77.71
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·Comcast·⭐
     type: anytls
-    server: 34.104.227.79
+    server: 34.84.98.148
     port: 443
-    password: 8f423af8d57338f88e0c5aec6f746bd731680834b52c2453cc436735352f4cbf
+    password: 10946b87ba713e64b13a43c999c37dd1dc5dd646a8449ac19d216ae505b6364d
     udp: true
-    sni: 34.104.227.79
+    sni: 34.84.98.148
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·COX·⭐
     type: anytls
-    server: 35.221.66.207
+    server: 156.225.88.183
     port: 443
-    password: 1cf13dc26e2a6a2c70170896c857dd4dfa83dab373dbbe58eaf48df7f50ec02b
+    password: 4bea474e7922c60513fe688138c6fa0b233b631d21bc43f77d3f9a18b312183b
     udp: true
-    sni: 35.221.66.207
+    sni: 156.225.88.183
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·Frontier·⭐
     type: anytls
-    server: 104.166.77.73
+    server: 144.225.35.89
     port: 443
-    password: 40d08e3e8f261697487acdfdb1a121876fff40916608a146fa2d485ad582fb4d
+    password: 9d60968b0b2149eeae5683ee84545e9b70ff121fdd1993b03e959e2f0bdf698c
     udp: true
-    sni: 104.166.77.73
+    sni: 144.225.35.89
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·RCN·⭐
     type: anytls
-    server: 104.166.77.70
+    server: 34.84.98.148
     port: 443
-    password: 0d0352754c4775b5766a3e19a04a656fc452683e749b171a2f7c785212ed7fe0
+    password: d2968e45aa60dd6ed40cb2b700526246b0274969b1807358f3bd616c7027b4a4
     udp: true
-    sni: 104.166.77.70
+    sni: 34.84.98.148
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·Frontier²·⭐
     type: anytls
-    server: 34.84.96.54
+    server: 34.180.107.97
     port: 443
-    password: 649a764f4fd1699426614eaed2a04b806e58a0522386750409922ab4818cd8ef
+    password: 612060caff8dcda55c8d0e4cb75bd3ff226fbadd26b17291b19427942087f178
     udp: true
-    sni: 34.84.96.54
+    sni: 34.180.107.97
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·Windstream·⭐
     type: anytls
-    server: 34.104.163.172
+    server: 34.84.127.164
     port: 443
-    password: 326d470b4486e3754d859654ce4ae0ef156c4461647b7e1b744106445a6d822b
+    password: b89176b17aacd5520f31f5bbcdf6dc5d7c96419e74060013beb95f1b72a9c576
     udp: true
-    sni: 34.104.163.172
+    sni: 34.84.127.164
     client-fingerprint: chrome
   - name: Niva 🇨🇦加拿大·ISP·TELUS·⭐
     type: anytls
-    server: 144.225.35.89
+    server: 34.146.240.94
     port: 443
-    password: fda5c1dc29c2af1003c4c2153713090d0bc064e508ab7b36c78ceea7868eff13
+    password: b89272cf3b98f143d27809b41ad957997420dfe38111b7cea2371229020dc0d2
     udp: true
-    sni: 144.225.35.89
+    sni: 34.146.240.94
     client-fingerprint: chrome
   - name: VV 美国7v C1
     type: vless
@@ -2917,24 +2925,25 @@ proxy-groups:
       - "VV 2x D菲律宾1-Ai/流媒体全解锁-跨境 AI"
       - "VV 1x D荷兰1-YouTube视频带宽足-"
       - Niva 防失联
-      - Niva 🇭🇰香港·测试
+      - Niva 🇹🇼台湾·测试
       - Niva 🇯🇵日本·经济 0.3x
       - Niva 🇯🇵日本·移动优化
       - Niva 🇯🇵日本·优化
+      - Niva 🇯🇵日本·测试
       - Niva 🇯🇵日本·ISP·Sony 2x
       - Niva 🇯🇵日本·ISP·Softbank 2x
       - Niva 🇯🇵日本·ISP·IIJ
       - Niva 🇰🇷韩国·优化
       - Niva 🇸🇬狮城·经济 0.3x
       - Niva 🇸🇬狮城·优化
+      - Niva 🇸🇬狮城·测试
       - Niva 🇻🇳越南·ISP·VNPT·⭐
       - Niva 🇮🇩印尼·ISP·Abhinawa
       - Niva 🇩🇪德国·优化 3x
       - Niva 🇬🇧英国·ISP·Telekom·⭐
       - Niva 🇫🇷法国·ISP·Orange·⭐
       - Niva 🇺🇸美国·经济 0.3x
-      - Niva 🇺🇸美国·测试¹ 0.1x
-      - Niva 🇺🇸美国·测试² 0.1x
+      - Niva 🇺🇸美国·测试 0.1x
       - Niva 🇺🇸美国·ISP·AT&T·⭐
       - Niva 🇺🇸美国·ISP·Comcast·⭐
       - Niva 🇺🇸美国·ISP·COX·⭐
@@ -4185,7 +4194,7 @@ proxy-groups:
       - 🇰🇷 韩国 01
       - 🇺🇸 直连 美国 01 0.1x
       - 🇺🇸 直连 美国 02 0.1x
-  - name: 📊 Huahe · 剩余 458.39 GiB
+  - name: 📊 Huahe · 剩余 441.96 GiB
     type: select
     proxies:
       - REJECT
@@ -4195,24 +4204,25 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - Niva 🇭🇰香港·测试
+      - Niva 🇹🇼台湾·测试
       - Niva 🇯🇵日本·经济 0.3x
       - Niva 🇯🇵日本·移动优化
       - Niva 🇯🇵日本·优化
+      - Niva 🇯🇵日本·测试
       - Niva 🇯🇵日本·ISP·Sony 2x
       - Niva 🇯🇵日本·ISP·Softbank 2x
       - Niva 🇯🇵日本·ISP·IIJ
       - Niva 🇰🇷韩国·优化
       - Niva 🇸🇬狮城·经济 0.3x
       - Niva 🇸🇬狮城·优化
+      - Niva 🇸🇬狮城·测试
       - Niva 🇻🇳越南·ISP·VNPT·⭐
       - Niva 🇮🇩印尼·ISP·Abhinawa
       - Niva 🇩🇪德国·优化 3x
       - Niva 🇬🇧英国·ISP·Telekom·⭐
       - Niva 🇫🇷法国·ISP·Orange·⭐
       - Niva 🇺🇸美国·经济 0.3x
-      - Niva 🇺🇸美国·测试¹ 0.1x
-      - Niva 🇺🇸美国·测试² 0.1x
+      - Niva 🇺🇸美国·测试 0.1x
       - Niva 🇺🇸美国·ISP·AT&T·⭐
       - Niva 🇺🇸美国·ISP·Comcast·⭐
       - Niva 🇺🇸美国·ISP·COX·⭐
@@ -4226,24 +4236,25 @@ proxy-groups:
     proxies:
       - niva测速
       - Niva 防失联
-      - Niva 🇭🇰香港·测试
+      - Niva 🇹🇼台湾·测试
       - Niva 🇯🇵日本·经济 0.3x
       - Niva 🇯🇵日本·移动优化
       - Niva 🇯🇵日本·优化
+      - Niva 🇯🇵日本·测试
       - Niva 🇯🇵日本·ISP·Sony 2x
       - Niva 🇯🇵日本·ISP·Softbank 2x
       - Niva 🇯🇵日本·ISP·IIJ
       - Niva 🇰🇷韩国·优化
       - Niva 🇸🇬狮城·经济 0.3x
       - Niva 🇸🇬狮城·优化
+      - Niva 🇸🇬狮城·测试
       - Niva 🇻🇳越南·ISP·VNPT·⭐
       - Niva 🇮🇩印尼·ISP·Abhinawa
       - Niva 🇩🇪德国·优化 3x
       - Niva 🇬🇧英国·ISP·Telekom·⭐
       - Niva 🇫🇷法国·ISP·Orange·⭐
       - Niva 🇺🇸美国·经济 0.3x
-      - Niva 🇺🇸美国·测试¹ 0.1x
-      - Niva 🇺🇸美国·测试² 0.1x
+      - Niva 🇺🇸美国·测试 0.1x
       - Niva 🇺🇸美国·ISP·AT&T·⭐
       - Niva 🇺🇸美国·ISP·Comcast·⭐
       - Niva 🇺🇸美国·ISP·COX·⭐
@@ -4252,7 +4263,7 @@ proxy-groups:
       - Niva 🇺🇸美国·ISP·Frontier²·⭐
       - Niva 🇺🇸美国·ISP·Windstream·⭐
       - Niva 🇨🇦加拿大·ISP·TELUS·⭐
-  - name: 📊 niva · 剩余 456.95 GiB
+  - name: 📊 niva · 剩余 445.93 GiB
     type: select
     proxies:
       - REJECT
