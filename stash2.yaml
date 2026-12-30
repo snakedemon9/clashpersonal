@@ -2980,6 +2980,7 @@ proxy-groups:
       - link1加拿大1
       - link1俄罗斯1
       - link1土耳其1
+      - link选择1
     type: load-balance
     interval: 180
     strategy: consistent-hashing
