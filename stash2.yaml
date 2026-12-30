@@ -1,394 +1,394 @@
 #port: 23457
 proxies:
-  - name: link 🇭🇰 HKG 香港 01
+  - name: link1香港1
     server: aliyun-gz.linkcubecloud.com
     port: 8101
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇭🇰 HKG 香港 02
+  - name: link1香港2
     server: aliyun-gz.linkcubecloud.com
     port: 8103
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇭🇰 HKG 香港 03
+  - name: link1香港3
     server: aliyun-gz.linkcubecloud.com
     port: 8102
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇭🇰 HKG 香港 04
+  - name: link1香港4
     server: aliyun-gz.linkcubecloud.com
     port: 8100
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇭🇰 HKG 香港 05
+  - name: link1香港5
     server: aliyun-gz.linkcubecloud.com
     port: 8105
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇭🇰 HKG 香港 06
+  - name: link1香港6
     server: aliyun-gz.linkcubecloud.com
     port: 8107
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇭🇰 HKG 香港 07
+  - name: link1香港7
     server: aliyun-gz.linkcubecloud.com
     port: 8106
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇭🇰 HKG 香港 08
+  - name: link1香港8
     server: aliyun-gz.linkcubecloud.com
     port: 8104
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇯🇵 JPN 日本 01
+  - name: link1日本1
     server: aliyun-sh.linkcubecloud.com
     port: 8201
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇯🇵 JPN 日本 02
+  - name: link1日本2
     server: aliyun-sh.linkcubecloud.com
     port: 8203
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇯🇵 JPN 日本 03
+  - name: link1日本3
     server: aliyun-sh.linkcubecloud.com
     port: 8202
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇯🇵 JPN 日本 04
+  - name: link1日本4
     server: aliyun-sh.linkcubecloud.com
     port: 8200
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇯🇵 JPN 日本 05
+  - name: link1日本5
     server: aliyun-sh.linkcubecloud.com
     port: 8205
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇯🇵 JPN 日本 06
+  - name: link1日本6
     server: aliyun-sh.linkcubecloud.com
     port: 8207
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇯🇵 JPN 日本 07
+  - name: link1日本7
     server: aliyun-sh.linkcubecloud.com
     port: 8206
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇯🇵 JPN 日本 08
+  - name: link1日本8
     server: aliyun-sh.linkcubecloud.com
     port: 8204
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇸🇬 SGP 狮城 01
+  - name: link1新加坡1
     server: aliyun-gz.linkcubecloud.com
     port: 8301
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇸🇬 SGP 狮城 02
+  - name: link1新加坡2
     server: aliyun-gz.linkcubecloud.com
     port: 8305
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇸🇬 SGP 狮城 03
+  - name: link1新加坡3
     server: aliyun-gz.linkcubecloud.com
     port: 8307
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇸🇬 SGP 狮城 04
+  - name: link1新加坡4
     server: aliyun-gz.linkcubecloud.com
     port: 8306
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇸🇬 SGP 狮城 05
+  - name: link1新加坡5
     server: aliyun-gz.linkcubecloud.com
     port: 8304
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇸🇬 SGP 狮城 06
+  - name: link1新加坡6
     server: aliyun-gz.linkcubecloud.com
     port: 8303
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇸🇬 SGP 狮城 07
+  - name: link1新加坡7
     server: aliyun-gz.linkcubecloud.com
     port: 8300
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇸🇬 SGP 狮城 08
+  - name: link1新加坡8
     server: aliyun-gz.linkcubecloud.com
     port: 8302
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇨🇳 TWN 台湾 01
+  - name: link1台湾1
     server: aliyun-gz.linkcubecloud.com
     port: 8400
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇨🇳 TWN 台湾 02
+  - name: link1台湾2
     server: aliyun-gz.linkcubecloud.com
     port: 8401
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇺🇸 USA 美国 01
+  - name: link1美国1
     server: aliyun-sh.linkcubecloud.com
     port: 8501
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇺🇸 USA 美国 02
+  - name: link1美国2
     server: aliyun-sh.linkcubecloud.com
     port: 8503
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇺🇸 USA 美国 03
+  - name: link1美国3
     server: aliyun-sh.linkcubecloud.com
     port: 8502
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇺🇸 USA 美国 04
+  - name: link1美国4
     server: aliyun-sh.linkcubecloud.com
     port: 8500
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇺🇸 USA 美国 05
+  - name: link1美国5
     server: aliyun-sh.linkcubecloud.com
     port: 8505
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇺🇸 USA 美国 06
+  - name: link1美国6
     server: aliyun-sh.linkcubecloud.com
     port: 8507
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇺🇸 USA 美国 07
+  - name: link1美国7
     server: aliyun-sh.linkcubecloud.com
     port: 8506
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇺🇸 USA 美国 08
+  - name: link1美国8
     server: aliyun-sh.linkcubecloud.com
     port: 8504
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇬🇧 GBR 英国 01
+  - name: link1英国1
     server: aliyun-bj.linkcubecloud.com
     port: 8600
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇬🇧 GBR 英国 02
+  - name: link1英国2
     server: aliyun-bj.linkcubecloud.com
     port: 8601
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇩🇪 DEU 德国 01
+  - name: link1德国1
     server: aliyun-bj.linkcubecloud.com
     port: 8602
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇩🇪 DEU 德国 02
+  - name: link1德国2
     server: aliyun-bj.linkcubecloud.com
     port: 8603
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇳🇱 NLD 荷兰 01
+  - name: link1荷兰1
     server: aliyun-bj.linkcubecloud.com
     port: 8604
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇳🇱 NLD 荷兰 02
+  - name: link1荷兰2
     server: aliyun-bj.linkcubecloud.com
     port: 8605
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇦🇷 ARG 阿根廷 01
+  - name: link1阿根廷1
     server: aliyun-sh.linkcubecloud.com
     port: 8606
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇧🇷 BRA 巴西 01
+  - name: link1巴西1
     server: aliyun-sh.linkcubecloud.com
     port: 8607
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇰🇷 KOR 韩国 01
+  - name: link1韩国1
     server: aliyun-sh.linkcubecloud.com
     port: 8608
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇰🇷 KOR 韩国 02
+  - name: link1韩国2
     server: aliyun-sh.linkcubecloud.com
     port: 8609
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇦🇺 AUS 澳洲 01
+  - name: link1澳洲1
     server: aliyun-gz.linkcubecloud.com
     port: 8610
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇮🇳 IND 印度 01
+  - name: link1印度1
     server: aliyun-gz.linkcubecloud.com
     port: 8611
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇨🇦 CAN 加拿大 01
+  - name: link1加拿大1
     server: aliyun-sh.linkcubecloud.com
     port: 8612
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇷🇺 RUS 俄罗斯 01
+  - name: link1俄罗斯1
     server: aliyun-bj.linkcubecloud.com
     port: 8613
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
-  - name: link 🇹🇷 TUR 土耳其 01
+  - name: link1土耳其1
     server: aliyun-bj.linkcubecloud.com
     port: 8614
     type: trojan
-    password: "CEC02D49-5C5D-4762-804B-8F45B1E9BBCD"
+    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -1176,831 +1176,6 @@ proxies:
     alterId: 0
     cipher: auto
     udp: true
-  - name: 🇭🇰 香港 01
-    type: vless
-    server: v7i7u8.huatls.top
-    port: 10000
-    uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    encryption: none
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    servername: f1hue6.ssl.huatls.top
-    network: tcp
-    flow: xtls-rprx-vision
-    alpn:
-      - h2
-    client-fingerprint: chrome
-    ech-opts:
-      enable: true
-      config: AEb+DQBCAAAgACDnSzY/2Her9GmaDb9Lhz/JrzPzuxy6FuRfvHU5uMjTTgAMAAEAAQABAAIAAQADAAt2aXNhLmNvbS5oawAA
-  - name: 🇺🇸 美国 01
-    type: vless
-    server: yli1wo.huatls.top
-    port: 10001
-    uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    encryption: none
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    servername: c0fqw3.ssl.huatls.top
-    network: tcp
-    flow: xtls-rprx-vision
-    alpn:
-      - h2
-    client-fingerprint: chrome
-    ech-opts:
-      enable: true
-      config: AEb+DQBCAAAgACDVNIBiEushtR+SKAPHooT5vncI3C2ooNNNKoor8HtQeAAMAAEAAQABAAIAAQADAAt2aXNhLmNvbS5oawAA
-  - name: 🇺🇸 美国 02
-    type: vless
-    server: bd0stx.huatls.top
-    port: 10002
-    uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    encryption: none
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    servername: elfxmu.ssl.huatls.top
-    network: tcp
-    flow: xtls-rprx-vision
-    alpn:
-      - h2
-    client-fingerprint: chrome
-    ech-opts:
-      enable: true
-      config: AEb+DQBCAAAgACCwrZg+KdS+IPbsOTC+Ay+9b7JOQLxM21aQzODamkklagAMAAEAAQABAAIAAQADAAt2aXNhLmNvbS5oawAA
-  - name: "🇯🇵 日本 01 "
-    type: vless
-    server: h8n6fy.hetls.com
-    port: 10003
-    uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    encryption: none
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    servername: aiujrn.ssl.huatls.top
-    network: tcp
-    flow: xtls-rprx-vision
-    alpn:
-      - h2
-    client-fingerprint: chrome
-    ech-opts:
-      enable: true
-      config: AEn+DQBFAAAgACDKYz6URGOLbvT2VYERkx3VOTbbtculiIRskXNmWiTeYwAMAAEAAQABAAIAAQADAA53d3cuYW1hem9uLmNvbQAA
-  - name: "🇸🇬 新加坡 01 "
-    type: vless
-    server: xg3qyk.hetls.com
-    port: 10004
-    uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    encryption: none
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    servername: bu1ti6.ssl.huatls.top
-    network: tcp
-    flow: xtls-rprx-vision
-    alpn:
-      - h2
-    client-fingerprint: chrome
-    ech-opts:
-      enable: true
-      config: AEn+DQBFAAAgACDYP9qs8/w6lX8z0kSsgD+yWRXnmwUQ8xqi+m+pQX8YeAAMAAEAAQABAAIAAQADAA53d3cuYW1hem9uLmNvbQAA
-  - name: 🇰🇷 韩国 01
-    type: vless
-    server: fd5whz.hetls.com
-    port: 10005
-    uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    encryption: none
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    servername: do4ksp.ssl.huatls.top
-    network: tcp
-    flow: xtls-rprx-vision
-    alpn:
-      - h2
-    client-fingerprint: chrome
-    ech-opts:
-      enable: true
-      config: AEn+DQBFAAAgACBxjrhOTKzpF3RL7jhzT+vUzfaJliPn9NQPWVmvp6l5EAAMAAEAAQABAAIAAQADAA53d3cuYW1hem9uLmNvbQAA
-  - name: 🇺🇸 直连 美国 01 0.1x
-    type: tuic
-    server: tq2gpy.2zi2js.huatls.top
-    port: 57003
-    password: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    sni: tq2gpy.2zi2js.huatls.top
-    disable-sni: false
-    congestion-controller: bbr
-    reduce-rtt: false
-    alpn:
-      - h3
-    ech-opts:
-      enable: true
-      config: AEn+DQBFAAAgACCBWEjO3/PuQTniRiCNJnJUPFBC5BPfWU6Si5senqdEEwAMAAEAAQABAAIAAQADAA53d3cuYW1hem9uLmNvbQAA
-  - name: 🇺🇸 直连 美国 02 0.1x
-    type: vless
-    server: us-cdn.xhttp.huatls.top
-    port: 2083
-    uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
-    encryption: none
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    servername: us.xhttp.huatls.top
-    network: xhttp
-    xhttp-opts:
-      path: /
-      host: us.xhttp.huatls.top
-      mode: stream-up
-    alpn:
-      - h2
-    client-fingerprint: chrome
-    ech-opts:
-      enable: true
-      query-server-name: cloudflare-ech.com
-  - name: VV 4x 美国1 A1
-    type: ss
-    server: df.668fx.com
-    port: 25429
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 美国2 A1
-    type: ss
-    server: df.668fx.com
-    port: 50155
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 美国3 A1
-    type: ss
-    server: df.668fx.com
-    port: 51467
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 美国4 A1 家宽
-    type: ss
-    server: df.668fx.com
-    port: 56512
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 美国5 A1 家宽
-    type: ss
-    server: df.668fx.com
-    port: 29988
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 美国6 A1 AI Claude 家宽
-    type: ss
-    server: df.668fx.com
-    port: 18338
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 美国7 A1 AI Claude 家宽 静态
-    type: ss
-    server: df.668fx.com
-    port: 57008
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 美国7a A1 AI Claude 家宽 静态
-    type: ss
-    server: df.668fx.com
-    port: 12993
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 美国8 A1 AI Claude 家宽 双ISP
-    type: ss
-    server: df.668fx.com
-    port: 8135
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 美国9 A1 AI Claude 家宽 双ISP
-    type: ss
-    server: df.668fx.com
-    port: 31539
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 加拿大1 A1 Claude 家宽
-    type: ss
-    server: df.668fx.com
-    port: 62284
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 台湾2 A1 家宽
-    type: ss
-    server: df.668fx.com
-    port: 45819
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 台湾1 A1
-    type: ss
-    server: df.668fx.com
-    port: 13599
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 日本2 A1
-    type: ss
-    server: df.668fx.com
-    port: 42721
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 日本3 A1
-    type: ss
-    server: df.668fx.com
-    port: 58490
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 日本4 A1 AI 家宽
-    type: ss
-    server: df.668fx.com
-    port: 8641
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 日本5 A1 AI 家宽
-    type: ss
-    server: df.668fx.com
-    port: 8291
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 日本6 A1 AI Claude 家宽
-    type: ss
-    server: df.668fx.com
-    port: 8890
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 日本7 A1 AI Claude 家宽
-    type: ss
-    server: df.668fx.com
-    port: 50589
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 日本8 A1 AI Claude 家宽
-    type: ss
-    server: df.668fx.com
-    port: 15687
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 日本9 A1 AI Claude 家宽
-    type: ss
-    server: df.668fx.com
-    port: 17091
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 新加坡1 A1
-    type: ss
-    server: df.668fx.com
-    port: 35058
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 新加坡2 A1
-    type: ss
-    server: df.668fx.com
-    port: 57598
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 新加坡3 A1
-    type: ss
-    server: df.668fx.com
-    port: 37923
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 韩国1 A1 家宽
-    type: ss
-    server: df.668fx.com
-    port: 25997
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 越南1 A1 家宽
-    type: ss
-    server: df.668fx.com
-    port: 24308
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 香港5
-    type: anytls
-    server: hk5-lis.vxrelay.xyz
-    port: 1656
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: hk5.vxrelay.xyz
-  - name: VV 4x 香港2 A1 家宽
-    type: ss
-    server: df.668fx.com
-    port: 27502
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 香港3 A1 家宽
-    type: ss
-    server: df.668fx.com
-    port: 49642
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 香港4 A1 家宽
-    type: ss
-    server: df.668fx.com
-    port: 6740
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 专线A1-伦敦3-解锁BBC iPl A1 家宽
-    type: ss
-    server: df.668fx.com
-    port: 29110
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 专线A1-荷兰1-4倍率 A1
-    type: ss
-    server: df.668fx.com
-    port: 23639
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 德国1 A1
-    type: ss
-    server: df.668fx.com
-    port: 5139
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 4x 专线A1-菲律宾1-4倍率 A1
-    type: ss
-    server: df.668fx.com
-    port: 55311
-    cipher: chacha20-ietf-poly1305
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-  - name: VV 2x 美国1
-    type: anytls
-    server: us1-dig.data-node.org
-    port: 2353
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: us1-dig.data-node.org
-  - name: VV 1x 美国2
-    type: anytls
-    server: us2-dig.data-node.org
-    port: 2358
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: us2.vxrelay.xyz
-  - name: VV 1x D美国3-网页-视频浏览-1倍率
-    type: anytls
-    server: us3-vul.vxrelay.xyz
-    port: 23882
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: us3.vxrelay.xyz
-  - name: VV 3x D美国4v-双ISP家宽IP-适合A
-    type: vless
-    server: us4-lisa.vxrelay.xyz
-    port: 6622
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: MKjZsbTmUgVbr4sglfD-L_9O4dkvoalPMxzZo9lYV20
-      short-id: f9e71729
-    client-fingerprint: chrome
-    network: tcp
-  - name: VV 4x 美国5 AI Claude 家宽 双ISP
-    type: anytls
-    server: us9new-ban-n6.vxrelay.xyz
-    port: 40778
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: us5.vxrelay.xyz
-  - name: VV 5x 美国6v AI Claude 家宽
-    type: vless
-    server: us9new-ban-n6.vxrelay.xyz
-    port: 28428
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: ycoUQZ5ap-uYDlVnRYw4AQaGZEnaxPmqg1wrOt86sTM
-      short-id: a518aaa4
-    client-fingerprint: chrome
-    network: tcp
-  - name: VV 5x 美国7v AI Claude 家宽
-    type: vless
-    server: us9new-ban-n4.vxrelay.xyz
-    port: 40342
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: K_kYWfutDYTQp9bqpUpcfeaPLan8b4r0me7JvIzXKQU
-      short-id: b9c8cfd6b3d154
-    client-fingerprint: chrome
-    network: tcp
-  - name: VV 5x 美国7a AI Claude 家宽
-    type: anytls
-    server: us9new-ban-n6.vxrelay.xyz
-    port: 12076
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: us7a.vxrelay.xyz
-  - name: VV 3x 美国8 AI Claude 家宽 双ISP
-    type: anytls
-    server: us8new-lis.vxrelay.xyz
-    port: 2383
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: us8.vxrelay.xyz
-  - name: VV 4x 美国9 AI Claude 家宽 双ISP
-    type: anytls
-    server: us9new-ban-n6.vxrelay.xyz
-    port: 37275
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: us9.vxrelay.xyz
-  - name: VV 4x 美国9a
-    type: vless
-    server: us9new-ban-n6.vxrelay.xyz
-    port: 2358
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: jh3OL0Xb_jqlYBKYkI7c0f3T6fsk9BOAVKR22J2EVl4
-      short-id: "2895300545e2"
-    network: tcp
-  - name: VV 1x 日本2
-    type: anytls
-    server: jp2-linode.vxrelay.xyz
-    port: 2222
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: jp2.vxrelay.xyz
-  - name: VV 1x 日本3v
-    type: vless
-    server: jp3-vul.vxrelay.xyz
-    port: 443
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: VvIYi-NEXNpRPkNt3yVwPsIthVqO6ac8kBjWb_6XGUM
-      short-id: f2745450
-    client-fingerprint: chrome
-    network: tcp
-  - name: VV 4.5x 日本4v AI Claude 家宽 双ISP
-    type: vless
-    server: jp9-gomm-n3.vxrelay.xyz
-    port: 40607
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: AhILoJxA86LB54Ogow_fXguB8vtFxBy_qp4fLUcIDm4
-      short-id: 7121954f59d050
-    client-fingerprint: safari
-    network: tcp
-  - name: VV 4.5x 日本4 AI Claude 家宽 双ISP
-    type: anytls
-    server: jp9-gomm-n3.vxrelay.xyz
-    port: 36177
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: jp4.vxrelay.xyz
-  - name: VV 4x 日本5 AI Claude 家宽
-    type: anytls
-    server: jp9-gomm-n2.vxrelay.xyz
-    port: 51109
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: jp5.vxrelay.xyz
-  - name: VV 4x 日本6 AI Claude 家宽
-    type: anytls
-    server: jp9-gomm-n3.vxrelay.xyz
-    port: 34045
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: jp6.vxrelay.xyz
-  - name: VV 4.5x 日本7 AI Claude 家宽
-    type: anytls
-    server: jp9-gomm-n3.vxrelay.xyz
-    port: 39119
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: jp7.vxrelay.xyz
-  - name: VV 4x 日本8 AI Claude 家宽
-    type: anytls
-    server: jp9-gomm-n3.vxrelay.xyz
-    port: 26620
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: jp8.vxrelay.xyz
-  - name: VV 4x 日本9a
-    type: anytls
-    server: jp9-gomm-n3.vxrelay.xyz
-    port: 2678
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: jp9.vxrelay.xyz
-  - name: VV 4x 日本9 AI Claude 家宽
-    type: anytls
-    server: jp9-gomm-n3.vxrelay.xyz
-    port: 10991
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: jp9.vxrelay.xyz
-  - name: VV 4x 新加坡1
-    type: anytls
-    server: sgp2-dig.data-node.org
-    port: 2353
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: sgp1.vxrelay.xyz
-  - name: VV 1x 新加坡2v
-    type: vless
-    server: sgp1-vul.vxrelay.xyz
-    port: 1723
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: www.lamer.com.sg
-    reality-opts:
-      public-key: Epsrvqaa059PJPjhw22XyvwvtbHceJBCHdABNJqULm4
-      short-id: cd7121d462
-    client-fingerprint: chrome
-    network: tcp
-  - name: VV 1x 新加坡3
-    type: anytls
-    server: sgp3-lin.vxrelay.xyz
-    port: 2353
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: sgp3.vxrelay.xyz
-  - name: VV 3x 香港3v 家宽
-    type: vless
-    server: hk3-lisa.vxrelay.xyz
-    port: 8664
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: gnB8nWz0Znv3sbMjBgwP11_aoTR7CmF3eVC4VciKEUc
-      short-id: ce0e0bab564e6e7d
-    client-fingerprint: chrome
-    network: tcp
-  - name: VV 3x 香港2 家宽
-    type: anytls
-    server: hk2-lisa.vxrelay.xyz
-    port: 2353
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: hk2-lisa.vxrelay.xyz
-  - name: VV 5x 香港4 家宽
-    type: anytls
-    server: hk4-lisa.vxrelay.xyz
-    port: 2353
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: hk4.vxrelay.xyz
-  - name: VV 4x 香港5v
-    type: vless
-    server: hk5-lis.vxrelay.xyz
-    port: 2074
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: HLzdBxdD3KSFTp2BBdRJ8LWm3cF5MaUUZxqWV07lOHw
-      short-id: 324b9747
-    client-fingerprint: chrome
-    network: tcp
-  - name: VV 4x 台湾1
-    type: anytls
-    server: jp9-gomm-n2.vxrelay.xyz
-    port: 34318
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: tw1.vxrelay.xyz
-  - name: VV 4x 台湾2v 家宽
-    type: vless
-    server: jp9-gomm-n2.vxrelay.xyz
-    port: 34318
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: lo_Oq_xCuKeDwua0mPHX8BwKs2qV1WOAA0tWM7Kc5AM
-      short-id: b128c808f36d04
-    client-fingerprint: chrome
-    network: tcp
-  - name: VV 1x D韩国1-家宽住宅IP三网优化-流媒
-    type: anytls
-    server: kr1-lisa.vxrelay.xyz
-    port: 25282
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: kr1-lisa.vxrelay.xyz
-  - name: VV 1x 越南1 家宽
-    type: anytls
-    server: vn1-lis.vxrelay.xyz
-    port: 2523
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: vn1.vxrelay.xyz
-  - name: VV 3x 英国1
-    type: anytls
-    server: lon1.vxrelay.xyz
-    port: 2533
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: lon3.vxrelay.xyz
-  - name: VV 2x 德国1 AI
-    type: anytls
-    server: de1-v2.vxrelay.xyz
-    port: 22222
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: de1.vxrelay.xyz
-  - name: VV 2x 德国1v AI
-    type: vless
-    server: de1-v2.vxrelay.xyz
-    port: 30568
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: 4qZD5B75ZxFHmey_OaIPiQIEwVLafRjbowO_m4efeGQ
-      short-id: f612cc003f8b
-    network: tcp
-  - name: VV 3x D菲律宾1v-Ai/流媒体全解锁-跨 AI
-    type: vless
-    server: ph1.vxrelay.xyz
-    port: 2338
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: IlUg8TFm0GtU05D3sp9brgsY4H9scqwSlAk0e1ZlEwQ
-      short-id: 4b966ff1b2f5
-    network: tcp
-  - name: VV 2x D菲律宾1-Ai/流媒体全解锁-跨境 AI
-    type: anytls
-    server: ph1.vxrelay.xyz
-    port: 2353
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: ph1.vxrelay.xyz
-  - name: VV 1x D荷兰1-YouTube视频带宽足-
-    type: anytls
-    server: ams1-dig.data-node.org
-    port: 2533
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-    udp: true
-    sni: ams1-dig.data-node.org
-  - name: VV 香港1 家宽
-    server: hk1-lisa.vxrelay.xyz
-    port: 443
-    sni: hk1-lisa.vxrelay.xyz
-    up: null
-    down: null
-    skip-cert-verify: false
-    hop-interval: 30
-    type: hysteria2
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-  - name: VV 香港2 家宽
-    server: hk2-lisa.vxrelay.xyz
-    port: 443
-    sni: hk2-lisa.vxrelay.xyz
-    up: null
-    down: null
-    skip-cert-verify: false
-    hop-interval: 30
-    type: hysteria2
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-  - name: VV 香港4 家宽
-    server: hk4-lisa.vxrelay.xyz
-    port: 443
-    sni: hk4.vxrelay.xyz
-    up: null
-    down: null
-    skip-cert-verify: false
-    hop-interval: 30
-    type: hysteria2
-    password: 89d88975-49e7-44f0-a6cb-00084230c229
-  - name: VV 香港1
-    type: vless
-    server: 210.0.244.51
-    port: 443
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: true
-    servername: www.apple.com
-    reality-opts:
-      public-key: SP6vmf1e63Bq4ioIMuXQr5ueD332dXwNjOn1TuhueyE
-      short-id: 41fe56
-    client-fingerprint: chrome
-    network: tcp
   - name: Niva 防失联
     type: trojan
     server: 3.36.103.111
@@ -2011,7 +1186,7 @@ proxies:
     sni: 3.36.103.111
     client-fingerprint: chrome
     network: tcp
-  - name: Niva 🇹🇼台湾·测试
+  - name: niva台湾1
     type: anytls
     server: 78.105.183.51
     port: 443
@@ -2019,7 +1194,7 @@ proxies:
     udp: true
     sni: 78.105.183.51
     client-fingerprint: chrome
-  - name: Niva 🇯🇵日本·经济 0.3x
+  - name: niva日本1 0.3x
     type: anytls
     server: 136.110.84.144
     port: 443
@@ -2027,7 +1202,7 @@ proxies:
     udp: true
     sni: 136.110.84.144
     client-fingerprint: chrome
-  - name: Niva 🇯🇵日本·移动优化
+  - name: niva日本2
     type: anytls
     server: 154.83.94.236
     port: 443
@@ -2035,7 +1210,7 @@ proxies:
     udp: true
     sni: 154.83.94.236
     client-fingerprint: chrome
-  - name: Niva 🇯🇵日本·优化
+  - name: niva日本3
     type: anytls
     server: 52.193.123.7
     port: 443
@@ -2043,7 +1218,7 @@ proxies:
     udp: true
     sni: 52.193.123.7
     client-fingerprint: chrome
-  - name: Niva 🇯🇵日本·测试
+  - name: niva日本4
     type: anytls
     server: 82.108.198.152
     port: 443
@@ -2051,7 +1226,7 @@ proxies:
     udp: true
     sni: 82.108.198.152
     client-fingerprint: chrome
-  - name: Niva 🇯🇵日本·ISP·Sony 2x
+  - name: niva日本5 2x
     type: anytls
     server: 34.146.36.73
     port: 443
@@ -2059,7 +1234,7 @@ proxies:
     udp: true
     sni: 34.146.36.73
     client-fingerprint: chrome
-  - name: Niva 🇯🇵日本·ISP·Softbank 2x
+  - name: niva日本6 2x
     type: anytls
     server: 34.104.227.193
     port: 443
@@ -2067,7 +1242,7 @@ proxies:
     udp: true
     sni: 34.104.227.193
     client-fingerprint: chrome
-  - name: Niva 🇯🇵日本·ISP·IIJ
+  - name: niva日本7
     type: anytls
     server: 34.84.24.218
     port: 443
@@ -2075,7 +1250,7 @@ proxies:
     udp: true
     sni: 34.84.24.218
     client-fingerprint: chrome
-  - name: Niva 🇰🇷韩国·优化
+  - name: niva韩国1
     type: anytls
     server: 3.34.94.54
     port: 443
@@ -2083,7 +1258,7 @@ proxies:
     udp: true
     sni: 3.34.94.54
     client-fingerprint: chrome
-  - name: Niva 🇸🇬狮城·经济 0.3x
+  - name: niva新加坡1 0.3x
     type: anytls
     server: 34.87.76.236
     port: 443
@@ -2091,7 +1266,7 @@ proxies:
     udp: true
     sni: 34.87.76.236
     client-fingerprint: chrome
-  - name: Niva 🇸🇬狮城·优化
+  - name: niva新加坡2
     type: anytls
     server: 47.129.127.113
     port: 443
@@ -2099,7 +1274,7 @@ proxies:
     udp: true
     sni: 47.129.127.113
     client-fingerprint: chrome
-  - name: Niva 🇸🇬狮城·测试
+  - name: niva新加坡3
     type: anytls
     server: 94.118.189.43
     port: 443
@@ -2107,7 +1282,7 @@ proxies:
     udp: true
     sni: 94.118.189.43
     client-fingerprint: chrome
-  - name: Niva 🇻🇳越南·ISP·VNPT·⭐
+  - name: niva越南1
     type: anytls
     server: 35.243.113.70
     port: 443
@@ -2115,7 +1290,7 @@ proxies:
     udp: true
     sni: 35.243.113.70
     client-fingerprint: chrome
-  - name: Niva 🇮🇩印尼·ISP·Abhinawa
+  - name: niva印尼1
     type: anytls
     server: 35.198.211.166
     port: 443
@@ -2123,7 +1298,7 @@ proxies:
     udp: true
     sni: 35.198.211.166
     client-fingerprint: chrome
-  - name: Niva 🇩🇪德国·优化 3x
+  - name: niva德国1 3x
     type: anytls
     server: 189.24.106.46
     port: 443
@@ -2131,7 +1306,7 @@ proxies:
     udp: true
     sni: 189.24.106.46
     client-fingerprint: chrome
-  - name: Niva 🇬🇧英国·ISP·Telekom·⭐
+  - name: niva英国1
     type: anytls
     server: 189.24.115.184
     port: 443
@@ -2139,7 +1314,7 @@ proxies:
     udp: true
     sni: 189.24.115.184
     client-fingerprint: chrome
-  - name: Niva 🇫🇷法国·ISP·Orange·⭐
+  - name: niva法国1
     type: anytls
     server: 189.24.115.13
     port: 443
@@ -2147,7 +1322,7 @@ proxies:
     udp: true
     sni: 189.24.115.13
     client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·经济 0.3x
+  - name: niva美国1 0.3x
     type: anytls
     server: 104.166.77.73
     port: 443
@@ -2155,7 +1330,7 @@ proxies:
     udp: true
     sni: 104.166.77.73
     client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·测试 0.1x
+  - name: niva美国2 0.1x
     type: anytls
     server: 142.111.211.124
     port: 443
@@ -2163,7 +1338,7 @@ proxies:
     udp: true
     sni: 142.111.211.124
     client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·ISP·AT&T·⭐
+  - name: niva美国3
     type: anytls
     server: 104.166.77.74
     port: 443
@@ -2171,7 +1346,7 @@ proxies:
     udp: true
     sni: 104.166.77.74
     client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·ISP·Comcast·⭐
+  - name: niva美国4
     type: anytls
     server: 34.104.163.172
     port: 443
@@ -2179,7 +1354,7 @@ proxies:
     udp: true
     sni: 34.104.163.172
     client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·ISP·COX·⭐
+  - name: niva美国5
     type: anytls
     server: 104.166.77.73
     port: 443
@@ -2187,7 +1362,7 @@ proxies:
     udp: true
     sni: 104.166.77.73
     client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·ISP·Frontier·⭐
+  - name: niva美国6
     type: anytls
     server: 104.166.77.74
     port: 443
@@ -2195,7 +1370,7 @@ proxies:
     udp: true
     sni: 104.166.77.74
     client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·ISP·RCN·⭐
+  - name: niva美国7
     type: anytls
     server: 34.180.120.216
     port: 443
@@ -2203,7 +1378,7 @@ proxies:
     udp: true
     sni: 34.180.120.216
     client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·ISP·Frontier²·⭐
+  - name: niva美国8
     type: anytls
     server: 34.84.162.13
     port: 443
@@ -2211,7 +1386,7 @@ proxies:
     udp: true
     sni: 34.84.162.13
     client-fingerprint: chrome
-  - name: Niva 🇺🇸美国·ISP·Windstream·⭐
+  - name: niva美国9
     type: anytls
     server: 34.104.224.95
     port: 443
@@ -2219,7 +1394,7 @@ proxies:
     udp: true
     sni: 34.104.224.95
     client-fingerprint: chrome
-  - name: Niva 🇨🇦加拿大·ISP·TELUS·⭐
+  - name: niva加拿大1
     type: anytls
     server: 34.180.120.216
     port: 443
@@ -2227,24 +1402,6 @@ proxies:
     udp: true
     sni: 34.180.120.216
     client-fingerprint: chrome
-  - name: VV 美国7v C1
-    type: vless
-    server: farmer6iepl01.xxssplay.com
-    port: 55097
-    uuid: 89d88975-49e7-44f0-a6cb-00084230c229
-    alterId: 0
-    cipher: auto
-    udp: true
-    flow: xtls-rprx-vision
-    encryption: none
-    tls: true
-    skip-cert-verify: false
-    servername: download-porter.hoyoverse.com
-    reality-opts:
-      public-key: T34psoAzqx0smo8GGO2SjGgm8bpl9vRYzhvJ5_exowg
-      short-id: "40"
-    client-fingerprint: chrome
-    network: tcp
   - name: link2 🇭🇰 HKG 香港 01
     server: aliyun-gz.linkcubecloud.com
     port: 8100
@@ -2641,15 +1798,15 @@ proxy-groups:
   - name: 🚀 全局设置
     type: select
     proxies:
-      - ♻️ 自动选择
-      - 🚀 手动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
+      - 🚀 手动选择
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - 🇯🇵 日本测速
@@ -2663,13 +1820,10 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva选择
-      - niva测速
       - 故障转移
+      - 其他国家节点
   - name: 🚀 手动选择
     type: select
     proxies:
@@ -2694,67 +1848,14 @@ proxy-groups:
       - 5.0X 🇨🇳 日志记录 深圳 南亚中转
       - 5.0X 🇨🇳 日志记录 深圳 东亚中转
       - 5.0X 🇨🇳 日志记录 深圳 香港中转
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
-      - VV 4x 日本2 A1
-      - VV 4x 日本3 A1
-      - VV 4x 日本4 A1 AI 家宽
-      - VV 4x 日本5 A1 AI 家宽
-      - VV 4x 日本6 A1 AI Claude 家宽
-      - VV 4x 日本7 A1 AI Claude 家宽
-      - VV 4x 日本8 A1 AI Claude 家宽
-      - VV 4x 日本9 A1 AI Claude 家宽
-      - VV 1x 日本2
-      - VV 1x 日本3v
-      - VV 4.5x 日本4v AI Claude 家宽 双ISP
-      - VV 4.5x 日本4 AI Claude 家宽 双ISP
-      - VV 4x 日本5 AI Claude 家宽
-      - VV 4x 日本6 AI Claude 家宽
-      - VV 4.5x 日本7 AI Claude 家宽
-      - VV 4x 日本8 AI Claude 家宽
-      - VV 4x 日本9a
-      - VV 4x 日本9 AI Claude 家宽
-      - VV 4x 台湾2 A1 家宽
-      - VV 4x 台湾1 A1
-      - VV 4x 台湾1
-      - VV 4x 台湾2v 家宽
-      - VV 4x 美国1 A1
-      - VV 4x 美国2 A1
-      - VV 4x 美国3 A1
-      - VV 4x 美国4 A1 家宽
-      - VV 4x 美国5 A1 家宽
-      - VV 4x 美国6 A1 AI Claude 家宽
-      - VV 4x 美国7 A1 AI Claude 家宽 静态
-      - VV 4x 美国7a A1 AI Claude 家宽 静态
-      - VV 4x 美国8 A1 AI Claude 家宽 双ISP
-      - VV 4x 美国9 A1 AI Claude 家宽 双ISP
-      - VV 2x 美国1
-      - VV 1x 美国2
-      - VV 4x 美国5 AI Claude 家宽 双ISP
-      - VV 5x 美国6v AI Claude 家宽
-      - VV 5x 美国7v AI Claude 家宽
-      - VV 5x 美国7a AI Claude 家宽
-      - VV 3x 美国8 AI Claude 家宽 双ISP
-      - VV 4x 美国9 AI Claude 家宽 双ISP
-      - VV 4x 美国9a
-      - VV 4x 香港5
-      - VV 4x 香港2 A1 家宽
-      - VV 4x 香港3 A1 家宽
-      - VV 4x 香港4 A1 家宽
-      - VV 3x 香港3v 家宽
-      - VV 3x 香港2 家宽
-      - VV 5x 香港4 家宽
-      - VV 4x 香港5v
-      - VV 香港1 家宽
-      - VV 香港2 家宽
-      - VV 香港4 家宽
-      - VV 香港1
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - 🇯🇵 日本测速
@@ -2767,415 +1868,218 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
-      - "link 🇭🇰 HKG 香港 01"
-      - "link 🇭🇰 HKG 香港 02"
-      - "link 🇭🇰 HKG 香港 03"
-      - "link 🇭🇰 HKG 香港 04"
-      - "link 🇭🇰 HKG 香港 05"
-      - "link 🇭🇰 HKG 香港 06"
-      - "link 🇭🇰 HKG 香港 07"
-      - "link 🇭🇰 HKG 香港 08"
-      - "link 🇯🇵 JPN 日本 01"
-      - "link 🇯🇵 JPN 日本 02"
-      - "link 🇯🇵 JPN 日本 03"
-      - "link 🇯🇵 JPN 日本 04"
-      - "link 🇯🇵 JPN 日本 05"
-      - "link 🇯🇵 JPN 日本 06"
-      - "link 🇯🇵 JPN 日本 07"
-      - "link 🇯🇵 JPN 日本 08"
-      - "link 🇸🇬 SGP 狮城 01"
-      - "link 🇸🇬 SGP 狮城 02"
-      - "link 🇸🇬 SGP 狮城 03"
-      - "link 🇸🇬 SGP 狮城 04"
-      - "link 🇸🇬 SGP 狮城 05"
-      - "link 🇸🇬 SGP 狮城 06"
-      - "link 🇸🇬 SGP 狮城 07"
-      - "link 🇸🇬 SGP 狮城 08"
-      - "link 🇨🇳 TWN 台湾 01"
-      - "link 🇨🇳 TWN 台湾 02"
-      - "link 🇺🇸 USA 美国 01"
-      - "link 🇺🇸 USA 美国 02"
-      - "link 🇺🇸 USA 美国 03"
-      - "link 🇺🇸 USA 美国 04"
-      - "link 🇺🇸 USA 美国 05"
-      - "link 🇺🇸 USA 美国 06"
-      - "link 🇺🇸 USA 美国 07"
-      - "link 🇺🇸 USA 美国 08"
-      - "link 🇬🇧 GBR 英国 01"
-      - "link 🇬🇧 GBR 英国 02"
-      - "link 🇩🇪 DEU 德国 01"
-      - "link 🇩🇪 DEU 德国 02"
-      - "link 🇳🇱 NLD 荷兰 01"
-      - "link 🇳🇱 NLD 荷兰 02"
-      - "link 🇦🇷 ARG 阿根廷 01"
-      - "link 🇧🇷 BRA 巴西 01"
-      - "link 🇰🇷 KOR 韩国 01"
-      - "link 🇰🇷 KOR 韩国 02"
-      - "link 🇦🇺 AUS 澳洲 01"
-      - "link 🇮🇳 IND 印度 01"
-      - "link 🇨🇦 CAN 加拿大 01"
-      - "link 🇷🇺 RUS 俄罗斯 01"
-      - "link 🇹🇷 TUR 土耳其 01"
-      - "0.8X 🇨🇦 Canada 3"
-      - "3.0X 🇦🇬 Antigua and Barbuda"
-      - "0.5X 🇨🇷 Costa Rica San Jose"
-      - "1.2X 🇲🇽 Mexico Mexico City"
-      - "0.8X 🇨🇴 Colombia Bogotá"
-      - "1.0X 🇵🇦 Panama Panama City"
-      - "3.0X 🇪🇨 Ecuador Quito"
-      - "3.0X 🇵🇪 Peru Lima"
-      - "3X 🇧🇷 Brazil Sao Paulo"
-      - "1.0X 🇦🇷 Argentina Rosario"
-      - "1.0X 🇦🇶 Antarctica"
-      - "2.0X 🇫🇮 Finland Helsinki"
-      - "0.2X 🇨🇭 Switzerland Geneva"
-      - "3.0X 🇸🇲 San Marino"
-      - "0.5X 🇸🇪 Sweden Stockholm 2"
-      - "0.2X 🇬🇧 United Kingdom London"
-      - "1.0X 🇮🇪 Ireland Dublin"
-      - "1.0X 🇩🇰 Denmark Copenhagen"
-      - "1.0X 🇩🇪 Germany"
-      - "0.8X 🇳🇱 Netherlands"
-      - "0.5X 🇮🇹 Italy 2"
-      - "2.0X 🇪🇸 Spain Madrid"
-      - "3.0X 🇬🇮 Gibraltar"
-      - "0.5X 🇱🇺 Luxembourg"
-      - "0.6X 🇵🇹 Portugal Lisbon"
-      - "0.6X 🇬🇷 Greece Athens"
-      - "0.8X 🇦🇹 Austria Vienna"
-      - "0.6X 🇷🇴 Romania Kiajina"
-      - "3.0X 🇫🇴 Faroe Islands"
-      - "0.6X 🇭🇷 Croatia Zagreb"
-      - "0.6X 🇲🇰 North Macedonia Skopje"
-      - "0.6X 🇸🇮 Slovenia Ljubljana"
-      - "0.6X 🇷🇸 Serbia Belgrade"
-      - "0.6X 🇨🇿 Czechia Prague"
-      - "0.6X 🇭🇺 Hungary Budapest"
-      - "0.5X 🇱🇹 Lithuania Vilnius"
-      - "0.5X 🇮🇱 Israel Roche Ain"
-      - "0.7X 🇹🇷 Turkey"
-      - "1.0X 🇲🇩 Moldova Chisinau"
-      - "0.2X 🇪🇪 Estonia Tallinn"
-      - "0.2X 🇰🇬 Kyrgyzstan Bishkek"
-      - "3.0X 🇺🇿 Uzbekistan Tashkent"
-      - "0.2X 🇷🇺 Russia Moscow"
-      - "3.0X 🇿🇼 Zimbabwe"
-      - "0.5X 🇺🇦 Ukraine Odessa"
-      - "5.0X 🇬🇶 Equatorial Guinea"
-      - "1.0X 🇸🇦 Saudi Arabia Jeddah"
-      - "0.7X 🇶🇦 Qatar Doha"
-      - "3.0X 🇲🇱 Mali"
-      - "1.0X 🇧🇭 Bahrain Manama"
-      - "1.0X 🇿🇦 South Africa Johannesburg"
-      - "1.0X 🇳🇬 Nigeria 2"
-      - "3.0X 🇹🇳 Tunisia"
-      - "1.0X 🇪🇬 Egypt Cairo"
-      - "1.0X 🇵🇭 Philippines Manila"
-      - "0.5X 🇦🇲 Armenia Vanadzor"
-      - "0.5X Vietnam VNPT ISP"
-      - "1.5X 🇹🇭 Thailand Bangkok"
-      - "1.0X Cambodia Phnom Penh"
-      - "0.7X 🇲🇲 Myanmar"
-      - "0.8X 🇧🇩 Bangladesh Dhaka"
-      - "0.7X 🇱🇦 Laos Vientiane"
-      - "1.5X 🇲🇾 Malaysia"
-      - "0.5X 🇮🇩 Indonesia Jakarta"
-      - "2.0X 🇮🇳 India"
-      - "3.0X 🇹🇱 Timor-Leste"
-      - "3.0X 🇸🇧 Solomon Islands"
-      - "0.5X 🇸🇬 Singapore 1"
-      - "0.5X 🇸🇬 Singapore 2"
-      - "1.0X 🇸🇬 Singapore 3"
-      - "2.0X 🇦🇺 Australia Sydney3"
-      - "2.0X 🇲🇴 Macao 1"
-      - "2.0X 🇲🇴 Macao 2"
-      - "3.0X 🇹🇼 Taiwan 1"
-      - "1.0X 🇹🇼 Taiwan"
-      - "0.5X 🇹🇼 Hinet Taiwan 2"
-      - "5.0X 🇺🇳 Random ISP (Rotate every 12 hours)"
-      - "🇭🇰 香港 01"
-      - "🇺🇸 美国 01"
-      - "🇺🇸 美国 02"
-      - "🇯🇵 日本 01 "
-      - "🇸🇬 新加坡 01 "
-      - "🇰🇷 韩国 01"
-      - "🇺🇸 直连 美国 01 0.1x"
-      - "🇺🇸 直连 美国 02 0.1x"
-      - "VV 4x 加拿大1 A1 Claude 家宽"
-      - "VV 4x 新加坡1 A1"
-      - "VV 4x 新加坡2 A1"
-      - "VV 4x 新加坡3 A1"
-      - "VV 4x 韩国1 A1 家宽"
-      - "VV 4x 越南1 A1 家宽"
-      - "VV 4x 专线A1-伦敦3-解锁BBC iPl A1 家宽"
-      - "VV 4x 专线A1-荷兰1-4倍率 A1"
-      - "VV 4x 德国1 A1"
-      - "VV 4x 专线A1-菲律宾1-4倍率 A1"
-      - "VV 1x D美国3-网页-视频浏览-1倍率"
-      - "VV 3x D美国4v-双ISP家宽IP-适合A"
-      - "VV 4x 新加坡1"
-      - "VV 1x 新加坡2v"
-      - "VV 1x 新加坡3"
-      - "VV 1x D韩国1-家宽住宅IP三网优化-流媒"
-      - "VV 1x 越南1 家宽"
-      - "VV 3x 英国1"
-      - "VV 2x 德国1 AI"
-      - "VV 2x 德国1v AI"
-      - "VV 3x D菲律宾1v-Ai/流媒体全解锁-跨 AI"
-      - "VV 2x D菲律宾1-Ai/流媒体全解锁-跨境 AI"
-      - "VV 1x D荷兰1-YouTube视频带宽足-"
+      - link1香港1
+      - link1香港2
+      - link1香港3
+      - link1香港4
+      - link1香港5
+      - link1香港6
+      - link1香港7
+      - link1香港8
+      - link1日本1
+      - link1日本2
+      - link1日本3
+      - link1日本4
+      - link1日本5
+      - link1日本6
+      - link1日本7
+      - link1日本8
+      - link1新加坡1
+      - link1新加坡2
+      - link1新加坡3
+      - link1新加坡4
+      - link1新加坡5
+      - link1新加坡6
+      - link1新加坡7
+      - link1新加坡8
+      - link1台湾1
+      - link1台湾2
+      - link1美国1
+      - link1美国2
+      - link1美国3
+      - link1美国4
+      - link1美国5
+      - link1美国6
+      - link1美国7
+      - link1美国8
+      - link1英国1
+      - link1英国2
+      - link1德国1
+      - link1德国2
+      - link1荷兰1
+      - link1荷兰2
+      - link1阿根廷1
+      - link1巴西1
+      - link1韩国1
+      - link1韩国2
+      - link1澳洲1
+      - link1印度1
+      - link1加拿大1
+      - link1俄罗斯1
+      - link1土耳其1
+      - 0.8X 🇨🇦 Canada 3
+      - 3.0X 🇦🇬 Antigua and Barbuda
+      - 0.5X 🇨🇷 Costa Rica San Jose
+      - 1.2X 🇲🇽 Mexico Mexico City
+      - 0.8X 🇨🇴 Colombia Bogotá
+      - 1.0X 🇵🇦 Panama Panama City
+      - 3.0X 🇪🇨 Ecuador Quito
+      - 3.0X 🇵🇪 Peru Lima
+      - 3X 🇧🇷 Brazil Sao Paulo
+      - 1.0X 🇦🇷 Argentina Rosario
+      - 1.0X 🇦🇶 Antarctica
+      - 2.0X 🇫🇮 Finland Helsinki
+      - 0.2X 🇨🇭 Switzerland Geneva
+      - 3.0X 🇸🇲 San Marino
+      - 0.5X 🇸🇪 Sweden Stockholm 2
+      - 0.2X 🇬🇧 United Kingdom London
+      - 1.0X 🇮🇪 Ireland Dublin
+      - 1.0X 🇩🇰 Denmark Copenhagen
+      - 1.0X 🇩🇪 Germany
+      - 0.8X 🇳🇱 Netherlands
+      - 0.5X 🇮🇹 Italy 2
+      - 2.0X 🇪🇸 Spain Madrid
+      - 3.0X 🇬🇮 Gibraltar
+      - 0.5X 🇱🇺 Luxembourg
+      - 0.6X 🇵🇹 Portugal Lisbon
+      - 0.6X 🇬🇷 Greece Athens
+      - 0.8X 🇦🇹 Austria Vienna
+      - 0.6X 🇷🇴 Romania Kiajina
+      - 3.0X 🇫🇴 Faroe Islands
+      - 0.6X 🇭🇷 Croatia Zagreb
+      - 0.6X 🇲🇰 North Macedonia Skopje
+      - 0.6X 🇸🇮 Slovenia Ljubljana
+      - 0.6X 🇷🇸 Serbia Belgrade
+      - 0.6X 🇨🇿 Czechia Prague
+      - 0.6X 🇭🇺 Hungary Budapest
+      - 0.5X 🇱🇹 Lithuania Vilnius
+      - 0.5X 🇮🇱 Israel Roche Ain
+      - 0.7X 🇹🇷 Turkey
+      - 1.0X 🇲🇩 Moldova Chisinau
+      - 0.2X 🇪🇪 Estonia Tallinn
+      - 0.2X 🇰🇬 Kyrgyzstan Bishkek
+      - 3.0X 🇺🇿 Uzbekistan Tashkent
+      - 0.2X 🇷🇺 Russia Moscow
+      - 3.0X 🇿🇼 Zimbabwe
+      - 0.5X 🇺🇦 Ukraine Odessa
+      - 5.0X 🇬🇶 Equatorial Guinea
+      - 1.0X 🇸🇦 Saudi Arabia Jeddah
+      - 0.7X 🇶🇦 Qatar Doha
+      - 3.0X 🇲🇱 Mali
+      - 1.0X 🇧🇭 Bahrain Manama
+      - 1.0X 🇿🇦 South Africa Johannesburg
+      - 1.0X 🇳🇬 Nigeria 2
+      - 3.0X 🇹🇳 Tunisia
+      - 1.0X 🇪🇬 Egypt Cairo
+      - 1.0X 🇵🇭 Philippines Manila
+      - 0.5X 🇦🇲 Armenia Vanadzor
+      - 0.5X Vietnam VNPT ISP
+      - 1.5X 🇹🇭 Thailand Bangkok
+      - 1.0X Cambodia Phnom Penh
+      - 0.7X 🇲🇲 Myanmar
+      - 0.8X 🇧🇩 Bangladesh Dhaka
+      - 0.7X 🇱🇦 Laos Vientiane
+      - 1.5X 🇲🇾 Malaysia
+      - 0.5X 🇮🇩 Indonesia Jakarta
+      - 2.0X 🇮🇳 India
+      - 3.0X 🇹🇱 Timor-Leste
+      - 3.0X 🇸🇧 Solomon Islands
+      - 0.5X 🇸🇬 Singapore 1
+      - 0.5X 🇸🇬 Singapore 2
+      - 1.0X 🇸🇬 Singapore 3
+      - 2.0X 🇦🇺 Australia Sydney3
+      - 2.0X 🇲🇴 Macao 1
+      - 2.0X 🇲🇴 Macao 2
+      - 3.0X 🇹🇼 Taiwan 1
+      - 1.0X 🇹🇼 Taiwan
+      - 0.5X 🇹🇼 Hinet Taiwan 2
+      - 5.0X 🇺🇳 Random ISP (Rotate every 12 hours)
       - Niva 防失联
-      - Niva 🇹🇼台湾·测试
-      - Niva 🇯🇵日本·经济 0.3x
-      - Niva 🇯🇵日本·移动优化
-      - Niva 🇯🇵日本·优化
-      - Niva 🇯🇵日本·测试
-      - Niva 🇯🇵日本·ISP·Sony 2x
-      - Niva 🇯🇵日本·ISP·Softbank 2x
-      - Niva 🇯🇵日本·ISP·IIJ
-      - Niva 🇰🇷韩国·优化
-      - Niva 🇸🇬狮城·经济 0.3x
-      - Niva 🇸🇬狮城·优化
-      - Niva 🇸🇬狮城·测试
-      - Niva 🇻🇳越南·ISP·VNPT·⭐
-      - Niva 🇮🇩印尼·ISP·Abhinawa
-      - Niva 🇩🇪德国·优化 3x
-      - Niva 🇬🇧英国·ISP·Telekom·⭐
-      - Niva 🇫🇷法国·ISP·Orange·⭐
-      - Niva 🇺🇸美国·经济 0.3x
-      - Niva 🇺🇸美国·测试 0.1x
-      - Niva 🇺🇸美国·ISP·AT&T·⭐
-      - Niva 🇺🇸美国·ISP·Comcast·⭐
-      - Niva 🇺🇸美国·ISP·COX·⭐
-      - Niva 🇺🇸美国·ISP·Frontier·⭐
-      - Niva 🇺🇸美国·ISP·RCN·⭐
-      - Niva 🇺🇸美国·ISP·Frontier²·⭐
-      - Niva 🇺🇸美国·ISP·Windstream·⭐
-      - Niva 🇨🇦加拿大·ISP·TELUS·⭐
-      - VV 美国7v C1
-  - name: ♻️ 自动选择
-    type: url-test
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    proxies:
-      - 🇭🇰 香港 01
-      - 🇺🇸 美国 01
-      - 🇺🇸 美国 02
-      - 🇰🇷 韩国 01
-      - VV 1x 日本2
-      - VV 1x 日本3v
-      - VV 1x 新加坡2v
-      - VV 1x 新加坡3
-      - VV 1x 越南1 家宽
-      - VV 香港1 家宽
-      - VV 香港2 家宽
-      - VV 香港4 家宽
-      - VV 香港1
-  - name: 自动选择2⚡️
-    proxies:
-      - VV 4x 台湾2 A1 家宽
-      - VV 4x 台湾1 A1
-      - VV 4x 台湾1
-      - VV 4x 台湾2v 家宽
-      - VV 4x 日本2 A1
-      - VV 4x 日本3 A1
-      - VV 4x 日本4 A1 AI 家宽
-      - VV 4x 日本5 A1 AI 家宽
-      - VV 4x 日本6 A1 AI Claude 家宽
-      - VV 4x 日本7 A1 AI Claude 家宽
-      - VV 4x 日本8 A1 AI Claude 家宽
-      - VV 4x 日本9 A1 AI Claude 家宽
-      - VV 1x 日本2
-      - VV 1x 日本3v
-      - VV 4.5x 日本4v AI Claude 家宽 双ISP
-      - VV 4.5x 日本4 AI Claude 家宽 双ISP
-      - VV 4x 日本5 AI Claude 家宽
-      - VV 4x 日本6 AI Claude 家宽
-      - VV 4.5x 日本7 AI Claude 家宽
-      - VV 4x 日本8 AI Claude 家宽
-      - VV 4x 日本9a
-      - VV 4x 日本9 AI Claude 家宽
-      - VV 4x 新加坡1 A1
-      - VV 4x 新加坡2 A1
-      - VV 4x 新加坡3 A1
-      - VV 4x 新加坡1
-      - VV 1x 新加坡2v
-      - VV 1x 新加坡3
-      - VV 4x 韩国1 A1 家宽
-      - VV 4x 香港5
-      - VV 4x 香港2 A1 家宽
-      - VV 4x 香港3 A1 家宽
-      - VV 4x 香港4 A1 家宽
-      - VV 3x 香港3v 家宽
-      - VV 3x 香港2 家宽
-      - VV 5x 香港4 家宽
-      - VV 4x 香港5v
-      - VV 香港1 家宽
-      - VV 香港2 家宽
-      - VV 香港4 家宽
-      - VV 香港1
-    type: url-test
-    interval: 300
-  - name: 📍精选测速
-    proxies:
-      - VV 4x 美国1 A1
-      - VV 4x 美国2 A1
-      - VV 4x 美国3 A1
-      - VV 4x 美国4 A1 家宽
-      - VV 4x 美国5 A1 家宽
-      - VV 4x 美国6 A1 AI Claude 家宽
-      - VV 4x 美国7 A1 AI Claude 家宽 静态
-      - VV 4x 美国7a A1 AI Claude 家宽 静态
-      - VV 4x 美国8 A1 AI Claude 家宽 双ISP
-      - VV 4x 美国9 A1 AI Claude 家宽 双ISP
-      - VV 2x 美国1
-      - VV 1x 美国2
-      - VV 4x 美国5 AI Claude 家宽 双ISP
-      - VV 5x 美国6v AI Claude 家宽
-      - VV 5x 美国7v AI Claude 家宽
-      - VV 5x 美国7a AI Claude 家宽
-      - VV 3x 美国8 AI Claude 家宽 双ISP
-      - VV 4x 美国9 AI Claude 家宽 双ISP
-      - VV 4x 美国9a
-      - VV 4x 加拿大1 A1 Claude 家宽
-      - VV 4x 日本2 A1
-      - VV 4x 日本3 A1
-      - VV 4x 日本4 A1 AI 家宽
-      - VV 4x 日本5 A1 AI 家宽
-      - VV 4x 日本6 A1 AI Claude 家宽
-      - VV 4x 日本7 A1 AI Claude 家宽
-      - VV 4x 日本8 A1 AI Claude 家宽
-      - VV 4x 日本9 A1 AI Claude 家宽
-      - VV 1x 日本2
-      - VV 1x 日本3v
-      - VV 4.5x 日本4v AI Claude 家宽 双ISP
-      - VV 4.5x 日本4 AI Claude 家宽 双ISP
-      - VV 4x 日本5 AI Claude 家宽
-      - VV 4x 日本6 AI Claude 家宽
-      - VV 4.5x 日本7 AI Claude 家宽
-      - VV 4x 日本8 AI Claude 家宽
-      - VV 4x 日本9a
-      - VV 4x 日本9 AI Claude 家宽
-    type: url-test
-    interval: 180
-  - name: 自动选择3
+      - niva台湾1
+      - niva日本1 0.3x
+      - niva日本2
+      - niva日本3
+      - niva日本4
+      - niva日本5 2x
+      - niva日本6 2x
+      - niva日本7
+      - niva韩国1
+      - niva新加坡1 0.3x
+      - niva新加坡2
+      - niva新加坡3
+      - niva越南1
+      - niva印尼1
+      - niva德国1 3x
+      - niva英国1
+      - niva法国1
+      - niva美国1 0.3x
+      - niva美国2 0.1x
+      - niva美国3
+      - niva美国4
+      - niva美国5
+      - niva美国6
+      - niva美国7
+      - niva美国8
+      - niva美国9
+      - niva加拿大1
+      - 其他国家节点
+  - name: link测速
     type: url-test
     proxies:
-      - link 🇭🇰 HKG 香港 01
-      - link 🇭🇰 HKG 香港 02
-      - link 🇭🇰 HKG 香港 03
-      - link 🇭🇰 HKG 香港 04
-      - link 🇭🇰 HKG 香港 05
-      - link 🇭🇰 HKG 香港 06
-      - link 🇭🇰 HKG 香港 07
-      - link 🇭🇰 HKG 香港 08
-      - link 🇯🇵 JPN 日本 01
-      - link 🇯🇵 JPN 日本 02
-      - link 🇯🇵 JPN 日本 03
-      - link 🇯🇵 JPN 日本 04
-      - link 🇯🇵 JPN 日本 05
-      - link 🇯🇵 JPN 日本 06
-      - link 🇯🇵 JPN 日本 07
-      - link 🇯🇵 JPN 日本 08
-      - link 🇸🇬 SGP 狮城 01
-      - link 🇸🇬 SGP 狮城 02
-      - link 🇸🇬 SGP 狮城 03
-      - link 🇸🇬 SGP 狮城 04
-      - link 🇸🇬 SGP 狮城 05
-      - link 🇸🇬 SGP 狮城 06
-      - link 🇸🇬 SGP 狮城 07
-      - link 🇸🇬 SGP 狮城 08
-      - link 🇨🇳 TWN 台湾 01
-      - link 🇨🇳 TWN 台湾 02
-      - link 🇺🇸 USA 美国 01
-      - link 🇺🇸 USA 美国 02
-      - link 🇺🇸 USA 美国 03
-      - link 🇺🇸 USA 美国 04
-      - link 🇺🇸 USA 美国 05
-      - link 🇺🇸 USA 美国 06
-      - link 🇺🇸 USA 美国 07
-      - link 🇺🇸 USA 美国 08
-      - link 🇬🇧 GBR 英国 01
-      - link 🇬🇧 GBR 英国 02
-      - link 🇩🇪 DEU 德国 01
-      - link 🇩🇪 DEU 德国 02
-      - link 🇳🇱 NLD 荷兰 01
-      - link 🇳🇱 NLD 荷兰 02
-      - link 🇦🇷 ARG 阿根廷 01
-      - link 🇧🇷 BRA 巴西 01
-      - link 🇰🇷 KOR 韩国 01
-      - link 🇰🇷 KOR 韩国 02
-      - link 🇦🇺 AUS 澳洲 01
-      - link 🇮🇳 IND 印度 01
-      - link 🇨🇦 CAN 加拿大 01
-      - link 🇷🇺 RUS 俄罗斯 01
-      - link 🇹🇷 TUR 土耳其 01
+      - link1日本5
+      - link1香港1
+      - link1香港2
+      - link1香港3
+      - link1香港4
+      - link1香港5
+      - link1香港6
+      - link1香港7
+      - link1香港8
+      - link1日本1
+      - link1日本2
+      - link1日本3
+      - link1日本4
+      - link1日本6
+      - link1日本7
+      - link1日本8
+      - link1新加坡1
+      - link1新加坡2
+      - link1新加坡3
+      - link1新加坡4
+      - link1新加坡5
+      - link1新加坡6
+      - link1新加坡7
+      - link1新加坡8
+      - link1台湾1
+      - link1台湾2
+      - link1美国1
+      - link1美国2
+      - link1美国3
+      - link1美国4
+      - link1美国5
+      - link1美国6
+      - link1美国7
+      - link1美国8
+      - link1英国1
+      - link1英国2
+      - link1德国1
+      - link1德国2
+      - link1荷兰1
+      - link1荷兰2
+      - link1阿根廷1
+      - link1巴西1
+      - link1韩国1
+      - link1韩国2
+      - link1澳洲1
+      - link1印度1
+      - link1加拿大1
+      - link1俄罗斯1
+      - link1土耳其1
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
-  - name: link
-    type: select
-    proxies:
-      - link 🇯🇵 JPN 日本 05
-      - 自动选择3
-      - link 🇭🇰 HKG 香港 01
-      - link 🇭🇰 HKG 香港 02
-      - link 🇭🇰 HKG 香港 03
-      - link 🇭🇰 HKG 香港 04
-      - link 🇭🇰 HKG 香港 05
-      - link 🇭🇰 HKG 香港 06
-      - link 🇭🇰 HKG 香港 07
-      - link 🇭🇰 HKG 香港 08
-      - link 🇯🇵 JPN 日本 01
-      - link 🇯🇵 JPN 日本 02
-      - link 🇯🇵 JPN 日本 03
-      - link 🇯🇵 JPN 日本 04
-      - link 🇯🇵 JPN 日本 06
-      - link 🇯🇵 JPN 日本 07
-      - link 🇯🇵 JPN 日本 08
-      - link 🇸🇬 SGP 狮城 01
-      - link 🇸🇬 SGP 狮城 02
-      - link 🇸🇬 SGP 狮城 03
-      - link 🇸🇬 SGP 狮城 04
-      - link 🇸🇬 SGP 狮城 05
-      - link 🇸🇬 SGP 狮城 06
-      - link 🇸🇬 SGP 狮城 07
-      - link 🇸🇬 SGP 狮城 08
-      - link 🇨🇳 TWN 台湾 01
-      - link 🇨🇳 TWN 台湾 02
-      - link 🇺🇸 USA 美国 01
-      - link 🇺🇸 USA 美国 02
-      - link 🇺🇸 USA 美国 03
-      - link 🇺🇸 USA 美国 04
-      - link 🇺🇸 USA 美国 05
-      - link 🇺🇸 USA 美国 06
-      - link 🇺🇸 USA 美国 07
-      - link 🇺🇸 USA 美国 08
-      - link 🇬🇧 GBR 英国 01
-      - link 🇬🇧 GBR 英国 02
-      - link 🇩🇪 DEU 德国 01
-      - link 🇩🇪 DEU 德国 02
-      - link 🇳🇱 NLD 荷兰 01
-      - link 🇳🇱 NLD 荷兰 02
-      - link 🇦🇷 ARG 阿根廷 01
-      - link 🇧🇷 BRA 巴西 01
-      - link 🇰🇷 KOR 韩国 01
-      - link 🇰🇷 KOR 韩国 02
-      - link 🇦🇺 AUS 澳洲 01
-      - link 🇮🇳 IND 印度 01
-      - link 🇨🇦 CAN 加拿大 01
-      - link 🇷🇺 RUS 俄罗斯 01
-      - link 🇹🇷 TUR 土耳其 01
-  - name: 📊 link · 剩余 21.20 GiB
-    type: select
-    proxies:
-      - REJECT
   - name: link2测速
     type: url-test
     url: https://www.gstatic.com/generate_204
@@ -3230,6 +2134,144 @@ proxy-groups:
       - link2 🇨🇦 CAN 加拿大 01
       - link2 🇷🇺 RUS 俄罗斯 01
       - link2 🇹🇷 TUR 土耳其 01
+  - name: niva测速
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    proxies:
+      - niva台湾1
+      - niva日本1 0.3x
+      - niva日本2
+      - niva日本3
+      - niva日本4
+      - niva日本5 2x
+      - niva日本6 2x
+      - niva日本7
+      - niva韩国1
+      - niva新加坡1 0.3x
+      - niva新加坡2
+      - niva新加坡3
+      - niva越南1
+      - niva印尼1
+      - niva德国1 3x
+      - niva英国1
+      - niva法国1
+      - niva美国1 0.3x
+      - niva美国2 0.1x
+      - niva美国3
+      - niva美国4
+      - niva美国5
+      - niva美国6
+      - niva美国7
+      - niva美国8
+      - niva美国9
+      - niva加拿大1
+  - name: link选择
+    type: select
+    proxies:
+      - link1日本5
+      - link测速
+      - link1香港1
+      - link1香港2
+      - link1香港3
+      - link1香港4
+      - link1香港5
+      - link1香港6
+      - link1香港7
+      - link1香港8
+      - link1日本1
+      - link1日本2
+      - link1日本3
+      - link1日本4
+      - link1日本6
+      - link1日本7
+      - link1日本8
+      - link1新加坡1
+      - link1新加坡2
+      - link1新加坡3
+      - link1新加坡4
+      - link1新加坡5
+      - link1新加坡6
+      - link1新加坡7
+      - link1新加坡8
+      - link1台湾1
+      - link1台湾2
+      - link1美国1
+      - link1美国2
+      - link1美国3
+      - link1美国4
+      - link1美国5
+      - link1美国6
+      - link1美国7
+      - link1美国8
+      - link1英国1
+      - link1英国2
+      - link1德国1
+      - link1德国2
+      - link1荷兰1
+      - link1荷兰2
+      - link1阿根廷1
+      - link1巴西1
+      - link1韩国1
+      - link1韩国2
+      - link1澳洲1
+      - link1印度1
+      - link1加拿大1
+      - link1俄罗斯1
+      - link1土耳其1
+  - name: link选择1
+    type: select
+    proxies:
+      - link1日本5
+      - link1香港1
+      - link1香港2
+      - link1香港3
+      - link1香港4
+      - link1香港5
+      - link1香港6
+      - link1香港7
+      - link1香港8
+      - link1日本1
+      - link1日本2
+      - link1日本3
+      - link1日本4
+      - link1日本6
+      - link1日本7
+      - link1日本8
+      - link1新加坡1
+      - link1新加坡2
+      - link1新加坡3
+      - link1新加坡4
+      - link1新加坡5
+      - link1新加坡6
+      - link1新加坡7
+      - link1新加坡8
+      - link1台湾1
+      - link1台湾2
+      - link1美国1
+      - link1美国2
+      - link1美国3
+      - link1美国4
+      - link1美国5
+      - link1美国6
+      - link1美国7
+      - link1美国8
+      - link1英国1
+      - link1英国2
+      - link1德国1
+      - link1德国2
+      - link1荷兰1
+      - link1荷兰2
+      - link1阿根廷1
+      - link1巴西1
+      - link1韩国1
+      - link1韩国2
+      - link1澳洲1
+      - link1印度1
+      - link1加拿大1
+      - link1俄罗斯1
+      - link1土耳其1
   - name: link2选择
     type: select
     proxies:
@@ -3283,22 +2325,98 @@ proxy-groups:
       - link2 🇨🇦 CAN 加拿大 01
       - link2 🇷🇺 RUS 俄罗斯 01
       - link2 🇹🇷 TUR 土耳其 01
+  - name: link2选择1
+    type: select
+    proxies:
+      - link2 🇭🇰 HKG 香港 01
+      - link2 🇭🇰 HKG 香港 02
+      - link2 🇭🇰 HKG 香港 03
+      - link2 🇭🇰 HKG 香港 04
+      - link2 🇭🇰 HKG 香港 05
+      - link2 🇭🇰 HKG 香港 06
+      - link2 🇭🇰 HKG 香港 07
+      - link2 🇭🇰 HKG 香港 08
+      - link2 🇯🇵 JPN 日本 01
+      - link2 🇯🇵 JPN 日本 02
+      - link2 🇯🇵 JPN 日本 03
+      - link2 🇯🇵 JPN 日本 04
+      - link2 🇯🇵 JPN 日本 05
+      - link2 🇯🇵 JPN 日本 06
+      - link2 🇯🇵 JPN 日本 07
+      - link2 🇯🇵 JPN 日本 08
+      - link2 🇸🇬 SGP 狮城 01
+      - link2 🇸🇬 SGP 狮城 02
+      - link2 🇸🇬 SGP 狮城 03
+      - link2 🇸🇬 SGP 狮城 04
+      - link2 🇸🇬 SGP 狮城 05
+      - link2 🇸🇬 SGP 狮城 06
+      - link2 🇸🇬 SGP 狮城 07
+      - link2 🇸🇬 SGP 狮城 08
+      - link2 🇨🇳 TWN 台湾 01
+      - link2 🇨🇳 TWN 台湾 02
+      - link2 🇺🇸 USA 美国 01
+      - link2 🇺🇸 USA 美国 02
+      - link2 🇺🇸 USA 美国 03
+      - link2 🇺🇸 USA 美国 04
+      - link2 🇺🇸 USA 美国 05
+      - link2 🇺🇸 USA 美国 06
+      - link2 🇺🇸 USA 美国 07
+      - link2 🇺🇸 USA 美国 08
+      - link2 🇬🇧 GBR 英国 01
+      - link2 🇬🇧 GBR 英国 02
+      - link2 🇩🇪 DEU 德国 01
+      - link2 🇩🇪 DEU 德国 02
+      - link2 🇳🇱 NLD 荷兰 01
+      - link2 🇳🇱 NLD 荷兰 02
+      - link2 🇦🇷 ARG 阿根廷 01
+      - link2 🇧🇷 BRA 巴西 01
+      - link2 🇰🇷 KOR 韩国 01
+      - link2 🇰🇷 KOR 韩国 02
+      - link2 🇦🇺 AUS 澳洲 01
+      - link2 🇮🇳 IND 印度 01
+      - link2 🇨🇦 CAN 加拿大 01
+      - link2 🇷🇺 RUS 俄罗斯 01
+      - link2 🇹🇷 TUR 土耳其 01
+  - name: niva选择
+    type: select
+    proxies:
+      - niva测速
+      - Niva 防失联
+      - niva台湾1
+      - niva日本1 0.3x
+      - niva日本2
+      - niva日本3
+      - niva日本4
+      - niva日本5 2x
+      - niva日本6 2x
+      - niva日本7
+      - niva韩国1
+      - niva新加坡1 0.3x
+      - niva新加坡2
+      - niva新加坡3
+      - niva越南1
+      - niva印尼1
+      - niva德国1 3x
+      - niva英国1
+      - niva法国1
+      - niva美国1 0.3x
+      - niva美国2 0.1x
+      - niva美国3
+      - niva美国4
+      - niva美国5
+      - niva美国6
+      - niva美国7
+      - niva美国8
+      - niva美国9
+      - niva加拿大1
+  - name: 📊 link · 剩余 21.20 GiB
+    type: select
+    proxies:
+      - REJECT
   - name: 📊 link2 · 剩余 94.69 GiB
     type: select
     proxies:
       - REJECT
-  - name: Huahe测速
-    type: url-test
-    url: https://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    proxies:
-      - 🇭🇰 香港 01
-      - 🇺🇸 美国 01
-      - 🇺🇸 美国 02
-      - "🇯🇵 日本 01 "
-      - "🇸🇬 新加坡 01 "
-      - 🇰🇷 韩国 01
   - name: 社交媒体
     type: select
     default-selected: 🚀 全局设置
@@ -3306,33 +2424,32 @@ proxy-groups:
       - DIRECT
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 自动选择3
-      - Huahe选择
-      - vv
-      - link
-      - link2选择
+      - link测速
       - link2测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - novas其他国家
       - 🇭🇰 香港节点
       - 🇯🇵日本选择
       - 🇺🇲 美国节点
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: 📲 Telegram
     type: select
     proxies:
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - DIRECT
@@ -3346,25 +2463,22 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: 📢 谷歌FCM
     type: select
     proxies:
-      - link
-      - link2选择
+      - link测速
       - link2测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - DIRECT
@@ -3378,25 +2492,22 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: 🤖 ChatGPT
     type: select
     proxies:
-      - link
-      - link2选择
+      - link测速
       - link2测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - DIRECT
@@ -3410,25 +2521,22 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: Muse
     type: select
     proxies:
-      - link
-      - link2选择
+      - link测速
       - link2测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - DIRECT
@@ -3442,25 +2550,22 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: 📹 Youtube
     type: select
     proxies:
-      - Huahe测速
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - DIRECT
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
@@ -3474,12 +2579,9 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: 🎵 海外音乐
     type: select
     default-selected: 🚀 全局设置
@@ -3489,33 +2591,31 @@ proxy-groups:
       - 🚀 全局设置
       - 📹 Youtube
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 自动选择3
-      - Huahe选择
-      - vv
-      - link
-      - link2选择
+      - link测速
       - link2测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - novas其他国家
       - 🇭🇰 香港节点
       - 🇯🇵日本选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: 🎥 Netflix
     type: select
     proxies:
-      - Huahe选择
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🤖 ChatGPT
       - DIRECT
       - 🐟 其他网站
@@ -3531,23 +2631,21 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: 🐼disney
     proxies:
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 📢 谷歌FCM
       - 🤖 ChatGPT
       - 📹 Youtube
@@ -3567,28 +2665,24 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
     type: select
   - name: 🐟 其他网站
     type: select
     proxies:
-      - Huahe选择
       - DIRECT
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - 🇯🇵 日本测速
@@ -3601,24 +2695,22 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: 🌏 国内媒体
     type: select
     proxies:
       - DIRECT
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - 🇯🇵 日本测速
@@ -3631,26 +2723,23 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: Ⓜ️ 微软云盘
     type: select
     proxies:
       - DIRECT
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - 🇯🇵 日本测速
@@ -3663,26 +2752,23 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: 🎮 国际游戏
     type: select
     proxies:
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - DIRECT
-      - Huahe测速
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - 🇯🇵 日本测速
@@ -3695,26 +2781,23 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: 🎯 国内网络
     type: select
     proxies:
       - DIRECT
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - 🇯🇵 日本测速
@@ -3727,155 +2810,176 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: 🇭🇰 香港节点
     type: url-test
     proxies:
-      - VV 4x 香港5
-      - VV 4x 香港2 A1 家宽
-      - VV 4x 香港3 A1 家宽
-      - VV 4x 香港4 A1 家宽
-      - VV 3x 香港3v 家宽
-      - VV 3x 香港2 家宽
-      - VV 5x 香港4 家宽
-      - VV 4x 香港5v
-      - VV 香港1 家宽
-      - VV 香港2 家宽
-      - VV 香港4 家宽
-      - VV 香港1
+      - link1香港1
+      - link1香港2
+      - link1香港3
+      - link1香港4
+      - link1香港5
+      - link1香港6
+      - link1香港7
+      - link1香港8
   - name: 🇭🇰香港选择
     proxies:
-      - VV 4x 香港5
-      - VV 4x 香港2 A1 家宽
-      - VV 4x 香港3 A1 家宽
-      - VV 4x 香港4 A1 家宽
-      - VV 3x 香港3v 家宽
-      - VV 3x 香港2 家宽
-      - VV 5x 香港4 家宽
-      - VV 4x 香港5v
-      - VV 香港1 家宽
-      - VV 香港2 家宽
-      - VV 香港4 家宽
-      - VV 香港1
+      - link1香港1
+      - link1香港2
+      - link1香港3
+      - link1香港4
+      - link1香港5
+      - link1香港6
+      - link1香港7
+      - link1香港8
     type: select
   - name: 🇯🇵 日本测速
     type: url-test
     proxies:
-      - VV 4x 日本2 A1
-      - VV 4x 日本3 A1
-      - VV 4x 日本4 A1 AI 家宽
-      - VV 4x 日本5 A1 AI 家宽
-      - VV 4x 日本6 A1 AI Claude 家宽
-      - VV 4x 日本7 A1 AI Claude 家宽
-      - VV 4x 日本8 A1 AI Claude 家宽
-      - VV 4x 日本9 A1 AI Claude 家宽
-      - VV 1x 日本2
-      - VV 1x 日本3v
-      - VV 4.5x 日本4v AI Claude 家宽 双ISP
-      - VV 4.5x 日本4 AI Claude 家宽 双ISP
-      - VV 4x 日本5 AI Claude 家宽
-      - VV 4x 日本6 AI Claude 家宽
-      - VV 4.5x 日本7 AI Claude 家宽
-      - VV 4x 日本8 AI Claude 家宽
-      - VV 4x 日本9a
-      - VV 4x 日本9 AI Claude 家宽
+      - link1日本1
+      - link1日本2
+      - link1日本3
+      - link1日本4
+      - link1日本5
+      - link1日本6
+      - link1日本7
+      - link1日本8
+      - niva日本1 0.3x
+      - niva日本2
+      - niva日本3
+      - niva日本4
+      - niva日本5 2x
+      - niva日本6 2x
+      - niva日本7
     interval: 300
   - name: 🇯🇵日本选择
     proxies:
-      - VV 4x 日本2 A1
-      - VV 4x 日本3 A1
-      - VV 4x 日本4 A1 AI 家宽
-      - VV 4x 日本5 A1 AI 家宽
-      - VV 4x 日本6 A1 AI Claude 家宽
-      - VV 4x 日本7 A1 AI Claude 家宽
-      - VV 4x 日本8 A1 AI Claude 家宽
-      - VV 4x 日本9 A1 AI Claude 家宽
-      - VV 1x 日本2
-      - VV 1x 日本3v
-      - VV 4.5x 日本4v AI Claude 家宽 双ISP
-      - VV 4.5x 日本4 AI Claude 家宽 双ISP
-      - VV 4x 日本5 AI Claude 家宽
-      - VV 4x 日本6 AI Claude 家宽
-      - VV 4.5x 日本7 AI Claude 家宽
-      - VV 4x 日本8 AI Claude 家宽
-      - VV 4x 日本9a
-      - VV 4x 日本9 AI Claude 家宽
+      - link1日本1
+      - link1日本2
+      - link1日本3
+      - link1日本4
+      - link1日本5
+      - link1日本6
+      - link1日本7
+      - link1日本8
+      - niva日本1 0.3x
+      - niva日本2
+      - niva日本3
+      - niva日本4
+      - niva日本5 2x
+      - niva日本6 2x
+      - niva日本7
     type: select
   - name: 🇰🇷韩国测速
     proxies:
-      - VV 4x 韩国1 A1 家宽
-      - 🇰🇷 韩国 01
+      - link1韩国1
+      - link1韩国2
+      - niva韩国1
     type: url-test
     interval: 300
   - name: 🇰🇷韩国节点
     proxies:
-      - VV 4x 韩国1 A1 家宽
-      - 🇰🇷 韩国 01
+      - link1韩国1
+      - link1韩国2
+      - niva韩国1
     type: select
   - name: 🇺🇲 美国节点
     type: select
     proxies:
-      - VV 4x 美国1 A1
-      - VV 4x 美国2 A1
-      - VV 4x 美国3 A1
-      - VV 4x 美国4 A1 家宽
-      - VV 4x 美国5 A1 家宽
-      - VV 4x 美国6 A1 AI Claude 家宽
-      - VV 4x 美国7 A1 AI Claude 家宽 静态
-      - VV 4x 美国7a A1 AI Claude 家宽 静态
-      - VV 4x 美国8 A1 AI Claude 家宽 双ISP
-      - VV 4x 美国9 A1 AI Claude 家宽 双ISP
-      - VV 2x 美国1
-      - VV 1x 美国2
-      - VV 4x 美国5 AI Claude 家宽 双ISP
-      - VV 5x 美国6v AI Claude 家宽
-      - VV 5x 美国7v AI Claude 家宽
-      - VV 5x 美国7a AI Claude 家宽
-      - VV 3x 美国8 AI Claude 家宽 双ISP
-      - VV 4x 美国9 AI Claude 家宽 双ISP
-      - VV 美国7v C1
-      - VV 4x 美国9a
+      - link1美国1
+      - link1美国2
+      - link1美国3
+      - link1美国4
+      - link1美国5
+      - link1美国6
+      - link1美国7
+      - link1美国8
+      - niva美国1 0.3x
+      - niva美国2 0.1x
+      - niva美国3
+      - niva美国4
+      - niva美国5
+      - niva美国6
+      - niva美国7
+      - niva美国8
+      - niva美国9
   - name: 🇸🇬 新加坡节点
     type: select
     proxies:
-      - VV 4x 新加坡1 A1
-      - VV 4x 新加坡2 A1
-      - VV 4x 新加坡3 A1
-      - VV 4x 新加坡1
-      - VV 1x 新加坡2v
-      - VV 1x 新加坡3
+      - link1新加坡1
+      - link1新加坡2
+      - link1新加坡3
+      - link1新加坡4
+      - link1新加坡5
+      - link1新加坡6
+      - link1新加坡7
+      - link1新加坡8
+      - niva新加坡1 0.3x
+      - niva新加坡2
+      - niva新加坡3
   - name: 🇰🇵台湾节点
     type: select
     proxies:
-      - VV 4x 台湾2 A1 家宽
-      - VV 4x 台湾1 A1
-      - VV 4x 台湾1
-      - VV 4x 台湾2v 家宽
+      - link1台湾1
+      - link1台湾2
+      - niva台湾1
   - name: 🇨🇿泰国节点
     proxies:
       - 1.5X 🇹🇭 Thailand Bangkok
     type: select
   - name: 🔀负载均衡
     proxies:
-      - 🇭🇰 香港 01
-      - 🇺🇸 美国 01
-      - 🇺🇸 美国 02
-      - 🇰🇷 韩国 01
-      - VV 1x 美国2
-      - VV 1x 日本2
-      - VV 1x 日本3v
-      - VV 1x 新加坡2v
-      - VV 1x 新加坡3
-      - VV 1x 越南1 家宽
-      - VV 香港1 家宽
-      - VV 香港2 家宽
-      - VV 香港4 家宽
-      - VV 香港1
+      - link1香港1
+      - link1香港2
+      - link1香港3
+      - link1香港4
+      - link1香港5
+      - link1香港6
+      - link1香港7
+      - link1香港8
+      - link1日本1
+      - link1日本2
+      - link1日本3
+      - link1日本4
+      - link1日本5
+      - link1日本6
+      - link1日本7
+      - link1日本8
+      - link1新加坡1
+      - link1新加坡2
+      - link1新加坡3
+      - link1新加坡4
+      - link1新加坡5
+      - link1新加坡6
+      - link1新加坡7
+      - link1新加坡8
+      - link1台湾1
+      - link1台湾2
+      - link1美国1
+      - link1美国2
+      - link1美国3
+      - link1美国4
+      - link1美国5
+      - link1美国6
+      - link1美国7
+      - link1美国8
+      - link1英国1
+      - link1英国2
+      - link1德国1
+      - link1德国2
+      - link1荷兰1
+      - link1荷兰2
+      - link1阿根廷1
+      - link1巴西1
+      - link1韩国1
+      - link1韩国2
+      - link1澳洲1
+      - link1印度1
+      - link1加拿大1
+      - link1俄罗斯1
+      - link1土耳其1
     type: load-balance
     interval: 180
     strategy: consistent-hashing
@@ -3903,86 +3007,6 @@ proxy-groups:
       - 5.0X 🇨🇳 日志记录 深圳 东亚中转
       - 5.0X 🇨🇳 日志记录 深圳 香港中转
     type: select
-  - name: vv
-    type: select
-    proxies:
-      - VV 4x 美国1 A1
-      - VV 4x 美国2 A1
-      - VV 4x 美国3 A1
-      - VV 4x 美国4 A1 家宽
-      - VV 4x 美国5 A1 家宽
-      - VV 4x 美国6 A1 AI Claude 家宽
-      - VV 4x 美国7 A1 AI Claude 家宽 静态
-      - VV 4x 美国7a A1 AI Claude 家宽 静态
-      - VV 4x 美国8 A1 AI Claude 家宽 双ISP
-      - VV 4x 美国9 A1 AI Claude 家宽 双ISP
-      - VV 4x 加拿大1 A1 Claude 家宽
-      - VV 4x 台湾2 A1 家宽
-      - VV 4x 台湾1 A1
-      - VV 4x 日本2 A1
-      - VV 4x 日本3 A1
-      - VV 4x 日本4 A1 AI 家宽
-      - VV 4x 日本5 A1 AI 家宽
-      - VV 4x 日本6 A1 AI Claude 家宽
-      - VV 4x 日本7 A1 AI Claude 家宽
-      - VV 4x 日本8 A1 AI Claude 家宽
-      - VV 4x 日本9 A1 AI Claude 家宽
-      - VV 4x 新加坡1 A1
-      - VV 4x 新加坡2 A1
-      - VV 4x 新加坡3 A1
-      - VV 4x 韩国1 A1 家宽
-      - VV 4x 越南1 A1 家宽
-      - VV 4x 香港5
-      - VV 4x 香港2 A1 家宽
-      - VV 4x 香港3 A1 家宽
-      - VV 4x 香港4 A1 家宽
-      - VV 4x 专线A1-伦敦3-解锁BBC iPl A1 家宽
-      - VV 4x 专线A1-荷兰1-4倍率 A1
-      - VV 4x 德国1 A1
-      - VV 4x 专线A1-菲律宾1-4倍率 A1
-      - VV 2x 美国1
-      - VV 1x 美国2
-      - VV 1x D美国3-网页-视频浏览-1倍率
-      - VV 3x D美国4v-双ISP家宽IP-适合A
-      - VV 4x 美国5 AI Claude 家宽 双ISP
-      - VV 5x 美国6v AI Claude 家宽
-      - VV 5x 美国7v AI Claude 家宽
-      - VV 5x 美国7a AI Claude 家宽
-      - VV 3x 美国8 AI Claude 家宽 双ISP
-      - VV 4x 美国9 AI Claude 家宽 双ISP
-      - VV 4x 美国9a
-      - VV 1x 日本2
-      - VV 1x 日本3v
-      - VV 4.5x 日本4v AI Claude 家宽 双ISP
-      - VV 4.5x 日本4 AI Claude 家宽 双ISP
-      - VV 4x 日本5 AI Claude 家宽
-      - VV 4x 日本6 AI Claude 家宽
-      - VV 4.5x 日本7 AI Claude 家宽
-      - VV 4x 日本8 AI Claude 家宽
-      - VV 4x 日本9a
-      - VV 4x 日本9 AI Claude 家宽
-      - VV 4x 新加坡1
-      - VV 1x 新加坡2v
-      - VV 1x 新加坡3
-      - VV 3x 香港3v 家宽
-      - VV 3x 香港2 家宽
-      - VV 5x 香港4 家宽
-      - VV 4x 香港5v
-      - VV 4x 台湾1
-      - VV 4x 台湾2v 家宽
-      - VV 1x D韩国1-家宽住宅IP三网优化-流媒
-      - VV 1x 越南1 家宽
-      - VV 3x 英国1
-      - VV 2x 德国1 AI
-      - VV 2x 德国1v AI
-      - VV 3x D菲律宾1v-Ai/流媒体全解锁-跨 AI
-      - VV 2x D菲律宾1-Ai/流媒体全解锁-跨境 AI
-      - VV 1x D荷兰1-YouTube视频带宽足-
-      - VV 香港1 家宽
-      - VV 香港2 家宽
-      - VV 香港4 家宽
-      - VV 美国7v C1
-      - VV 香港1
   - name: novas其他国家
     type: select
     proxies:
@@ -4093,14 +3117,14 @@ proxy-groups:
       - DIRECT
       - 🚀 全局设置
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - 🇯🇵 日本测速
@@ -4113,12 +3137,9 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: iCloud
     type: select
     proxies:
@@ -4126,20 +3147,27 @@ proxy-groups:
       - 🍎 苹果服务
       - 🚀 手动选择
       - 🚀 全局设置
-      - link
+      - link测速
+      - link2测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
   - name: 🍃 应用净化
     type: select
     proxies:
       - REJECT
       - DIRECT
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - 🇯🇵 日本测速
@@ -4152,23 +3180,20 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
-      - niva测速
-      - niva选择
+      - 其他国家节点
   - name: battle.net
     proxies:
       - 🚀 手动选择
-      - ♻️ 自动选择
-      - 自动选择2⚡️
-      - 📍精选测速
-      - 自动选择3
-      - link
-      - link2选择
+      - link测速
       - link2测速
-      - Huahe测速
+      - niva测速
+      - link选择
+      - link选择1
+      - link2选择
+      - link2选择1
+      - niva选择
       - 🇭🇰 香港节点
       - 🇭🇰香港选择
       - 🇯🇵 日本测速
@@ -4181,94 +3206,11 @@ proxy-groups:
       - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
-      - vv
       - novas其他国家
       - novas
-      - Huahe选择
       - DIRECT
-      - niva测速
-      - niva选择
+      - 其他国家节点
     type: select
-  - name: Huahe选择
-    type: select
-    proxies:
-      - 🇭🇰 香港 01
-      - 🇺🇸 美国 01
-      - 🇺🇸 美国 02
-      - "🇯🇵 日本 01 "
-      - "🇸🇬 新加坡 01 "
-      - 🇰🇷 韩国 01
-      - 🇺🇸 直连 美国 01 0.1x
-      - 🇺🇸 直连 美国 02 0.1x
-  - name: 📊 Huahe · 剩余 430.89 GiB
-    type: select
-    proxies:
-      - REJECT
-  - name: niva测速
-    type: url-test
-    url: https://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    proxies:
-      - Niva 🇹🇼台湾·测试
-      - Niva 🇯🇵日本·经济 0.3x
-      - Niva 🇯🇵日本·移动优化
-      - Niva 🇯🇵日本·优化
-      - Niva 🇯🇵日本·测试
-      - Niva 🇯🇵日本·ISP·Sony 2x
-      - Niva 🇯🇵日本·ISP·Softbank 2x
-      - Niva 🇯🇵日本·ISP·IIJ
-      - Niva 🇰🇷韩国·优化
-      - Niva 🇸🇬狮城·经济 0.3x
-      - Niva 🇸🇬狮城·优化
-      - Niva 🇸🇬狮城·测试
-      - Niva 🇻🇳越南·ISP·VNPT·⭐
-      - Niva 🇮🇩印尼·ISP·Abhinawa
-      - Niva 🇩🇪德国·优化 3x
-      - Niva 🇬🇧英国·ISP·Telekom·⭐
-      - Niva 🇫🇷法国·ISP·Orange·⭐
-      - Niva 🇺🇸美国·经济 0.3x
-      - Niva 🇺🇸美国·测试 0.1x
-      - Niva 🇺🇸美国·ISP·AT&T·⭐
-      - Niva 🇺🇸美国·ISP·Comcast·⭐
-      - Niva 🇺🇸美国·ISP·COX·⭐
-      - Niva 🇺🇸美国·ISP·Frontier·⭐
-      - Niva 🇺🇸美国·ISP·RCN·⭐
-      - Niva 🇺🇸美国·ISP·Frontier²·⭐
-      - Niva 🇺🇸美国·ISP·Windstream·⭐
-      - Niva 🇨🇦加拿大·ISP·TELUS·⭐
-  - name: niva选择
-    type: select
-    proxies:
-      - niva测速
-      - Niva 防失联
-      - Niva 🇹🇼台湾·测试
-      - Niva 🇯🇵日本·经济 0.3x
-      - Niva 🇯🇵日本·移动优化
-      - Niva 🇯🇵日本·优化
-      - Niva 🇯🇵日本·测试
-      - Niva 🇯🇵日本·ISP·Sony 2x
-      - Niva 🇯🇵日本·ISP·Softbank 2x
-      - Niva 🇯🇵日本·ISP·IIJ
-      - Niva 🇰🇷韩国·优化
-      - Niva 🇸🇬狮城·经济 0.3x
-      - Niva 🇸🇬狮城·优化
-      - Niva 🇸🇬狮城·测试
-      - Niva 🇻🇳越南·ISP·VNPT·⭐
-      - Niva 🇮🇩印尼·ISP·Abhinawa
-      - Niva 🇩🇪德国·优化 3x
-      - Niva 🇬🇧英国·ISP·Telekom·⭐
-      - Niva 🇫🇷法国·ISP·Orange·⭐
-      - Niva 🇺🇸美国·经济 0.3x
-      - Niva 🇺🇸美国·测试 0.1x
-      - Niva 🇺🇸美国·ISP·AT&T·⭐
-      - Niva 🇺🇸美国·ISP·Comcast·⭐
-      - Niva 🇺🇸美国·ISP·COX·⭐
-      - Niva 🇺🇸美国·ISP·Frontier·⭐
-      - Niva 🇺🇸美国·ISP·RCN·⭐
-      - Niva 🇺🇸美国·ISP·Frontier²·⭐
-      - Niva 🇺🇸美国·ISP·Windstream·⭐
-      - Niva 🇨🇦加拿大·ISP·TELUS·⭐
   - name: 📊 niva · 剩余 436.97 GiB
     type: select
     proxies:
@@ -4278,9 +3220,30 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 120
     proxies:
-      - Huahe选择
-      - link
+      - link选择
       - niva选择
+  - name: 其他国家节点
+    type: select
+    proxies:
+      - link1英国1
+      - link1英国2
+      - niva英国1
+      - link1德国1
+      - link1德国2
+      - niva德国1 3x
+      - link1荷兰1
+      - link1荷兰2
+      - link1阿根廷1
+      - link1巴西1
+      - link1澳洲1
+      - link1印度1
+      - link1加拿大1
+      - niva加拿大1
+      - link1俄罗斯1
+      - link1土耳其1
+      - niva越南1
+      - niva印尼1
+      - niva法国1
 rules:
   # Apple Push Notification service
   - DOMAIN-SUFFIX,push.apple.com,🍎 苹果服务
