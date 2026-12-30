@@ -1232,52 +1232,58 @@ proxies:
       config: AEb+DQBCAAAgACCwrZg+KdS+IPbsOTC+Ay+9b7JOQLxM21aQzODamkklagAMAAEAAQABAAIAAQADAAt2aXNhLmNvbS5oawAA
   - name: "🇯🇵 日本 01 "
     type: vless
-    server: fht5ac.huatls.top
-    port: 31003
+    server: h8n6fy.hetls.com
+    port: 10003
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
     udp: true
     tls: true
     skip-cert-verify: false
-    servername: deb.debian.org
+    servername: aiujrn.ssl.huatls.top
     network: tcp
     flow: xtls-rprx-vision
+    alpn:
+      - h2
     client-fingerprint: chrome
-    reality-opts:
-      public-key: NktrVbNJ0mPzhhJCr9U5ogzukQ9S1Pw1N1IRFX05eTU
-      short-id: 3890633dbe322fe3
+    ech-opts:
+      enable: true
+      config: AEn+DQBFAAAgACDKYz6URGOLbvT2VYERkx3VOTbbtculiIRskXNmWiTeYwAMAAEAAQABAAIAAQADAA53d3cuYW1hem9uLmNvbQAA
   - name: "🇸🇬 新加坡 01 "
     type: vless
-    server: xjt1g9.huatls.top
-    port: 31004
+    server: xg3qyk.hetls.com
+    port: 10004
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
     udp: true
     tls: true
     skip-cert-verify: false
-    servername: deb.debian.org
+    servername: bu1ti6.ssl.huatls.top
     network: tcp
     flow: xtls-rprx-vision
+    alpn:
+      - h2
     client-fingerprint: chrome
-    reality-opts:
-      public-key: mdkVq40nRSVQUqwd0YYtFcdIUZvwvb72yk9u95ZEyjY
-      short-id: aa079ab318ee814d
+    ech-opts:
+      enable: true
+      config: AEn+DQBFAAAgACDYP9qs8/w6lX8z0kSsgD+yWRXnmwUQ8xqi+m+pQX8YeAAMAAEAAQABAAIAAQADAA53d3cuYW1hem9uLmNvbQAA
   - name: 🇰🇷 韩国 01
     type: vless
-    server: ktsap5.huatls.top
-    port: 32012
+    server: fd5whz.hetls.com
+    port: 10005
     uuid: 0ca453b3-1ee6-4db0-a092-ee87ed7074cd
     encryption: none
     udp: true
     tls: true
     skip-cert-verify: false
-    servername: deb.debian.org
+    servername: do4ksp.ssl.huatls.top
     network: tcp
     flow: xtls-rprx-vision
+    alpn:
+      - h2
     client-fingerprint: chrome
-    reality-opts:
-      public-key: 8RYHy5mKOfDYQ57qvW_JfzVUPYIYpeNo551dwI5j3Q0
-      short-id: ab8531d480d98d47
+    ech-opts:
+      enable: true
+      config: AEn+DQBFAAAgACBxjrhOTKzpF3RL7jhzT+vUzfaJliPn9NQPWVmvp6l5EAAMAAEAAQABAAIAAQADAA53d3cuYW1hem9uLmNvbQAA
   - name: 🇺🇸 直连 美国 01 0.1x
     type: tuic
     server: tq2gpy.2zi2js.huatls.top
@@ -2015,11 +2021,11 @@ proxies:
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·经济 0.3x
     type: anytls
-    server: 34.146.7.99
+    server: 136.110.84.144
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 34.146.7.99
+    sni: 136.110.84.144
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·移动优化
     type: anytls
@@ -2031,11 +2037,11 @@ proxies:
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·优化
     type: anytls
-    server: 18.183.188.166
+    server: 52.193.123.7
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 18.183.188.166
+    sni: 52.193.123.7
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·测试
     type: anytls
@@ -2047,51 +2053,51 @@ proxies:
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·ISP·Sony 2x
     type: anytls
-    server: 34.84.57.244
+    server: 34.146.36.73
     port: 443
-    password: 9a4a7181694550316c2f6e540fd6bf35ca02c6e3118eae3157ca69840dcc688d
+    password: 4656f73c76504361f668e342853d886f3f7dfe0e72315d43f683f87edfcb8400
     udp: true
-    sni: 34.84.57.244
+    sni: 34.146.36.73
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·ISP·Softbank 2x
     type: anytls
-    server: 34.104.240.104
+    server: 34.104.227.193
     port: 443
-    password: 79775aac66461249cb47e8e619aeed7c756f7a86138cf62467442a57c9b7a2e0
+    password: 0aedb39eb86120851602a8c9c16b1bd21aadf745f76e53b504284453c1389754
     udp: true
-    sni: 34.104.240.104
+    sni: 34.104.227.193
     client-fingerprint: chrome
   - name: Niva 🇯🇵日本·ISP·IIJ
     type: anytls
-    server: 34.85.8.197
+    server: 34.84.24.218
     port: 443
-    password: 4d29d0b37f029ffdd59d48a92e5a37a9eb39b1a8c07ab08da838050739fe5b28
+    password: 9412e0dc1ded8707130e182c3f08ce8a39b1b2ec0be547b24ac353e9f67354f7
     udp: true
-    sni: 34.85.8.197
+    sni: 34.84.24.218
     client-fingerprint: chrome
   - name: Niva 🇰🇷韩国·优化
     type: anytls
-    server: 3.39.250.121
+    server: 3.34.94.54
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 3.39.250.121
+    sni: 3.34.94.54
     client-fingerprint: chrome
   - name: Niva 🇸🇬狮城·经济 0.3x
     type: anytls
-    server: 34.126.124.21
+    server: 34.87.76.236
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 34.126.124.21
+    sni: 34.87.76.236
     client-fingerprint: chrome
   - name: Niva 🇸🇬狮城·优化
     type: anytls
-    server: 13.212.136.5
+    server: 47.129.127.113
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 13.212.136.5
+    sni: 47.129.127.113
     client-fingerprint: chrome
   - name: Niva 🇸🇬狮城·测试
     type: anytls
@@ -2103,51 +2109,51 @@ proxies:
     client-fingerprint: chrome
   - name: Niva 🇻🇳越南·ISP·VNPT·⭐
     type: anytls
-    server: 34.104.218.110
+    server: 35.243.113.70
     port: 443
-    password: a97c244f7f937cf4fd5589869629c09381599f06d7d189b9e96a03fc863a5b1a
+    password: 34799ef533718f348ed5687370fe106b3e3069951af72b7a13d1a359d436082e
     udp: true
-    sni: 34.104.218.110
+    sni: 35.243.113.70
     client-fingerprint: chrome
   - name: Niva 🇮🇩印尼·ISP·Abhinawa
     type: anytls
-    server: 35.247.170.81
+    server: 35.198.211.166
     port: 443
     password: d5b7ba9144471c2339c8d525dac3226d100e9306d5aa655b91822c1382d1cc86
     udp: true
-    sni: 35.247.170.81
+    sni: 35.198.211.166
     client-fingerprint: chrome
   - name: Niva 🇩🇪德国·优化 3x
     type: anytls
-    server: 189.24.115.184
+    server: 189.24.106.46
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 189.24.115.184
+    sni: 189.24.106.46
     client-fingerprint: chrome
   - name: Niva 🇬🇧英国·ISP·Telekom·⭐
     type: anytls
-    server: 189.24.115.13
+    server: 189.24.115.184
     port: 443
-    password: a50337b39c7bfcff36b9b1f2ae367735b29536f9f169d0fe49584181c9d33602
+    password: 313483d85c0703a9b0f1869452c3ff2e5bc34ab143626ef70cfa8e7211fcec22
     udp: true
-    sni: 189.24.115.13
+    sni: 189.24.115.184
     client-fingerprint: chrome
   - name: Niva 🇫🇷法国·ISP·Orange·⭐
     type: anytls
-    server: 189.24.109.69
+    server: 189.24.115.13
     port: 443
-    password: b384d5758944dfecd912a3401e68c175d3dc74dee003e51729a8848f767d9bf5
+    password: 6b881492e30469ca9556543bb9ae7816263cab6d9967128d5e36d249a7497c99
     udp: true
-    sni: 189.24.109.69
+    sni: 189.24.115.13
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·经济 0.3x
     type: anytls
-    server: 144.225.35.89
+    server: 104.166.77.73
     port: 443
-    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    password: 1e2b847f68debd47efcf7be7280867571f5688f67c5c78918f8edf599a45989d
     udp: true
-    sni: 144.225.35.89
+    sni: 104.166.77.73
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·测试 0.1x
     type: anytls
@@ -2159,67 +2165,67 @@ proxies:
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·AT&T·⭐
     type: anytls
-    server: 104.166.77.71
+    server: 104.166.77.74
     port: 443
     password: f4527d4d51fad4ff29fed0423727b5d6410feb3c2135646910abb8eef6e1813f
     udp: true
-    sni: 104.166.77.71
+    sni: 104.166.77.74
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·Comcast·⭐
     type: anytls
-    server: 34.84.98.148
+    server: 34.104.163.172
     port: 443
-    password: 10946b87ba713e64b13a43c999c37dd1dc5dd646a8449ac19d216ae505b6364d
+    password: 86f789fff07fc06f455dfb21c83a429e511212b17a407dd4857d9997107c9157
     udp: true
-    sni: 34.84.98.148
+    sni: 34.104.163.172
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·COX·⭐
     type: anytls
-    server: 156.225.88.183
+    server: 104.166.77.73
     port: 443
-    password: 4bea474e7922c60513fe688138c6fa0b233b631d21bc43f77d3f9a18b312183b
+    password: 622af37e77c861b77c06c073d3245ee2b48b10447341ecf3d6ddd42c4943d381
     udp: true
-    sni: 156.225.88.183
+    sni: 104.166.77.73
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·Frontier·⭐
     type: anytls
-    server: 144.225.35.89
+    server: 104.166.77.74
     port: 443
-    password: 9d60968b0b2149eeae5683ee84545e9b70ff121fdd1993b03e959e2f0bdf698c
+    password: fd6aee5245e3fbce6e541bb1a462a2c33cdd3a3c5d21e57dd7bff0c2ce1de49e
     udp: true
-    sni: 144.225.35.89
+    sni: 104.166.77.74
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·RCN·⭐
     type: anytls
-    server: 34.84.98.148
+    server: 34.180.120.216
     port: 443
-    password: d2968e45aa60dd6ed40cb2b700526246b0274969b1807358f3bd616c7027b4a4
+    password: d8047aa9dd849ce48bd29026bc29511ed9ea0d1376e8f6722b3d5cb1c68aaea7
     udp: true
-    sni: 34.84.98.148
+    sni: 34.180.120.216
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·Frontier²·⭐
     type: anytls
-    server: 34.180.107.97
+    server: 34.84.162.13
     port: 443
-    password: 612060caff8dcda55c8d0e4cb75bd3ff226fbadd26b17291b19427942087f178
+    password: 89fad50dba3144000782dc200347570f91eb212e888defd731534529177bede5
     udp: true
-    sni: 34.180.107.97
+    sni: 34.84.162.13
     client-fingerprint: chrome
   - name: Niva 🇺🇸美国·ISP·Windstream·⭐
     type: anytls
-    server: 34.84.127.164
+    server: 34.104.224.95
     port: 443
-    password: b89176b17aacd5520f31f5bbcdf6dc5d7c96419e74060013beb95f1b72a9c576
+    password: 09c9b91db6b583ec9f928da9d402761c0a35a8d828cf05ad5801814d27dd2075
     udp: true
-    sni: 34.84.127.164
+    sni: 34.104.224.95
     client-fingerprint: chrome
   - name: Niva 🇨🇦加拿大·ISP·TELUS·⭐
     type: anytls
-    server: 34.146.240.94
+    server: 34.180.120.216
     port: 443
-    password: b89272cf3b98f143d27809b41ad957997420dfe38111b7cea2371229020dc0d2
+    password: 91be57f3e38dc930083ed15c436444d79deac1046120e48a1cb99b5d993c3b38
     udp: true
-    sni: 34.146.240.94
+    sni: 34.180.120.216
     client-fingerprint: chrome
   - name: VV 美国7v C1
     type: vless
@@ -4194,7 +4200,7 @@ proxy-groups:
       - 🇰🇷 韩国 01
       - 🇺🇸 直连 美国 01 0.1x
       - 🇺🇸 直连 美国 02 0.1x
-  - name: 📊 Huahe · 剩余 441.96 GiB
+  - name: 📊 Huahe · 剩余 430.89 GiB
     type: select
     proxies:
       - REJECT
@@ -4263,7 +4269,7 @@ proxy-groups:
       - Niva 🇺🇸美国·ISP·Frontier²·⭐
       - Niva 🇺🇸美国·ISP·Windstream·⭐
       - Niva 🇨🇦加拿大·ISP·TELUS·⭐
-  - name: 📊 niva · 剩余 445.93 GiB
+  - name: 📊 niva · 剩余 436.97 GiB
     type: select
     proxies:
       - REJECT
