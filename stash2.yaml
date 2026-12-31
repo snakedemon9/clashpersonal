@@ -3212,7 +3212,7 @@ proxy-groups:
       - DIRECT
       - 其他国家节点
     type: select
-  - name: 📊 niva · 剩余 436.97 GiB
+  - name: 📊 niva · 剩余 426.84 GiB
     type: select
     proxies:
       - REJECT
