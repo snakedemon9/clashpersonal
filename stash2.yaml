@@ -4,7 +4,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8101
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -12,7 +12,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8103
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -20,7 +20,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8102
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -28,7 +28,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8100
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -36,7 +36,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8105
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -44,7 +44,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8107
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -52,7 +52,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8106
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -60,7 +60,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8104
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -68,7 +68,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8201
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -76,7 +76,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8203
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -84,7 +84,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8202
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -92,7 +92,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8200
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -100,7 +100,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8205
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -108,7 +108,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8207
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -116,7 +116,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8206
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -124,7 +124,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8204
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -132,7 +132,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8301
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -140,7 +140,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8305
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -148,7 +148,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8307
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -156,7 +156,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8306
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -164,7 +164,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8304
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -172,7 +172,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8303
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -180,7 +180,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8300
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -188,7 +188,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8302
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -196,7 +196,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8400
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -204,7 +204,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8401
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -212,7 +212,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8501
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -220,7 +220,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8503
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -228,7 +228,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8502
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -236,7 +236,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8500
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -244,7 +244,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8505
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -252,7 +252,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8507
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -260,7 +260,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8506
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -268,7 +268,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8504
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -276,7 +276,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8600
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -284,7 +284,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8601
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -292,7 +292,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8602
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -300,7 +300,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8603
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -308,7 +308,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8604
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -316,7 +316,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8605
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -324,7 +324,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8606
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -332,7 +332,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8607
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -340,7 +340,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8608
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -348,7 +348,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8609
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -356,7 +356,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8610
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -364,7 +364,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8611
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -372,7 +372,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8612
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -380,7 +380,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8613
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -388,7 +388,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8614
     type: trojan
-    password: CEC02D49-5C5D-4762-804B-8F45B1E9BBCD
+    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -2409,7 +2409,7 @@ proxy-groups:
       - niva美国8
       - niva美国9
       - niva加拿大1
-  - name: 📊 link · 剩余 21.20 GiB
+  - name: 📊 link · 剩余 294.64 GiB
     type: select
     proxies:
       - REJECT
