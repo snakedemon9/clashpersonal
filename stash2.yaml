@@ -3223,6 +3223,7 @@ proxy-groups:
     interval: 120
     proxies:
       - link选择
+      - link2选择
       - niva选择
   - name: 其他国家节点
     type: select
