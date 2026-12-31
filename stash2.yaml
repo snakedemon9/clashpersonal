@@ -1817,7 +1817,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -1865,7 +1864,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2409,14 +2407,6 @@ proxy-groups:
       - niva美国8
       - niva美国9
       - niva加拿大1
-  - name: 📊 link · 剩余 294.64 GiB
-    type: select
-    proxies:
-      - REJECT
-  - name: 📊 link2 · 剩余 94.69 GiB
-    type: select
-    proxies:
-      - REJECT
   - name: 社交媒体
     type: select
     default-selected: 🚀 全局设置
@@ -2460,7 +2450,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2489,7 +2478,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2518,7 +2506,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2547,7 +2534,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2576,7 +2562,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2628,7 +2613,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2662,7 +2646,6 @@ proxy-groups:
       - REJECT
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2692,7 +2675,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2720,7 +2702,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2749,7 +2730,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2778,7 +2758,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -2807,128 +2786,11 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
       - novas
       - 其他国家节点
-  - name: 🇭🇰 香港节点
-    type: url-test
-    proxies:
-      - link1香港1
-      - link1香港2
-      - link1香港3
-      - link1香港4
-      - link1香港5
-      - link1香港6
-      - link1香港7
-      - link1香港8
-  - name: 🇭🇰香港选择
-    proxies:
-      - link1香港1
-      - link1香港2
-      - link1香港3
-      - link1香港4
-      - link1香港5
-      - link1香港6
-      - link1香港7
-      - link1香港8
-    type: select
-  - name: 🇯🇵 日本测速
-    type: url-test
-    proxies:
-      - link1日本1
-      - link1日本2
-      - link1日本3
-      - link1日本4
-      - link1日本5
-      - link1日本6
-      - link1日本7
-      - link1日本8
-      - niva日本1 0.3x
-      - niva日本2
-      - niva日本3
-      - niva日本4
-      - niva日本5 2x
-      - niva日本6 2x
-      - niva日本7
-    interval: 300
-  - name: 🇯🇵日本选择
-    proxies:
-      - link1日本1
-      - link1日本2
-      - link1日本3
-      - link1日本4
-      - link1日本5
-      - link1日本6
-      - link1日本7
-      - link1日本8
-      - niva日本1 0.3x
-      - niva日本2
-      - niva日本3
-      - niva日本4
-      - niva日本5 2x
-      - niva日本6 2x
-      - niva日本7
-    type: select
-  - name: 🇰🇷韩国测速
-    proxies:
-      - link1韩国1
-      - link1韩国2
-      - niva韩国1
-    type: url-test
-    interval: 300
-  - name: 🇰🇷韩国节点
-    proxies:
-      - link1韩国1
-      - link1韩国2
-      - niva韩国1
-    type: select
-  - name: 🇺🇲 美国节点
-    type: select
-    proxies:
-      - link1美国1
-      - link1美国2
-      - link1美国3
-      - link1美国4
-      - link1美国5
-      - link1美国6
-      - link1美国7
-      - link1美国8
-      - niva美国1 0.3x
-      - niva美国2 0.1x
-      - niva美国3
-      - niva美国4
-      - niva美国5
-      - niva美国6
-      - niva美国7
-      - niva美国8
-      - niva美国9
-  - name: 🇸🇬 新加坡节点
-    type: select
-    proxies:
-      - link1新加坡1
-      - link1新加坡2
-      - link1新加坡3
-      - link1新加坡4
-      - link1新加坡5
-      - link1新加坡6
-      - link1新加坡7
-      - link1新加坡8
-      - niva新加坡1 0.3x
-      - niva新加坡2
-      - niva新加坡3
-  - name: 🇰🇵台湾节点
-    type: select
-    proxies:
-      - link1台湾1
-      - link1台湾2
-      - niva台湾1
-  - name: 🇨🇿泰国节点
-    proxies:
-      - 1.5X 🇹🇭 Thailand Bangkok
-    type: select
   - name: 🔀负载均衡
     proxies:
       - link1香港1
@@ -2985,30 +2847,6 @@ proxy-groups:
     type: load-balance
     interval: 180
     strategy: consistent-hashing
-  - name: 🇨🇳回国节点
-    proxies:
-      - 5.0X 🇨🇳 日志记录 绍兴
-      - 5.0X 🇨🇳 日志记录 绍兴 南亚中转
-      - 5.0X 🇨🇳 日志记录 绍兴 东亚中转
-      - 5.0X 🇨🇳 日志记录 绍兴 香港中转
-      - 5.0X 🇨🇳 日志记录 河源
-      - 5.0X 🇨🇳 日志记录 河源 南亚中转
-      - 5.0X 🇨🇳 日志记录 河源 东亚中转
-      - 5.0X 🇨🇳 日志记录 河源 香港中转
-      - 5.0X 🇨🇳 日志记录 河源 低延迟专线
-      - 5.0X 🇨🇳 日志记录 杭州
-      - 5.0X 🇨🇳 日志记录 杭州 南亚中转
-      - 5.0X 🇨🇳 日志记录 杭州 东亚中转
-      - 5.0X 🇨🇳 日志记录 杭州 香港中转
-      - 5.0X 🇨🇳 日志记录 上海
-      - 5.0X 🇨🇳 日志记录 上海 南亚中转
-      - 5.0X 🇨🇳 日志记录 上海 东亚中转
-      - 5.0X 🇨🇳 日志记录 上海 香港中转
-      - 5.0X 🇨🇳 日志记录 深圳
-      - 5.0X 🇨🇳 日志记录 深圳 南亚中转
-      - 5.0X 🇨🇳 日志记录 深圳 东亚中转
-      - 5.0X 🇨🇳 日志记录 深圳 香港中转
-    type: select
   - name: novas其他国家
     type: select
     proxies:
@@ -3136,7 +2974,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -3179,7 +3016,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -3205,7 +3041,6 @@ proxy-groups:
       - 🇺🇲 美国节点
       - 🇸🇬 新加坡节点
       - 🇰🇵台湾节点
-      - 🇨🇿泰国节点
       - 🔀负载均衡
       - 🇨🇳回国节点
       - novas其他国家
@@ -3213,10 +3048,6 @@ proxy-groups:
       - DIRECT
       - 其他国家节点
     type: select
-  - name: 📊 niva · 剩余 426.84 GiB
-    type: select
-    proxies:
-      - REJECT
   - name: 故障转移
     type: fallback
     url: https://www.gstatic.com/generate_204
@@ -3225,6 +3056,142 @@ proxy-groups:
       - link选择
       - link2选择
       - niva选择
+  - name: 🇭🇰 香港节点
+    type: url-test
+    proxies:
+      - link1香港1
+      - link1香港2
+      - link1香港3
+      - link1香港4
+      - link1香港5
+      - link1香港6
+      - link1香港7
+      - link1香港8
+  - name: 🇭🇰香港选择
+    proxies:
+      - link1香港1
+      - link1香港2
+      - link1香港3
+      - link1香港4
+      - link1香港5
+      - link1香港6
+      - link1香港7
+      - link1香港8
+    type: select
+  - name: 🇯🇵 日本测速
+    type: url-test
+    proxies:
+      - link1日本1
+      - link1日本2
+      - link1日本3
+      - link1日本4
+      - link1日本5
+      - link1日本6
+      - link1日本7
+      - link1日本8
+      - niva日本1 0.3x
+      - niva日本2
+      - niva日本3
+      - niva日本4
+      - niva日本5 2x
+      - niva日本6 2x
+      - niva日本7
+    interval: 300
+  - name: 🇯🇵日本选择
+    proxies:
+      - link1日本1
+      - link1日本2
+      - link1日本3
+      - link1日本4
+      - link1日本5
+      - link1日本6
+      - link1日本7
+      - link1日本8
+      - niva日本1 0.3x
+      - niva日本2
+      - niva日本3
+      - niva日本4
+      - niva日本5 2x
+      - niva日本6 2x
+      - niva日本7
+    type: select
+  - name: 🇰🇷韩国测速
+    proxies:
+      - link1韩国1
+      - link1韩国2
+      - niva韩国1
+    type: url-test
+    interval: 300
+  - name: 🇰🇷韩国节点
+    proxies:
+      - link1韩国1
+      - link1韩国2
+      - niva韩国1
+    type: select
+  - name: 🇺🇲 美国节点
+    type: select
+    proxies:
+      - link1美国1
+      - link1美国2
+      - link1美国3
+      - link1美国4
+      - link1美国5
+      - link1美国6
+      - link1美国7
+      - link1美国8
+      - niva美国1 0.3x
+      - niva美国2 0.1x
+      - niva美国3
+      - niva美国4
+      - niva美国5
+      - niva美国6
+      - niva美国7
+      - niva美国8
+      - niva美国9
+  - name: 🇸🇬 新加坡节点
+    type: select
+    proxies:
+      - link1新加坡1
+      - link1新加坡2
+      - link1新加坡3
+      - link1新加坡4
+      - link1新加坡5
+      - link1新加坡6
+      - link1新加坡7
+      - link1新加坡8
+      - niva新加坡1 0.3x
+      - niva新加坡2
+      - niva新加坡3
+  - name: 🇰🇵台湾节点
+    type: select
+    proxies:
+      - link1台湾1
+      - link1台湾2
+      - niva台湾1
+  - name: 🇨🇳回国节点
+    proxies:
+      - 5.0X 🇨🇳 日志记录 绍兴
+      - 5.0X 🇨🇳 日志记录 绍兴 南亚中转
+      - 5.0X 🇨🇳 日志记录 绍兴 东亚中转
+      - 5.0X 🇨🇳 日志记录 绍兴 香港中转
+      - 5.0X 🇨🇳 日志记录 河源
+      - 5.0X 🇨🇳 日志记录 河源 南亚中转
+      - 5.0X 🇨🇳 日志记录 河源 东亚中转
+      - 5.0X 🇨🇳 日志记录 河源 香港中转
+      - 5.0X 🇨🇳 日志记录 河源 低延迟专线
+      - 5.0X 🇨🇳 日志记录 杭州
+      - 5.0X 🇨🇳 日志记录 杭州 南亚中转
+      - 5.0X 🇨🇳 日志记录 杭州 东亚中转
+      - 5.0X 🇨🇳 日志记录 杭州 香港中转
+      - 5.0X 🇨🇳 日志记录 上海
+      - 5.0X 🇨🇳 日志记录 上海 南亚中转
+      - 5.0X 🇨🇳 日志记录 上海 东亚中转
+      - 5.0X 🇨🇳 日志记录 上海 香港中转
+      - 5.0X 🇨🇳 日志记录 深圳
+      - 5.0X 🇨🇳 日志记录 深圳 南亚中转
+      - 5.0X 🇨🇳 日志记录 深圳 东亚中转
+      - 5.0X 🇨🇳 日志记录 深圳 香港中转
+    type: select
   - name: 其他国家节点
     type: select
     proxies:
@@ -3247,6 +3214,18 @@ proxy-groups:
       - niva越南1
       - niva印尼1
       - niva法国1
+  - name: 📊 link · 剩余 294.64 GiB
+    type: select
+    proxies:
+      - REJECT
+  - name: 📊 link2 · 剩余 94.69 GiB
+    type: select
+    proxies:
+      - REJECT
+  - name: 📊 niva · 剩余 426.84 GiB
+    type: select
+    proxies:
+      - REJECT
 rules:
   # Apple Push Notification service
   - DOMAIN-SUFFIX,push.apple.com,🍎 苹果服务
