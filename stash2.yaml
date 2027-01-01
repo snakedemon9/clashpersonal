@@ -1196,27 +1196,27 @@ proxies:
     client-fingerprint: chrome
   - name: niva日本1 0.3x
     type: anytls
-    server: 136.110.84.144
+    server: 34.146.2.59
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 136.110.84.144
+    sni: 34.146.2.59
     client-fingerprint: chrome
   - name: niva日本2
     type: anytls
-    server: 154.83.94.236
+    server: 156.231.116.52
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 154.83.94.236
+    sni: 156.231.116.52
     client-fingerprint: chrome
   - name: niva日本3
     type: anytls
-    server: 52.193.123.7
+    server: 52.197.92.42
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 52.193.123.7
+    sni: 52.197.92.42
     client-fingerprint: chrome
   - name: niva日本4
     type: anytls
@@ -1228,51 +1228,51 @@ proxies:
     client-fingerprint: chrome
   - name: niva日本5 2x
     type: anytls
-    server: 34.146.36.73
+    server: 34.104.189.167
     port: 443
     password: 4656f73c76504361f668e342853d886f3f7dfe0e72315d43f683f87edfcb8400
     udp: true
-    sni: 34.146.36.73
+    sni: 34.104.189.167
     client-fingerprint: chrome
   - name: niva日本6 2x
     type: anytls
-    server: 34.104.227.193
+    server: 35.194.119.15
     port: 443
-    password: 0aedb39eb86120851602a8c9c16b1bd21aadf745f76e53b504284453c1389754
+    password: d5cc727003144860942de00d8c5ed0c07b0731424fb581578860900ff7b39b62
     udp: true
-    sni: 34.104.227.193
+    sni: 35.194.119.15
     client-fingerprint: chrome
   - name: niva日本7
     type: anytls
     server: 34.84.24.218
     port: 443
-    password: 9412e0dc1ded8707130e182c3f08ce8a39b1b2ec0be547b24ac353e9f67354f7
+    password: 532f4a91e20e2ad9e8389ef86d2bd3221d02598993ff3e2a951c8db6e0881ef9
     udp: true
     sni: 34.84.24.218
     client-fingerprint: chrome
   - name: niva韩国1
     type: anytls
-    server: 3.34.94.54
+    server: 3.36.103.111
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 3.34.94.54
+    sni: 3.36.103.111
     client-fingerprint: chrome
   - name: niva新加坡1 0.3x
     type: anytls
-    server: 34.87.76.236
+    server: 34.87.17.254
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 34.87.76.236
+    sni: 34.87.17.254
     client-fingerprint: chrome
   - name: niva新加坡2
     type: anytls
-    server: 47.129.127.113
+    server: 13.251.126.240
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 47.129.127.113
+    sni: 13.251.126.240
     client-fingerprint: chrome
   - name: niva新加坡3
     type: anytls
@@ -1284,19 +1284,19 @@ proxies:
     client-fingerprint: chrome
   - name: niva越南1
     type: anytls
-    server: 35.243.113.70
+    server: 34.146.166.13
     port: 443
-    password: 34799ef533718f348ed5687370fe106b3e3069951af72b7a13d1a359d436082e
+    password: a6b7653265e9167fd929cae0675027915fbcc3a1c1507e19eb872cd9018b9e97
     udp: true
-    sni: 35.243.113.70
+    sni: 34.146.166.13
     client-fingerprint: chrome
   - name: niva印尼1
     type: anytls
-    server: 35.198.211.166
+    server: 35.247.170.81
     port: 443
     password: d5b7ba9144471c2339c8d525dac3226d100e9306d5aa655b91822c1382d1cc86
     udp: true
-    sni: 35.198.211.166
+    sni: 35.247.170.81
     client-fingerprint: chrome
   - name: niva德国1 3x
     type: anytls
@@ -1308,27 +1308,27 @@ proxies:
     client-fingerprint: chrome
   - name: niva英国1
     type: anytls
-    server: 189.24.115.184
-    port: 443
-    password: 313483d85c0703a9b0f1869452c3ff2e5bc34ab143626ef70cfa8e7211fcec22
-    udp: true
-    sni: 189.24.115.184
-    client-fingerprint: chrome
-  - name: niva法国1
-    type: anytls
     server: 189.24.115.13
     port: 443
-    password: 6b881492e30469ca9556543bb9ae7816263cab6d9967128d5e36d249a7497c99
+    password: a50337b39c7bfcff36b9b1f2ae367735b29536f9f169d0fe49584181c9d33602
     udp: true
     sni: 189.24.115.13
     client-fingerprint: chrome
+  - name: niva法国1
+    type: anytls
+    server: 189.24.106.46
+    port: 443
+    password: 666c808d6a76be45f43da712ac2fb3359b8f44b0dda74895320fc2fc3620ab1b
+    udp: true
+    sni: 189.24.106.46
+    client-fingerprint: chrome
   - name: niva美国1 0.3x
     type: anytls
-    server: 104.166.77.73
+    server: 104.166.77.71
     port: 443
     password: 1e2b847f68debd47efcf7be7280867571f5688f67c5c78918f8edf599a45989d
     udp: true
-    sni: 104.166.77.73
+    sni: 104.166.77.71
     client-fingerprint: chrome
   - name: niva美国2 0.1x
     type: anytls
@@ -1340,67 +1340,67 @@ proxies:
     client-fingerprint: chrome
   - name: niva美国3
     type: anytls
-    server: 104.166.77.74
+    server: 136.110.77.141
     port: 443
-    password: f4527d4d51fad4ff29fed0423727b5d6410feb3c2135646910abb8eef6e1813f
+    password: 4e1ab8b512da3dd9baae3902b29a7b2e9cb77d16f5f94fa1a88bee1195cfefca
     udp: true
-    sni: 104.166.77.74
+    sni: 136.110.77.141
     client-fingerprint: chrome
   - name: niva美国4
     type: anytls
-    server: 34.104.163.172
+    server: 34.84.220.26
     port: 443
-    password: 86f789fff07fc06f455dfb21c83a429e511212b17a407dd4857d9997107c9157
+    password: fe2e5fddaf3723b949e94b7ca5111654f3340a140615df95647b1175e0c85e50
     udp: true
-    sni: 34.104.163.172
+    sni: 34.84.220.26
     client-fingerprint: chrome
   - name: niva美国5
     type: anytls
-    server: 104.166.77.73
+    server: 34.85.34.52
     port: 443
-    password: 622af37e77c861b77c06c073d3245ee2b48b10447341ecf3d6ddd42c4943d381
+    password: 3929e258077c9302efbadb34dd67c67995e36cc60679c2a7f142a14470a057c4
     udp: true
-    sni: 104.166.77.73
+    sni: 34.85.34.52
     client-fingerprint: chrome
   - name: niva美国6
     type: anytls
-    server: 104.166.77.74
+    server: 156.225.88.183
     port: 443
-    password: fd6aee5245e3fbce6e541bb1a462a2c33cdd3a3c5d21e57dd7bff0c2ce1de49e
+    password: 40d08e3e8f261697487acdfdb1a121876fff40916608a146fa2d485ad582fb4d
     udp: true
-    sni: 104.166.77.74
+    sni: 156.225.88.183
     client-fingerprint: chrome
   - name: niva美国7
     type: anytls
-    server: 34.180.120.216
+    server: 35.221.110.71
     port: 443
-    password: d8047aa9dd849ce48bd29026bc29511ed9ea0d1376e8f6722b3d5cb1c68aaea7
+    password: cd01e4230acdd9f904c5357980ca24ab5c0359b0376a19490d808a472dddf48d
     udp: true
-    sni: 34.180.120.216
+    sni: 35.221.110.71
     client-fingerprint: chrome
   - name: niva美国8
     type: anytls
-    server: 34.84.162.13
+    server: 104.166.77.74
     port: 443
-    password: 89fad50dba3144000782dc200347570f91eb212e888defd731534529177bede5
+    password: b96ea7e47d6b86ff7d4741a8778b5dcfbbb0bb883f38d7076b2102fc8d036073
     udp: true
-    sni: 34.84.162.13
+    sni: 104.166.77.74
     client-fingerprint: chrome
   - name: niva美国9
     type: anytls
-    server: 34.104.224.95
+    server: 34.146.7.99
     port: 443
-    password: 09c9b91db6b583ec9f928da9d402761c0a35a8d828cf05ad5801814d27dd2075
+    password: b9ce082575ca5f15124f36facd0e342ce34be056150b7d171680e21c5c200f1c
     udp: true
-    sni: 34.104.224.95
+    sni: 34.146.7.99
     client-fingerprint: chrome
   - name: niva加拿大1
     type: anytls
-    server: 34.180.120.216
+    server: 35.189.128.141
     port: 443
-    password: 91be57f3e38dc930083ed15c436444d79deac1046120e48a1cb99b5d993c3b38
+    password: 082230cba2c712c1b2a41bea2702b91f493796987cd1dae2bbf027f7b3ec71c1
     udp: true
-    sni: 34.180.120.216
+    sni: 35.189.128.141
     client-fingerprint: chrome
   - name: link2 🇭🇰 HKG 香港 01
     server: aliyun-gz.linkcubecloud.com
@@ -3222,7 +3222,7 @@ proxy-groups:
     type: select
     proxies:
       - REJECT
-  - name: 📊 niva · 剩余 426.84 GiB
+  - name: 📊 niva · 剩余 425.39 GiB
     type: select
     proxies:
       - REJECT
