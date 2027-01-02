@@ -4,7 +4,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8101
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -12,7 +12,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8103
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -20,7 +20,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8102
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -28,7 +28,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8100
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -36,7 +36,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8105
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -44,7 +44,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8107
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -52,7 +52,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8106
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -60,7 +60,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8104
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -68,7 +68,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8201
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -76,7 +76,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8203
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -84,7 +84,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8202
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -92,7 +92,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8200
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -100,7 +100,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8205
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -108,7 +108,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8207
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -116,7 +116,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8206
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -124,7 +124,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8204
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -132,7 +132,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8301
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -140,7 +140,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8305
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -148,7 +148,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8307
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -156,7 +156,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8306
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -164,7 +164,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8304
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -172,7 +172,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8303
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -180,7 +180,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8300
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -188,7 +188,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8302
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -196,7 +196,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8400
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -204,7 +204,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8401
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -212,7 +212,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8501
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -220,7 +220,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8503
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -228,7 +228,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8502
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -236,7 +236,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8500
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -244,7 +244,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8505
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -252,7 +252,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8507
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -260,7 +260,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8506
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -268,7 +268,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8504
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -276,7 +276,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8600
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -284,7 +284,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8601
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -292,7 +292,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8602
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -300,7 +300,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8603
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -308,7 +308,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8604
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -316,7 +316,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8605
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -324,7 +324,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8606
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -332,7 +332,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8607
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -340,7 +340,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8608
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -348,7 +348,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8609
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -356,7 +356,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8610
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -364,7 +364,7 @@ proxies:
     server: aliyun-gz.linkcubecloud.com
     port: 8611
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -372,7 +372,7 @@ proxies:
     server: aliyun-sh.linkcubecloud.com
     port: 8612
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -380,7 +380,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8613
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -388,7 +388,7 @@ proxies:
     server: aliyun-bj.linkcubecloud.com
     port: 8614
     type: trojan
-    password: "38B404E6-3358-4F29-80B3-94BC8D754263"
+    password: 38B404E6-3358-4F29-80B3-94BC8D754263
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
@@ -1196,11 +1196,11 @@ proxies:
     client-fingerprint: chrome
   - name: niva日本1 0.3x
     type: anytls
-    server: 34.146.2.59
+    server: 34.146.12.133
     port: 443
-    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    password: 3cd6d3a7193faf94d30f929a96acaf446d57cfc2b7c2db30a57388277c46bad8
     udp: true
-    sni: 34.146.2.59
+    sni: 34.146.12.133
     client-fingerprint: chrome
   - name: niva日本2
     type: anytls
@@ -1212,11 +1212,11 @@ proxies:
     client-fingerprint: chrome
   - name: niva日本3
     type: anytls
-    server: 52.197.92.42
+    server: 18.183.168.78
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 52.197.92.42
+    sni: 18.183.168.78
     client-fingerprint: chrome
   - name: niva日本4
     type: anytls
@@ -1228,27 +1228,27 @@ proxies:
     client-fingerprint: chrome
   - name: niva日本5 2x
     type: anytls
-    server: 34.104.189.167
+    server: 34.84.185.148
     port: 443
-    password: 4656f73c76504361f668e342853d886f3f7dfe0e72315d43f683f87edfcb8400
+    password: 0073c931e8029259a807d9882565cce8c02fd65311080d70a06b81331521c507
     udp: true
-    sni: 34.104.189.167
+    sni: 34.84.185.148
     client-fingerprint: chrome
   - name: niva日本6 2x
     type: anytls
-    server: 35.194.119.15
+    server: 34.104.195.58
     port: 443
-    password: d5cc727003144860942de00d8c5ed0c07b0731424fb581578860900ff7b39b62
+    password: 35a1b5e753d3bc2485f6f8a1222454c62eafa27bf3800601f485583644d2ef90
     udp: true
-    sni: 35.194.119.15
+    sni: 34.104.195.58
     client-fingerprint: chrome
   - name: niva日本7
     type: anytls
-    server: 34.84.24.218
+    server: 34.85.8.197
     port: 443
-    password: 532f4a91e20e2ad9e8389ef86d2bd3221d02598993ff3e2a951c8db6e0881ef9
+    password: 36035ee91a7865eed325731b9b739bb7a00a15b5ec20e7f65b6c17792fd827bc
     udp: true
-    sni: 34.84.24.218
+    sni: 34.85.8.197
     client-fingerprint: chrome
   - name: niva韩国1
     type: anytls
@@ -1260,19 +1260,19 @@ proxies:
     client-fingerprint: chrome
   - name: niva新加坡1 0.3x
     type: anytls
-    server: 34.87.17.254
+    server: 34.124.215.188
     port: 443
-    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    password: 945d2dc8d7d301e2e145a2e1a6ec6647e18a864737cda4beec50ffa8e4fdaced
     udp: true
-    sni: 34.87.17.254
+    sni: 34.124.215.188
     client-fingerprint: chrome
   - name: niva新加坡2
     type: anytls
-    server: 13.251.126.240
+    server: 13.214.181.232
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 13.251.126.240
+    sni: 13.214.181.232
     client-fingerprint: chrome
   - name: niva新加坡3
     type: anytls
@@ -1284,51 +1284,51 @@ proxies:
     client-fingerprint: chrome
   - name: niva越南1
     type: anytls
-    server: 34.146.166.13
+    server: 34.84.24.218
     port: 443
-    password: a6b7653265e9167fd929cae0675027915fbcc3a1c1507e19eb872cd9018b9e97
+    password: 52203915b25d13188b7389c573f88bd4ad4abb92d2f72ddd3f2484100e6df9f4
     udp: true
-    sni: 34.146.166.13
+    sni: 34.84.24.218
     client-fingerprint: chrome
   - name: niva印尼1
     type: anytls
-    server: 35.247.170.81
+    server: 35.240.223.241
     port: 443
-    password: d5b7ba9144471c2339c8d525dac3226d100e9306d5aa655b91822c1382d1cc86
+    password: 6b5fe8aa117e8bf5b05e72ae3f00396cb6dda5a931de29f09b556e43b4f7d195
     udp: true
-    sni: 35.247.170.81
+    sni: 35.240.223.241
     client-fingerprint: chrome
   - name: niva德国1 3x
     type: anytls
-    server: 189.24.106.46
+    server: 189.24.115.184
     port: 443
     password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 189.24.106.46
+    sni: 189.24.115.184
     client-fingerprint: chrome
   - name: niva英国1
     type: anytls
-    server: 189.24.115.13
-    port: 443
-    password: a50337b39c7bfcff36b9b1f2ae367735b29536f9f169d0fe49584181c9d33602
-    udp: true
-    sni: 189.24.115.13
-    client-fingerprint: chrome
-  - name: niva法国1
-    type: anytls
     server: 189.24.106.46
     port: 443
-    password: 666c808d6a76be45f43da712ac2fb3359b8f44b0dda74895320fc2fc3620ab1b
+    password: 3cfce08fd44be5848fd0cfae89939375d5c19eab4ddd56d9726d163ad9cabcb8
     udp: true
     sni: 189.24.106.46
     client-fingerprint: chrome
+  - name: niva法国1
+    type: anytls
+    server: 189.24.115.184
+    port: 443
+    password: 21d55eafd1ce037572c6441c37f7063fd6aac74e301fe96b0f13614ab8b6c9fd
+    udp: true
+    sni: 189.24.115.184
+    client-fingerprint: chrome
   - name: niva美国1 0.3x
     type: anytls
-    server: 104.166.77.71
-    port: 443
-    password: 1e2b847f68debd47efcf7be7280867571f5688f67c5c78918f8edf599a45989d
+    server: 144.225.7.149
+    port: 2443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
     udp: true
-    sni: 104.166.77.71
+    sni: 144.225.7.149
     client-fingerprint: chrome
   - name: niva美国2 0.1x
     type: anytls
@@ -1340,67 +1340,67 @@ proxies:
     client-fingerprint: chrome
   - name: niva美国3
     type: anytls
-    server: 136.110.77.141
+    server: 34.84.57.244
     port: 443
-    password: 4e1ab8b512da3dd9baae3902b29a7b2e9cb77d16f5f94fa1a88bee1195cfefca
+    password: c662e3d6c0b0481bd5496842e8286e68b9d092fdcac0969de4e55961dcfe6e2b
     udp: true
-    sni: 136.110.77.141
+    sni: 34.84.57.244
     client-fingerprint: chrome
   - name: niva美国4
     type: anytls
-    server: 34.84.220.26
+    server: 34.84.57.244
     port: 443
-    password: fe2e5fddaf3723b949e94b7ca5111654f3340a140615df95647b1175e0c85e50
+    password: eff3f79417caee3382cc2f4600186d6e1d723232874c0e5e9ec405eefd158379
     udp: true
-    sni: 34.84.220.26
+    sni: 34.84.57.244
     client-fingerprint: chrome
   - name: niva美国5
     type: anytls
-    server: 34.85.34.52
-    port: 443
-    password: 3929e258077c9302efbadb34dd67c67995e36cc60679c2a7f142a14470a057c4
-    udp: true
-    sni: 34.85.34.52
-    client-fingerprint: chrome
-  - name: niva美国6
-    type: anytls
-    server: 156.225.88.183
-    port: 443
-    password: 40d08e3e8f261697487acdfdb1a121876fff40916608a146fa2d485ad582fb4d
-    udp: true
-    sni: 156.225.88.183
-    client-fingerprint: chrome
-  - name: niva美国7
-    type: anytls
     server: 35.221.110.71
     port: 443
-    password: cd01e4230acdd9f904c5357980ca24ab5c0359b0376a19490d808a472dddf48d
+    password: 54cd5b23adf8294029c5e82d630cf47ed12e3c4e29d77d99583baff9fb953fec
     udp: true
     sni: 35.221.110.71
     client-fingerprint: chrome
+  - name: niva美国6
+    type: anytls
+    server: 142.111.211.124
+    port: 8059
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 142.111.211.124
+    client-fingerprint: chrome
+  - name: niva美国7
+    type: anytls
+    server: 34.146.116.146
+    port: 443
+    password: a5be74d888aab1a25e568fe3c632224a9fa000b05f21a118b0bcc4d2d93b6de2
+    udp: true
+    sni: 34.146.116.146
+    client-fingerprint: chrome
   - name: niva美国8
     type: anytls
-    server: 104.166.77.74
+    server: 34.180.90.35
     port: 443
-    password: b96ea7e47d6b86ff7d4741a8778b5dcfbbb0bb883f38d7076b2102fc8d036073
+    password: 292988d3fadd7e466a82572e437cc429597c4fba63775b8e5a038a308080ed1e
     udp: true
-    sni: 104.166.77.74
+    sni: 34.180.90.35
     client-fingerprint: chrome
   - name: niva美国9
     type: anytls
-    server: 34.146.7.99
+    server: 34.84.83.178
     port: 443
-    password: b9ce082575ca5f15124f36facd0e342ce34be056150b7d171680e21c5c200f1c
+    password: 66e64cbdff3be2354579e533c3c22ede81c2dd2e1ddfe609870fa0604954a89e
     udp: true
-    sni: 34.146.7.99
+    sni: 34.84.83.178
     client-fingerprint: chrome
   - name: niva加拿大1
     type: anytls
-    server: 35.189.128.141
+    server: 104.166.77.74
     port: 443
-    password: 082230cba2c712c1b2a41bea2702b91f493796987cd1dae2bbf027f7b3ec71c1
+    password: 9667dd9fd8eb23f53d83d2bb3fd392f105efd059b25f1f9aad40ad0abff90cbd
     udp: true
-    sni: 35.189.128.141
+    sni: 104.166.77.74
     client-fingerprint: chrome
   - name: link2 🇭🇰 HKG 香港 01
     server: aliyun-gz.linkcubecloud.com
@@ -1794,6 +1794,14 @@ proxies:
     sni: cos.ap-guangzhou.myqcloud.com
     skip-cert-verify: true
     udp: true
+  - name: niva美国10 0.01x
+    type: anytls
+    server: 100.61.133.88
+    port: 443
+    password: e4485738-ad6c-46d0-ab5c-9f3f42e58afb
+    udp: true
+    sni: 100.61.133.88
+    client-fingerprint: chrome
 proxy-groups:
   - name: 🚀 全局设置
     type: select
@@ -2023,6 +2031,7 @@ proxy-groups:
       - niva美国9
       - niva加拿大1
       - 其他国家节点
+      - niva美国10 0.01x
   - name: link测速
     type: url-test
     proxies:
@@ -2165,6 +2174,7 @@ proxy-groups:
       - niva美国8
       - niva美国9
       - niva加拿大1
+      - niva美国10 0.01x
   - name: link选择
     type: select
     proxies:
@@ -2407,6 +2417,7 @@ proxy-groups:
       - niva美国8
       - niva美国9
       - niva加拿大1
+      - niva美国10 0.01x
   - name: 社交媒体
     type: select
     default-selected: 🚀 全局设置
@@ -3148,6 +3159,7 @@ proxy-groups:
       - niva美国7
       - niva美国8
       - niva美国9
+      - niva美国10 0.01x
   - name: 🇸🇬 新加坡节点
     type: select
     proxies:
@@ -3222,7 +3234,7 @@ proxy-groups:
     type: select
     proxies:
       - REJECT
-  - name: 📊 niva · 剩余 425.39 GiB
+  - name: 📊 niva · 剩余 423.97 GiB
     type: select
     proxies:
       - REJECT
